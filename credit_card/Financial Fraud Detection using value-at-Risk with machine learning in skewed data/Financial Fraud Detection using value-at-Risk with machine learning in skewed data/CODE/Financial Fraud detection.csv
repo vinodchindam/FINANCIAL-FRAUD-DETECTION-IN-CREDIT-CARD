@@ -1,0 +1,1001 @@
+trans_datetime,Account_Num,Banking_type,Category,Amount,Name,Street,City,Job,Dob,Trans_Num,Lattitude,Longitude,Fraud
+29-11-2023 13:49,3167376608,Checking,Clothing,4487.91,Norma Fisher,6698 Ray Orchard Suite 327,Antoniomouth,Salesperson,22-12-1985,2017,-4.703263,66.091182,Fraud Detected
+03-02-2024 08:59,3444522131,Business,Food,7815.79,Jorge Sullivan,19224 Hill Island Apt. 031,Clarkville,Clerk,05-03-1999,9277,7.242147,115.318025,Fraud Detected
+13-10-2024 14:09,8802782276,Business,Food,9500.33,Elizabeth Woods,049 Simmons Crest Apt. 433,Port Karen,Nurse,30-07-1986,4080,70.687377,72.907044,Fraud Detected
+21-03-2024 22:18,1910012213,Savings,Groceries,8742.37,Susan Wagner,00031 Nicole Park Apt. 438,Finleyview,Salesperson,30-03-2005,2222,11.592236,-144.235669,Fraud Detected
+06-01-2024 07:27,9015740847,Savings,Travel,429.69,Peter Montgomery,623 Shawn Flats Apt. 899,Lake Patricialand,Engineer,22-08-1968,7440,55.463962,14.929886,Fraud Detected
+31-08-2024 21:48,2474098340,Business,Utilities,7892.67,Theodore Mcgrath,726 Gerald View Apt. 592,East Williamfurt,Doctor,23-01-2002,3320,-0.013977,43.167778,Fraud Detected
+07-12-2023 07:43,1326741248,Savings,Groceries,2345.18,Stephanie Collins,9664 Richard Prairie Suite 837,New Patricia,Doctor,22-09-1962,6337,-72.876158,74.940781,No Fraud
+20-06-2024 22:12,8214121054,Checking,Travel,3307.57,Stephanie Sutton,97805 Waters Islands,North Christopherport,Clerk,15-01-1982,3820,-50.246772,-9.325253,Fraud Detected
+11-03-2024 09:03,6164456044,Savings,Groceries,9556.8,Brian Hamilton,949 Bruce Cliff Suite 243,Bensonville,Salesperson,23-08-1978,8689,0.850159,85.369806,Fraud Detected
+09-04-2024 10:53,6567977076,Savings,Utilities,9579.55,Susan Levy,93046 Miller Rest,Port Elizabeth,Nurse,21-01-1993,6705,-6.273613,-102.138259,Fraud Detected
+08-05-2024 19:10,8052791187,Savings,Electronics,3645.39,Sean Green,23162 Jones Turnpike,Noahside,Salesperson,27-11-2000,9647,-59.154772,-22.669264,No Fraud
+21-01-2024 18:54,5566511649,Savings,Electronics,5469.14,Kimberly Smith,9183 Hutchinson Mount,Smithburgh,Nurse,09-09-1967,3276,-23.682392,-80.13646,Fraud Detected
+08-03-2024 00:27,6151896241,Checking,Clothing,638.39,Jennifer Summers,21478 Rachel Forge Suite 792,Williamsmouth,Clerk,13-08-1961,5966,41.982258,-76.78537,No Fraud
+11-11-2024 10:41,7188720503,Business,Travel,4125.04,April Snyder,80838 Johnson Curve Apt. 813,Garciamouth,Nurse,28-01-2004,2278,-1.086436,18.637519,No Fraud
+06-04-2024 07:51,7928160482,Checking,Utilities,5481.27,Dana Nguyen,5316 Jennifer Divide,North Michael,Nurse,25-12-1972,4650,-56.072016,-128.113148,Fraud Detected
+08-02-2024 18:54,5617964948,Savings,Travel,3718.93,Cheryl Bradley,9645 Jill Stravenue,Lake Elizabeth,Doctor,07-09-1984,4748,-0.44141,55.788295,No Fraud
+14-05-2024 14:01,0079540384,Business,Electronics,2741.04,Walter Pratt,6533 Robert Road Apt. 643,Jenniferville,Driver,08-10-1976,6071,-41.651594,64.083264,Fraud Detected
+29-02-2024 03:10,0495368621,Business,Utilities,3107.98,Bobby Flores,55904 Makayla Dale,Port Clarence,Nurse,29-11-1964,3731,11.163919,-137.590476,Fraud Detected
+18-12-2023 17:33,0814060821,Checking,Electronics,7359.86,Tasha Rodriguez,283 Murray Manors,Lake Toddbury,Nurse,30-04-1960,8983,68.544554,-62.84691,Fraud Detected
+04-10-2024 07:43,3613867936,Savings,Utilities,7384.51,Michelle Kelley,227 Jennifer Rapid,East Robertstad,Clerk,01-12-1973,5666,-8.015873,-152.19327,Fraud Detected
+06-04-2024 16:27,0669903514,Business,Groceries,7390.26,Kimberly Maynard,2039 Clark Alley,West Cynthia,Teacher,10-05-1985,9085,39.478152,22.606176,Fraud Detected
+14-09-2024 01:19,6233259045,Business,Clothing,6337.94,Laurie Wallace,814 Williams Trail Suite 707,Brownbury,Salesperson,29-08-1964,2259,1.840016,-66.795315,Fraud Detected
+30-06-2024 08:53,1194706258,Savings,Clothing,2047.84,Janice Johnston,295 Murphy Circle,Caseyland,Driver,22-12-1992,5457,-25.489324,-153.202475,No Fraud
+17-02-2024 15:41,3061478100,Savings,Food,9958.51,Collin Lopez,90164 Darrell Freeway,Corteztown,Nurse,05-08-1970,5565,73.646084,-70.184834,Fraud Detected
+30-01-2024 18:11,6034745445,Checking,Groceries,510.99,Mary Alvarez,8683 Peter Cliffs Suite 707,Jimmymouth,Nurse,23-01-1988,8891,65.021306,169.240542,No Fraud
+09-01-2024 04:34,9372676747,Business,Utilities,9540.18,Peter Mcdowell,33498 Christopher Throughway,North Steven,Clerk,27-05-1987,3725,33.627677,-140.138559,Fraud Detected
+13-06-2024 07:14,1465010260,Business,Utilities,8068.44,Sarah Villanueva,2001 Troy Court Apt. 365,Timothyport,Driver,15-06-1988,6375,-77.053281,89.557903,Fraud Detected
+03-09-2024 16:26,1316743783,Business,Clothing,9326.97,Kimberly Myers,98978 Newman Shoals Suite 404,Antonioton,Teacher,23-05-1979,3495,8.497353,160.608779,Fraud Detected
+27-08-2024 18:32,3116312911,Savings,Food,9049.99,Desiree Cain,065 Thomas Keys,West Hayley,Driver,31-12-1960,8312,-78.740136,-113.104936,Fraud Detected
+01-01-2024 20:12,5061512342,Savings,Utilities,2495.26,Stephanie Lawrence,28992 Mcdaniel Village,Lawrenceland,Engineer,11-11-1996,5246,-10.499815,166.217531,No Fraud
+31-10-2024 19:35,2477883933,Savings,Clothing,6225.35,Lauren Hayes,34213 Christopher Mission Suite 502,Lake Adam,Driver,16-12-1984,8497,-41.436515,77.411222,Fraud Detected
+06-03-2024 21:52,3416522817,Business,Utilities,9085.05,Whitney Stark,3004 Robyn Camp,Jamesshire,Engineer,30-09-1965,6969,73.021787,-165.796851,Fraud Detected
+14-07-2024 21:13,4158408962,Savings,Travel,6718.27,Angela Salazar,5916 Morris Junctions Suite 553,West Adammouth,Driver,03-08-1984,4638,-20.007053,131.327421,Fraud Detected
+16-10-2024 07:58,2015864282,Savings,Groceries,6891.31,Mr. Ryan Sanchez,730 Joshua Knolls Apt. 997,Harrisland,Driver,07-11-1955,9524,-83.038363,41.065686,Fraud Detected
+30-03-2024 15:11,2707562567,Checking,Electronics,5300.09,Autumn Robinson,3028 Thompson Vista Suite 494,North Diana,Engineer,30-06-1985,7958,86.65662,-119.281365,Fraud Detected
+22-08-2024 09:19,6951239292,Business,Utilities,5087.33,Faith Cabrera,519 Sutton View,Elizabethside,Nurse,08-06-1959,5661,-33.094316,-156.341285,Fraud Detected
+07-06-2024 13:23,6413902737,Checking,Utilities,4480.75,Charles Wolfe,938 Jon Passage Apt. 583,South Erik,Doctor,04-09-1999,5042,1.658068,-151.643514,No Fraud
+14-01-2024 08:32,6370460392,Savings,Utilities,7533.24,Kenneth Kent,3658 Salas Isle Suite 643,Adamsberg,Clerk,26-11-2003,5090,62.348827,163.526028,Fraud Detected
+06-07-2024 10:41,9905914385,Business,Clothing,4329.28,Melanie Johnson,1572 Gardner Corner,Ortizland,Salesperson,15-03-1963,3125,13.436163,19.253505,No Fraud
+12-08-2024 02:07,6270702407,Business,Utilities,4345,Lisa Johnston,21458 Matthew Alley Apt. 571,Johnsonberg,Nurse,31-01-2006,2304,30.655525,-117.271051,No Fraud
+29-04-2024 16:38,3376231710,Checking,Electronics,4128.74,Jacob Hooper,3400 Ryan Springs,Alexanderfurt,Salesperson,27-07-1964,1061,6.583257,179.095868,Fraud Detected
+30-08-2024 15:05,4657210106,Checking,Travel,360.78,Alex Woodward,0890 Allen Spur Suite 426,New Raymond,Nurse,14-12-1961,7178,77.929405,-54.839832,No Fraud
+17-10-2024 02:23,9659041986,Savings,Travel,3743.03,Caleb Clark,36114 Matthew Squares,Williammouth,Clerk,21-08-1997,9149,-24.783168,77.261642,No Fraud
+24-06-2024 05:03,4527772855,Business,Groceries,9529.95,Taylor Johnson,1131 Krista Flats,North Oscar,Nurse,07-09-1991,6625,35.475167,-114.5437,Fraud Detected
+29-12-2023 12:34,7241537058,Checking,Groceries,971.25,Brian Green,83438 Joshua Village Apt. 397,East Nicole,Teacher,01-11-1963,8907,11.953485,110.861622,No Fraud
+26-09-2024 22:35,1407187370,Checking,Electronics,5281.27,Matthew Bell,95094 Rebecca Brook,Amandaland,Teacher,08-02-1961,9985,19.299579,-120.385608,Fraud Detected
+23-02-2024 18:41,5230951417,Business,Food,6728.06,Jonathan Williams,985 Richard Dam Suite 882,Stephanieside,Salesperson,01-04-1980,7375,80.475672,109.944157,Fraud Detected
+11-03-2024 05:21,7253550923,Checking,Utilities,4581.12,William Gonzalez,37579 Scott Streets Apt. 740,West Anthonymouth,Driver,22-06-1959,5212,-82.402322,170.564522,No Fraud
+13-11-2023 22:33,9959026569,Savings,Groceries,9286.35,Nicholas Massey,058 Horn View,Annefurt,Driver,18-06-1976,6259,-83.488794,-62.034521,Fraud Detected
+30-12-2023 00:34,6987748893,Checking,Utilities,5247.21,Caroline Chambers,30564 Rose Junction Apt. 521,Thompsonbury,Salesperson,25-07-1989,8786,4.201022,17.062243,Fraud Detected
+22-04-2024 01:34,7492251527,Business,Food,1594.59,Amy Lowe,45615 Mary Parkways Suite 452,Hensleyport,Nurse,09-06-2000,7061,-69.643266,19.291188,Fraud Detected
+25-04-2024 03:32,3375753025,Savings,Electronics,2379.3,Gloria King,37153 Buchanan Extension,Port Juliamouth,Salesperson,27-03-1990,6840,17.596507,61.879761,No Fraud
+02-07-2024 06:59,6112417789,Checking,Food,901.81,Jessica Thompson,388 Lopez Squares Apt. 778,Davidview,Doctor,26-10-1961,3761,85.39628,127.109284,No Fraud
+27-03-2024 12:04,8372791682,Savings,Travel,1975.96,Jason Carroll,980 Frank Squares Suite 676,Port James,Salesperson,05-03-1979,1511,47.038352,-114.222885,No Fraud
+11-05-2024 08:41,8812948828,Checking,Travel,4002.15,Emily Howard,95224 Brandi Vista Suite 195,Jonathanmouth,Teacher,23-04-1981,9969,20.078007,-41.004205,Fraud Detected
+16-09-2024 02:46,4470511608,Checking,Food,3668.21,Danielle Castro,965 Betty Turnpike,Sharpview,Engineer,04-04-2002,3947,71.469019,172.114102,No Fraud
+27-04-2024 00:31,0765944914,Checking,Electronics,6163.73,Patrick Rogers,166 Rivera Port Suite 671,New Nathaniel,Engineer,19-05-2006,2033,-87.01386,-4.029071,Fraud Detected
+31-07-2024 21:36,5399904994,Business,Food,3690.93,Douglas Allen,7723 Janet Roads,North Michaelborough,Clerk,27-09-2006,6641,-9.703781,-2.383564,No Fraud
+14-06-2024 22:39,6215938448,Savings,Utilities,8926.11,Heather Roberts,98298 Walker Point Suite 720,Herreraland,Driver,22-12-1981,5625,58.939769,0.745958,Fraud Detected
+24-02-2024 00:16,9694850680,Checking,Utilities,1237.44,Travis Schultz,8107 Simmons Stravenue Suite 708,Lake Carrieborough,Driver,16-12-1982,7836,-83.206037,134.349139,Fraud Detected
+18-10-2024 13:55,9144000289,Checking,Travel,6214.77,Michelle Hughes,9857 Moyer Harbor Apt. 113,Deborahside,Driver,18-08-1998,6259,37.54254,-118.270702,Fraud Detected
+30-05-2024 21:21,2523883313,Business,Groceries,7990.68,Matthew Smith,45828 Perez Passage,West Diana,Salesperson,19-03-1964,8004,2.920366,-120.903606,Fraud Detected
+23-03-2024 04:10,3579029673,Savings,Travel,8036.27,George Allen,50246 Brown Skyway,Woodton,Clerk,29-04-1967,9826,-42.988035,146.543605,Fraud Detected
+13-07-2024 12:44,6625509505,Checking,Clothing,8447.4,Jamie Hutchinson,142 Joyce Square Suite 775,South Karen,Doctor,14-04-1977,2771,74.303005,92.466227,Fraud Detected
+09-08-2024 20:53,6687953974,Business,Utilities,8463.56,Jennifer Morales,55929 Newton Isle,Lake Daniel,Driver,20-10-1984,9719,-22.212573,146.08207,Fraud Detected
+10-11-2024 01:05,8795881662,Business,Food,2047.46,Jennifer Bates,862 Hutchinson Run Suite 630,Whitebury,Engineer,06-10-1964,1437,69.559952,-55.927096,Fraud Detected
+23-10-2024 14:25,4472803851,Savings,Travel,6255.15,Jeremy Green,40049 Melissa Rapid Apt. 855,Lynchshire,Nurse,19-10-1967,7953,37.700198,-30.508733,Fraud Detected
+27-07-2024 13:01,2833226654,Checking,Food,8274.92,Joseph Freeman,89402 Laura Well Suite 194,Hannahmouth,Clerk,26-07-1997,1537,29.295126,171.609451,Fraud Detected
+24-07-2024 13:03,4689064514,Business,Food,1706.04,Nicole Henson,9390 Gardner Meadow,Lake Anneville,Clerk,06-03-1996,6177,-27.345446,-8.175173,No Fraud
+21-12-2023 02:51,3194837943,Checking,Groceries,1596.32,Eric Owens PhD,671 Scott Springs Apt. 517,North Daniel,Nurse,15-10-1985,8688,-86.867057,31.576054,No Fraud
+24-07-2024 22:23,4313944400,Business,Electronics,5387.58,Robin Lopez,661 Hayden Row Suite 500,West Robertshire,Doctor,29-01-1992,4871,44.502247,33.874525,Fraud Detected
+09-07-2024 23:49,1448784578,Savings,Travel,8839.38,Miss Angela Swanson DVM,2749 Delgado Island,North Sean,Nurse,20-07-1958,8946,75.540961,33.397324,Fraud Detected
+17-02-2024 05:34,7276565745,Checking,Clothing,3547.06,Michael Stewart,152 Johnson Mount Suite 453,Noblestad,Salesperson,09-06-1983,5689,85.956377,-31.624716,Fraud Detected
+15-06-2024 10:42,1829968647,Checking,Travel,8089.76,Mitchell Smith,3981 Tonya Lights,Nguyenland,Teacher,29-04-1991,8562,42.445146,-105.973918,Fraud Detected
+24-08-2024 20:02,9974834038,Checking,Utilities,7451.49,Kelsey Davis,06959 Thompson Lodge Suite 384,Ramirezport,Engineer,10-03-1954,6050,57.2834,43.07782,Fraud Detected
+14-01-2024 07:49,8099133664,Business,Groceries,6904.72,Matthew Russo,956 Ball Unions Apt. 630,Johnstonmouth,Salesperson,03-10-1969,1645,35.350877,53.855583,Fraud Detected
+20-09-2024 04:43,6547650096,Business,Travel,1866.27,William Garcia,5838 Theresa Terrace,Romerostad,Salesperson,05-10-1977,1817,23.384437,16.663962,No Fraud
+28-04-2024 14:44,4639303258,Savings,Groceries,5188.2,Jennifer Miller,12245 Kimberly Viaduct Apt. 998,Port Ryan,Nurse,07-02-1981,2863,-67.595476,-110.593897,Fraud Detected
+10-02-2024 07:08,3506192048,Business,Food,6892.98,Jesse Sparks,67047 Mccoy Vista Suite 968,Marialand,Teacher,09-04-1981,2782,-3.236224,160.836018,Fraud Detected
+28-06-2024 16:15,4454971684,Business,Groceries,2084.89,Brandi Meyer,7430 Carter Village,Rachaelborough,Nurse,03-11-1969,8240,-87.201459,-118.625691,No Fraud
+13-09-2024 18:32,6203874343,Business,Food,5814.69,Hannah Wiggins,976 Acosta Rapids Apt. 549,South Marie,Driver,11-11-2003,5606,56.964692,-112.689294,Fraud Detected
+26-07-2024 11:35,5435675781,Savings,Food,220.08,Albert Williams,83417 John Expressway Suite 879,New Josephshire,Driver,23-04-1983,1307,-33.672854,-74.441753,Fraud Detected
+26-01-2024 23:46,7570300917,Checking,Clothing,8896.25,Kristin Potts,926 Joseph Roads,West Sharonmouth,Teacher,05-08-1972,3175,49.724182,112.542634,Fraud Detected
+11-05-2024 10:48,5308039923,Business,Utilities,6755.62,Susan Williams,55131 Williams Loaf Suite 328,Debraborough,Nurse,13-09-2001,9738,-8.129178,106.875377,Fraud Detected
+14-06-2024 06:18,8075187946,Business,Utilities,2950.16,Meredith Rios,8338 Nicholson Estates,New Amy,Nurse,09-11-1986,1328,-81.340213,97.893283,Fraud Detected
+13-06-2024 13:22,3757873540,Checking,Groceries,8207.02,Stephanie Bowman,044 Aaron Hill Suite 506,Kathymouth,Nurse,12-02-1979,5983,-84.830644,-12.673297,Fraud Detected
+06-07-2024 19:52,4050550787,Business,Utilities,641.79,Joshua Clark,039 Dustin Flats,South Daniel,Teacher,10-05-1966,5941,10.205489,-31.268321,Fraud Detected
+11-09-2024 03:14,5705390253,Business,Groceries,8844.21,Alexa Hernandez,5113 Miller Fall Apt. 837,Mikaylaport,Salesperson,26-08-1955,4243,44.548274,-44.102022,Fraud Detected
+29-01-2024 13:01,3877782891,Business,Groceries,9199.08,Richard Higgins,9838 Merritt Passage,New Derrick,Nurse,17-12-1991,2367,-24.118814,-103.091712,Fraud Detected
+15-01-2024 00:24,0176234689,Checking,Travel,1654.15,Marc Williams,1906 Melvin Hill Apt. 052,Laurieland,Doctor,04-04-2004,8294,45.13739,-134.918396,No Fraud
+17-06-2024 04:29,6706905796,Savings,Travel,6100.27,William Roberts,58058 Ashley Island,Calvinchester,Nurse,07-06-1976,4413,-89.700444,32.200885,Fraud Detected
+08-12-2023 16:30,8579321918,Checking,Clothing,5347.26,Joshua Carter,101 Porter Road,Sherriland,Doctor,08-02-1978,9138,7.172233,-52.692072,Fraud Detected
+27-08-2024 07:44,5500466625,Savings,Groceries,5896.02,David Williams,5502 Davis Junctions Apt. 650,North Christopher,Teacher,02-12-1973,7515,-82.159101,-123.495899,Fraud Detected
+09-08-2024 05:41,6800831178,Savings,Clothing,2237.08,Joseph Jones,9257 Allen Prairie Apt. 938,Port Leahstad,Teacher,17-07-1971,2857,3.064837,-171.09391,Fraud Detected
+03-06-2024 17:48,6173761136,Checking,Food,866.68,Gary Perry,19267 Nicole Spring,Coopershire,Clerk,22-04-1979,3026,-54.067315,137.51778,No Fraud
+11-06-2024 12:18,6978539605,Checking,Clothing,660.78,Terry Wells,910 Leon Centers Apt. 207,West Jacquelinetown,Driver,21-05-1973,2573,-0.300373,-84.327749,Fraud Detected
+04-12-2023 20:44,7552197399,Checking,Travel,458.87,Vanessa Cooper,62032 Jason Cliff,Martinmouth,Nurse,15-06-1959,1943,61.264548,108.586726,Fraud Detected
+04-06-2024 19:20,5396178300,Savings,Food,1141.35,Michael Simmons,036 Benson Branch,Colemanstad,Engineer,01-03-1968,3584,65.345599,-170.680881,No Fraud
+22-09-2024 20:30,4179704891,Business,Groceries,4693.2,Nicholas Kline,640 Bush Wells Apt. 731,Andersonburgh,Doctor,20-07-1957,8506,-68.943575,66.344638,No Fraud
+14-01-2024 01:12,9347871881,Business,Groceries,3855.75,Lori Bennett,0561 White Ridge,Robertobury,Doctor,26-10-1984,8727,-73.260519,-82.478487,No Fraud
+13-05-2024 17:51,3962699189,Business,Groceries,8560.62,Margaret Jones,2684 Sharon Mall Apt. 508,East Deniseberg,Engineer,10-08-1969,1955,5.004652,-72.497693,Fraud Detected
+18-09-2024 09:17,2944609614,Business,Food,6177.47,Paul Brown,6977 Stokes Neck Apt. 053,East Daniel,Driver,19-08-1994,4639,-18.439036,139.165741,Fraud Detected
+02-01-2024 23:02,3851914475,Business,Groceries,8391.67,James Stone,4664 Martinez Garden,New Timothy,Nurse,01-08-1954,6535,-12.688822,69.686096,Fraud Detected
+26-08-2024 18:22,2827294905,Business,Food,2049.38,John Richards,738 Prince Parks,East Christina,Engineer,18-06-1956,3557,-77.759759,141.640391,No Fraud
+24-07-2024 14:14,0518117990,Savings,Electronics,3559.08,Jenny Richardson,870 Heidi River,East Jenniferburgh,Salesperson,05-04-1960,3954,-27.310318,-120.419732,Fraud Detected
+26-10-2024 20:07,6915418625,Savings,Clothing,8399.33,Debbie Waters MD,391 Edward Port,Port Shaneton,Engineer,27-07-2003,9461,-23.833839,-93.363806,Fraud Detected
+14-04-2024 19:08,8806202942,Business,Groceries,2574.25,Austin Boyer,34997 Ramirez Spur Suite 386,West Jackview,Teacher,31-03-2000,1934,40.214315,-161.029446,Fraud Detected
+02-05-2024 02:07,5257304031,Checking,Clothing,7982.6,Stephanie Hayes,08249 Walker Union,Carolside,Teacher,13-09-1982,5482,-65.010085,-64.984928,Fraud Detected
+29-01-2024 13:44,6662142052,Savings,Clothing,1435.51,Barbara Sanders,089 Trevor Plains,Port Juliefurt,Engineer,30-01-1962,8415,-1.682662,174.91913,No Fraud
+21-10-2024 03:13,7112678114,Business,Clothing,1498.72,Andrew Gould,56678 Patterson Trail,West Maryville,Doctor,18-12-1970,7085,-77.877491,-25.162325,No Fraud
+29-11-2023 06:23,3248973952,Savings,Utilities,2363.28,Charles Gonzalez,8459 Smith Villages Apt. 516,Rebeccamouth,Nurse,04-07-1976,9386,-35.253141,-157.706975,No Fraud
+23-11-2023 15:02,5586241154,Business,Utilities,7220.27,Joshua Hernandez,775 Eric Locks Apt. 123,Robertsview,Clerk,19-01-2002,7049,-11.336441,-165.688021,Fraud Detected
+16-05-2024 09:00,7063295420,Business,Electronics,6310.34,Victoria Hernandez MD,7943 Brown Divide Apt. 955,South Williambury,Doctor,24-03-2001,1392,83.963583,-120.415632,Fraud Detected
+25-02-2024 06:14,4395562559,Savings,Food,770.45,Sherry Simpson,1743 Ortiz Mews,North Michellemouth,Clerk,04-06-1975,3631,74.744289,23.180395,Fraud Detected
+20-08-2024 06:58,2480258478,Checking,Travel,8060.84,Erica Jimenez,1735 Mary Mills,Steelefurt,Doctor,07-03-2000,4589,-64.685444,134.930459,Fraud Detected
+17-07-2024 01:02,1705117139,Business,Groceries,1837.91,Mr. Dakota Lynch II,680 Edward Forges Suite 101,East Lauren,Clerk,20-07-1975,7914,48.524938,-13.280486,No Fraud
+06-05-2024 09:28,5443539001,Checking,Electronics,1162.39,Victor Nolan,85150 Theodore Cliffs,Burkeshire,Engineer,01-09-2003,9628,57.217266,129.866981,Fraud Detected
+20-11-2023 21:58,5706846824,Business,Utilities,8625.39,Amanda Hernandez,440 Susan Oval,Frankfurt,Nurse,03-03-2006,3575,-2.244818,88.094651,Fraud Detected
+24-08-2024 05:35,3188354199,Savings,Travel,3026.64,Richard Kirby,50075 Williams Path,North Michelle,Clerk,26-11-2000,1901,-81.439189,161.521136,No Fraud
+18-01-2024 09:03,8904140470,Checking,Clothing,7267.64,Michelle Roman,81378 Brian Mills,Jeremyfurt,Salesperson,11-02-1990,3144,40.380703,-17.694874,Fraud Detected
+26-01-2024 04:49,8741610268,Savings,Clothing,1682.67,Bradley Melton,02737 Theresa Well,North Mathew,Doctor,18-11-1978,5051,-9.258417,-144.872474,No Fraud
+28-01-2024 13:53,2147139628,Business,Electronics,7474.91,Danny Williams,869 Wolf Garden Apt. 146,Petersborough,Doctor,29-12-1993,5525,-68.076197,-176.16918,Fraud Detected
+08-07-2024 10:56,5814024458,Checking,Utilities,8557.4,Ryan Rivera,2449 Smith Via Apt. 370,Michaelburgh,Clerk,14-09-1998,1380,-36.884714,-108.028464,Fraud Detected
+16-08-2024 16:36,0899924453,Savings,Clothing,8591.48,Charles Douglas,5170 Hayes Park,Danielshire,Engineer,14-11-1954,4280,-17.781622,-59.390346,Fraud Detected
+25-07-2024 10:43,6014861412,Checking,Utilities,9839.13,Kathy Santana,9432 King Corners,New Kayla,Doctor,14-08-1978,8415,86.024981,71.15001,Fraud Detected
+04-05-2024 06:39,6366103467,Checking,Electronics,5695.41,Laura Gregory,6815 Christian Meadow,West Mark,Doctor,11-08-1974,6376,-8.487848,4.716719,Fraud Detected
+17-03-2024 02:44,6633562464,Business,Utilities,3070.92,Norma Mooney,6664 Rachel Track Suite 052,South Aaronshire,Driver,19-08-2004,1900,73.638358,87.986018,No Fraud
+22-11-2023 04:16,3360076506,Checking,Utilities,4084.05,Susan Harris,840 Shelton Bridge Apt. 035,Morganside,Teacher,04-07-1969,7167,44.231655,83.190563,Fraud Detected
+28-09-2024 08:22,0522766017,Savings,Groceries,1845.09,Linda Petersen,30399 Michael Plains,Port Samuel,Clerk,15-05-2005,5513,-50.554199,140.702836,Fraud Detected
+08-01-2024 18:25,7411649230,Savings,Food,6918.94,Dr. James Willis,1726 Michael Fall Suite 500,Fisherfurt,Driver,23-03-1999,2187,49.216281,146.288375,Fraud Detected
+05-06-2024 10:17,3276314664,Checking,Travel,1201.67,Rebecca Sandoval,89826 Elliott Overpass Apt. 357,Samanthaburgh,Engineer,03-01-1966,5662,-86.079606,-126.983619,Fraud Detected
+22-10-2024 05:04,6024279031,Savings,Electronics,6745.64,Christopher Hunter,684 Potts Haven Suite 910,West Michaelville,Nurse,04-09-1962,6871,-40.260894,-140.214932,Fraud Detected
+18-12-2023 12:29,1445374967,Business,Food,6543.53,Austin Heath,6863 Nicholas Well,Port David,Clerk,05-05-1954,1763,-5.549172,95.163422,Fraud Detected
+03-01-2024 08:34,5364028761,Savings,Utilities,9064.76,Elizabeth Russell,573 Herrera Run,North Elizabeth,Teacher,11-11-1998,2631,-22.375537,133.50632,Fraud Detected
+19-11-2023 06:57,2796715972,Business,Clothing,7724.48,Amy Davidson,037 Crawford Harbor,New Jonathanside,Driver,14-05-1989,5766,48.787964,-17.071558,Fraud Detected
+24-07-2024 22:47,1180347547,Checking,Utilities,3002.96,Dustin Greer,104 Melissa Coves Apt. 895,Randolphfort,Teacher,05-08-1982,6064,30.195819,-49.674657,Fraud Detected
+06-12-2023 12:53,9474311984,Savings,Food,9278.59,Andrew Butler,76150 Eric Vista,North Robertstad,Salesperson,23-10-1990,3808,85.830632,-27.829213,Fraud Detected
+26-11-2023 04:28,1583076139,Business,Utilities,9818.25,Scott Love DDS,67625 Boyle Place,Boothmouth,Engineer,15-06-1983,3568,56.083831,14.984102,Fraud Detected
+24-04-2024 05:24,5067888344,Checking,Clothing,1646.63,William Jenkins,5932 Gordon Hill,Port David,Driver,24-03-1989,3748,64.393783,114.192907,No Fraud
+14-12-2023 13:19,0748751687,Business,Food,5269.78,Jasmine Williams,68514 Clark Springs Suite 510,Lake Vanessa,Teacher,26-07-1995,8007,58.614431,7.013189,Fraud Detected
+14-10-2024 21:09,6875230234,Business,Clothing,6241.24,Christian Johnson,031 Mcknight Creek Suite 604,Kelleyland,Driver,21-11-1988,8954,-14.372604,-115.576538,Fraud Detected
+09-02-2024 05:22,3311969250,Checking,Clothing,7292.64,Lorraine Garcia,963 Howe Drive,Port Annamouth,Driver,02-09-1962,6512,16.320424,-120.962801,Fraud Detected
+01-03-2024 15:44,8595244267,Checking,Clothing,3779.69,Hannah Reyes,86182 Seth Extensions Suite 290,Amybury,Teacher,09-12-1962,3396,4.798033,147.095484,No Fraud
+06-11-2024 00:36,9653670356,Business,Electronics,2023.68,Katherine Ibarra,6038 Melissa Park Apt. 377,Annettefurt,Nurse,12-09-1986,4350,45.192167,-25.93264,No Fraud
+09-12-2023 02:16,9324476256,Business,Utilities,7529.32,Julie Chen,1439 Lopez Corners,West Victoria,Engineer,11-06-1959,5454,-33.779446,-127.695414,Fraud Detected
+21-09-2024 00:56,9382963327,Business,Food,1266.48,Caleb Fleming,63401 Lara Forges,Lake Victorland,Driver,14-10-1962,1770,-3.787562,31.822918,No Fraud
+15-03-2024 14:36,2545928841,Checking,Utilities,5875.88,Rachel Martinez,0212 Sean Land,Josetown,Clerk,04-06-1959,8143,86.659563,-137.441497,Fraud Detected
+09-12-2023 14:42,4483982374,Checking,Clothing,3829.89,Rebecca Stark,241 Flores Highway,Emilyhaven,Driver,18-03-1997,3797,33.989492,179.576596,No Fraud
+24-11-2023 06:51,4203202262,Checking,Food,7257.04,Melanie Patrick,813 Samantha Lodge Apt. 913,Lake Juan,Teacher,14-09-1955,3364,-52.00554,105.798495,Fraud Detected
+01-09-2024 20:59,2023677605,Checking,Groceries,6847.94,Rachel Lopez,6460 Philip Harbors,North Brandon,Salesperson,22-06-1963,6444,-16.077229,-90.146494,Fraud Detected
+18-11-2023 00:33,1561435642,Savings,Electronics,6434.92,Jill Sherman,1019 Justin Brook,West James,Nurse,23-08-1959,6159,4.410017,-56.261416,Fraud Detected
+02-06-2024 23:46,7881876371,Checking,Travel,9801.11,Richard Jones,982 Davis Ville Apt. 906,Floresview,Teacher,06-03-1954,8117,-89.597686,24.068326,Fraud Detected
+13-09-2024 19:53,4538014179,Business,Utilities,4154.06,Timothy Tucker,30113 Rebecca Walks,Kingtown,Clerk,24-06-1989,9608,42.385841,52.633274,No Fraud
+06-01-2024 15:55,7299672152,Business,Utilities,7404.64,Theresa Estrada,559 Ryan Light Suite 652,West Desireeburgh,Nurse,20-07-1981,7629,5.344946,-6.945398,Fraud Detected
+12-12-2023 09:51,5631928713,Business,Travel,7790.43,Cindy Davis,36627 Beck Rue,Cartershire,Teacher,03-07-1993,7844,58.921012,-156.352321,Fraud Detected
+22-11-2023 12:31,0790277409,Checking,Groceries,9279.44,Stacy Chan,5306 Thompson Shoal,Lake Roberta,Teacher,03-11-1989,8611,-74.58151,103.709545,Fraud Detected
+19-08-2024 20:24,1564299868,Business,Groceries,3742.78,Jennifer Torres,565 White Trafficway,Kevintown,Clerk,22-11-2001,1737,-34.650724,143.587676,No Fraud
+12-06-2024 13:31,5846212681,Savings,Utilities,3889.01,Jeffery Knight,1698 Judy Hills,West Darrylview,Doctor,28-07-2005,9994,-33.92233,-39.417607,Fraud Detected
+30-04-2024 20:40,2024608178,Checking,Clothing,7329.41,Taylor Perry,94558 Pollard Lodge,Kariton,Clerk,14-01-1981,4729,44.210778,-157.880955,Fraud Detected
+03-11-2024 13:06,3185937008,Checking,Travel,7939.38,Raymond Navarro,51355 Laura Camp Suite 815,South Miguelfurt,Engineer,11-12-1984,3939,84.982796,87.346517,Fraud Detected
+09-02-2024 09:38,2577203795,Savings,Travel,7844.41,Jeremy Parks,014 Scott Harbor Suite 181,Kimberlyfort,Teacher,27-02-1988,8293,77.536491,132.859618,Fraud Detected
+05-04-2024 19:54,8273617827,Checking,Travel,866.05,Thomas Rivers,118 Caitlin Curve,New Craig,Salesperson,27-08-1991,8801,81.28873,-159.886326,No Fraud
+09-08-2024 06:11,1914133354,Checking,Travel,3481.77,Angela Jones,112 Marie Keys Apt. 487,New Gary,Clerk,11-01-1957,2364,73.203982,-52.667915,Fraud Detected
+15-04-2024 21:19,0999151870,Savings,Clothing,8078.63,Allen Bailey,80435 Patrick Islands Suite 092,West Taraview,Salesperson,04-01-2000,1841,-17.675102,-161.064866,Fraud Detected
+13-04-2024 23:58,5601187433,Business,Electronics,8687.68,William Fuentes,44235 Ann Way Apt. 759,Ayershaven,Engineer,21-08-1998,7315,-73.186274,-116.874671,Fraud Detected
+16-12-2023 02:56,9246590404,Savings,Food,9442.96,Steven Clark,42040 Megan Inlet,East Fernando,Driver,09-02-1994,9115,-85.968667,-168.966212,Fraud Detected
+05-04-2024 10:17,5070182501,Savings,Utilities,4073.93,Michael Mays,566 Deborah Ridge Apt. 967,North Rachel,Driver,06-05-1963,5454,62.667382,-53.633206,Fraud Detected
+01-06-2024 17:02,4940235436,Checking,Utilities,7909.1,Adam Wood,9717 Merritt Mews Apt. 474,Thomasville,Nurse,14-07-2006,2247,40.71585,-75.119699,Fraud Detected
+11-09-2024 07:38,2385685041,Business,Food,2538.07,Larry Villarreal,9296 Devin Path,Port Laura,Driver,09-07-1958,9701,85.310855,-36.350923,No Fraud
+30-06-2024 02:05,2843601554,Business,Travel,1684.94,Brian Cooper,35447 Buck Ranch,West Kathryn,Clerk,19-03-1969,4318,20.775398,45.401439,Fraud Detected
+23-09-2024 09:02,5971190832,Checking,Utilities,1639.86,Beverly Levy,4468 Matthews Haven,Jessicaview,Salesperson,13-05-1968,7909,67.096198,-171.243824,No Fraud
+13-02-2024 17:11,0573276233,Savings,Groceries,7990.43,John Carter,31348 Rebecca Mall Apt. 983,Carrstad,Clerk,02-06-2002,9779,-60.506518,-101.42292,Fraud Detected
+25-10-2024 03:50,7163540696,Savings,Electronics,7305.05,Tina Fields,1966 Sergio Bridge,Mikeland,Driver,27-02-1980,4814,-12.155267,0.747317,Fraud Detected
+10-10-2024 15:14,6263155621,Business,Clothing,1811.07,Willie Garcia,57334 Lee Drive Apt. 737,Johnsonfurt,Clerk,10-07-1999,7708,-30.714805,104.378008,No Fraud
+28-04-2024 07:16,0510881997,Savings,Electronics,8102.35,Brooke Hurst,54024 Crystal Pass,Arnoldton,Salesperson,06-03-1973,3735,75.846124,-109.439047,Fraud Detected
+16-10-2024 08:09,5840990799,Checking,Food,9343.65,Regina Stewart,3780 Rodriguez Harbors,Harveyhaven,Doctor,13-10-1988,9066,24.371304,118.884457,Fraud Detected
+20-05-2024 17:41,8018971919,Savings,Groceries,273.99,Paul Carter,753 Jack Burgs,Sarahborough,Nurse,12-06-1968,3746,61.314718,153.548674,No Fraud
+02-04-2024 18:43,2896369670,Checking,Electronics,4665.75,Angel Anderson,59512 Cooley Pines Apt. 825,Pereztown,Salesperson,21-04-1964,4268,25.931704,84.30869,No Fraud
+14-04-2024 07:22,3734216902,Checking,Groceries,2186.02,Blake Jones,220 Torres Flats Apt. 470,Dawnburgh,Teacher,27-01-1980,7605,1.804445,134.008179,Fraud Detected
+10-09-2024 10:42,7815609215,Business,Travel,3174.52,Juan Yang,190 Jackson Ports Suite 027,Jamesshire,Nurse,16-06-1981,4963,39.861078,-22.214728,No Fraud
+15-04-2024 20:24,8185837677,Business,Utilities,861.05,Jay Walsh,8758 Webb Groves Apt. 631,East Krystaltown,Nurse,24-11-2003,3540,-71.19974,39.359743,No Fraud
+08-06-2024 01:45,6497837848,Business,Food,7362.12,Jeremy Wood,1666 Matthew Unions,New Teresaland,Driver,16-05-1999,9246,80.21152,147.032177,Fraud Detected
+03-05-2024 19:03,2756851746,Checking,Utilities,8037.76,Amy Ortiz,58244 Sonya Centers Apt. 845,Riosland,Clerk,27-10-1995,5150,37.309959,-141.332082,Fraud Detected
+05-03-2024 03:08,4350365701,Checking,Travel,3935.38,Nicholas Flores,463 Martin Unions Suite 204,Rodriguezfort,Clerk,18-10-1999,9989,-3.532017,59.560348,No Fraud
+30-08-2024 06:26,7199730564,Checking,Food,4652.02,Edward Ruiz,3896 Robert Mount,Robbinsmouth,Teacher,01-02-1999,1196,-85.873056,86.791189,Fraud Detected
+22-02-2024 02:05,8234083661,Savings,Clothing,8003.58,Rebecca Hill,6103 Smith Prairie Apt. 262,Tiffanymouth,Salesperson,10-11-1979,8078,-19.049765,85.348174,Fraud Detected
+25-07-2024 15:11,8315075764,Business,Travel,6777.49,Melissa Flynn,9802 Paula Rapids,Carrollside,Nurse,05-08-1965,1759,55.103333,35.832254,Fraud Detected
+02-02-2024 07:55,3247984652,Checking,Travel,486.42,James Saunders,4496 Chris Brooks,New John,Engineer,28-03-1977,5252,71.786469,115.684919,No Fraud
+15-10-2024 07:47,0358169156,Savings,Travel,8535.66,David Chavez,88058 Samantha Islands Apt. 981,North Rita,Doctor,02-07-1968,8101,-74.113168,-175.992059,Fraud Detected
+03-09-2024 19:06,8442461909,Checking,Electronics,9935.56,Brenda Ford,7899 Elliott Mountain Apt. 918,New Amandafort,Teacher,03-06-1975,1114,30.063583,-154.517102,Fraud Detected
+19-09-2024 18:15,1762208825,Checking,Electronics,6433.95,Karen Harris,006 Conrad Neck,Port Katrinachester,Doctor,19-11-1974,1272,40.01463,153.194138,Fraud Detected
+20-06-2024 03:30,1898725259,Checking,Electronics,2088.75,Michael Montgomery,50693 Richards Course,Jillmouth,Teacher,26-08-1984,5788,59.109296,73.25112,No Fraud
+02-10-2024 05:11,1798394459,Savings,Groceries,5519.31,Edwin Mack,9624 Heather Burgs,New Kevin,Driver,13-10-1983,4472,-78.767673,-93.92661,Fraud Detected
+26-02-2024 03:03,4050856882,Savings,Utilities,3862.6,Kimberly Moore,8350 Raymond Motorway,Lopezchester,Engineer,07-01-1972,5460,51.336043,-114.290527,No Fraud
+16-08-2024 14:18,6411443325,Checking,Clothing,8691.7,Kaitlin Gregory,64043 Oscar Shore Apt. 538,Michaelside,Salesperson,25-10-1995,4778,37.51501,-105.282978,Fraud Detected
+16-04-2024 03:15,7585062570,Savings,Food,8134.75,Crystal Gill,6603 Nathan Estates,Wadeview,Nurse,16-10-1976,8600,63.98527,75.276095,Fraud Detected
+06-12-2023 09:55,5026457774,Savings,Food,8871.11,William Martinez,818 Penny Pike Suite 702,Mileschester,Nurse,06-06-2005,5821,-52.970593,161.066998,Fraud Detected
+27-03-2024 10:34,0274673935,Business,Electronics,7831.33,Amanda Scott,3726 Villanueva Circle,Pattybury,Engineer,14-05-2004,8584,78.696492,-108.135399,Fraud Detected
+10-03-2024 23:41,0345291808,Savings,Food,9476.42,Lauren Foster,37126 Jeffrey Lodge Suite 448,Alisonborough,Teacher,18-04-1997,6303,43.487659,2.04212,Fraud Detected
+21-11-2023 20:20,7963322052,Business,Travel,2711.59,David Campbell,76632 Zhang Club,Rodgersmouth,Salesperson,18-12-1966,8561,50.567826,-119.751607,No Fraud
+24-06-2024 22:29,7156702280,Savings,Food,4646.55,Susan Larson,3512 William Center,North Adamburgh,Engineer,18-10-1987,4349,-73.301293,173.184058,Fraud Detected
+07-05-2024 23:31,7874617648,Savings,Electronics,5833.5,Ricky Torres,19691 Rose Plaza Apt. 911,Stewartshire,Doctor,21-10-2005,7769,68.852329,46.848157,Fraud Detected
+28-05-2024 23:30,6916886373,Checking,Food,9753.68,Joseph Wright,69990 Stewart Squares,West David,Teacher,14-10-2005,5175,34.444508,68.855557,Fraud Detected
+19-09-2024 01:04,8195104229,Checking,Electronics,831.25,Carla Perry,078 Watson Station Apt. 404,South Jamesberg,Nurse,09-01-2001,6642,-65.682883,-118.468513,No Fraud
+23-11-2023 13:21,8416250257,Business,Food,9757.75,Joseph Berry,24381 Danielle Fort Suite 610,East Annetteberg,Clerk,21-06-2004,8444,-77.205892,-88.310616,Fraud Detected
+16-03-2024 03:23,1313235206,Checking,Clothing,1474.65,Kim Jenkins,12688 Scott Unions,Lake Kennethmouth,Engineer,28-11-1978,8289,-69.504145,7.086468,No Fraud
+26-10-2024 12:13,4755449939,Savings,Electronics,5629.24,Jennifer Osborne,31429 Roger Wall Suite 884,East Josephbury,Clerk,03-01-1996,1262,19.618907,-3.173756,Fraud Detected
+09-09-2024 02:39,8278154019,Savings,Groceries,1628.75,Ebony Watson,4856 Julie Village Apt. 712,Danielleview,Clerk,21-03-2001,4056,14.410665,58.475127,No Fraud
+21-06-2024 20:33,0092883988,Checking,Groceries,3156.93,Brooke Terry,1646 Kyle Passage Suite 908,Jamesberg,Engineer,22-11-1967,5813,-25.295658,-166.981086,No Fraud
+26-04-2024 08:39,7421326251,Savings,Electronics,4510.24,Kevin Taylor,273 Schultz Canyon Apt. 494,Danielhaven,Salesperson,08-07-1965,9151,-8.681857,-111.613993,Fraud Detected
+13-03-2024 01:07,8341493742,Savings,Food,4250.86,Heather Kennedy,972 Miller Centers,Keithmouth,Nurse,26-12-1976,1192,-54.105275,-167.399622,Fraud Detected
+30-12-2023 06:26,0317219720,Savings,Travel,8614.97,John Neal,65501 Debra Lakes,Wintersmouth,Salesperson,18-11-1955,3064,-86.118647,47.425337,Fraud Detected
+28-03-2024 23:21,2067466731,Savings,Groceries,346.38,Matthew Brown,0519 Pearson Ranch Suite 271,New Daniel,Teacher,20-01-1955,2036,-54.947372,65.380742,No Fraud
+08-04-2024 04:42,0945447180,Business,Food,6812.29,Patrick Williams,76784 Mullen Manors Suite 076,New Hunter,Driver,30-11-1986,2112,2.900764,-152.532029,Fraud Detected
+07-07-2024 21:27,4292893158,Business,Utilities,6015.12,Allison Ruiz,453 James Street,Eileenside,Salesperson,20-07-1960,2872,32.946933,49.361043,Fraud Detected
+25-08-2024 09:39,2803377660,Business,Utilities,4676.66,Alexandra Rose,75457 Aaron Burgs Suite 469,East Matthewmouth,Engineer,09-08-1987,1175,78.855439,88.283514,No Fraud
+23-06-2024 09:19,9333761208,Business,Clothing,4293.48,Sean Parks,3919 Debra Radial,Freemanfort,Driver,26-01-1970,6761,3.71442,86.130341,No Fraud
+25-12-2023 20:57,3699170362,Savings,Electronics,2311.51,Maureen Smith,4562 Bennett Prairie,Colinland,Driver,22-11-1980,5134,-59.468061,64.871939,No Fraud
+22-10-2024 01:10,3829910193,Savings,Clothing,9026.6,Marc Key,865 Cook Court,Lake Francesberg,Salesperson,28-04-2001,4257,72.101798,-176.670785,Fraud Detected
+17-12-2023 05:46,0191927029,Business,Utilities,3900.91,Melissa Acosta,3317 Adam Road,Wilsonbury,Nurse,11-04-1960,3948,-51.127471,146.255757,No Fraud
+12-04-2024 21:06,2992934747,Checking,Travel,901.14,Paul Roberts,0432 Amanda Islands,Valdezborough,Teacher,15-11-1978,5690,-88.990373,169.325642,No Fraud
+12-06-2024 05:05,7863822867,Checking,Utilities,6288.81,Joel Rivera,199 Johnson Wall Suite 116,Brownburgh,Clerk,11-10-1981,2496,1.231303,23.389436,Fraud Detected
+29-11-2023 02:41,9262783280,Savings,Utilities,7731.63,Javier Prince,9549 John Groves Apt. 808,West Elaine,Teacher,16-05-1984,8353,-82.036001,-43.017128,Fraud Detected
+20-07-2024 08:04,0726882655,Checking,Utilities,1579.15,Jermaine Fletcher,080 Charles Rue Suite 778,North Cheryl,Driver,12-02-1958,6123,-48.930578,10.147837,Fraud Detected
+14-02-2024 04:56,5126454156,Savings,Travel,9085.18,Beverly Lozano,2872 Owens Circles,Nicolemouth,Driver,27-10-1982,1105,-65.870645,-144.428405,Fraud Detected
+31-07-2024 10:59,6902556954,Business,Groceries,8083.15,Richard Price,76910 Oneill Prairie Apt. 192,West Tanya,Salesperson,28-10-1989,9859,48.470794,-122.549793,Fraud Detected
+19-04-2024 00:25,2178091742,Checking,Utilities,1955.87,Jean Robinson,90106 Cooper Landing Suite 791,Williambury,Doctor,25-11-1955,4330,-43.43191,51.420408,No Fraud
+28-06-2024 23:30,1057990748,Checking,Utilities,941.86,Todd Willis,12707 Fernandez Ranch,Lunachester,Nurse,07-10-1981,2724,-61.039501,-178.687409,No Fraud
+31-05-2024 21:56,4527628565,Savings,Clothing,5727.13,James Young,261 William Forks,Port Mercedesfort,Teacher,27-09-1960,2262,-53.015394,-1.399834,Fraud Detected
+13-01-2024 03:15,1330732453,Checking,Utilities,5313.58,Cody Brown,011 Kayla Ridge,West Thomasside,Driver,15-04-1979,2736,-43.277274,87.096694,Fraud Detected
+25-12-2023 20:51,6135906367,Checking,Food,6278.19,Carrie Bishop,51525 Brianna Causeway Suite 192,South Jessica,Clerk,10-04-1984,4257,2.413933,-176.204728,Fraud Detected
+18-11-2023 13:59,5416382763,Checking,Groceries,6782.02,Michele Hunt,2827 Taylor Cape Apt. 455,Sparkston,Driver,31-07-1963,1710,-47.146752,-138.670957,Fraud Detected
+01-07-2024 00:53,2677906450,Savings,Food,2485.49,Shawn Gomez,9645 Jessica Mountains,West Sarahport,Teacher,20-11-1989,7683,-27.895359,-6.106348,No Fraud
+23-01-2024 00:13,5024701375,Business,Electronics,8035.18,Mark Black,43074 Smith Land Apt. 983,South Christianside,Salesperson,08-02-1970,6089,-47.281506,-90.591977,Fraud Detected
+16-12-2023 09:06,8697060835,Business,Utilities,4130.68,Tina Spears,61241 Jackson Walks Apt. 976,South Natalieburgh,Salesperson,17-09-1959,5656,1.018206,70.131979,No Fraud
+28-11-2023 11:27,8663274694,Savings,Travel,1735.87,Lauren Henry,3811 Flores Parks Suite 656,East Paul,Nurse,27-03-1996,8224,19.40637,-93.472449,No Fraud
+05-04-2024 10:59,5667343370,Savings,Utilities,623.97,Cindy Adams,3014 Mills Island Suite 571,Wendyport,Nurse,10-10-1997,4773,-14.198724,156.08104,Fraud Detected
+05-05-2024 09:01,7266848869,Business,Electronics,7264.79,Christopher Smith,91630 Hall Courts,Nelsonfort,Engineer,17-08-1989,9881,39.754125,-46.826488,Fraud Detected
+13-10-2024 09:31,4072660867,Savings,Food,9994.57,Brenda Buchanan,4103 Esparza Brooks Apt. 894,New Michael,Engineer,09-02-1966,2636,-24.299035,155.141503,Fraud Detected
+11-11-2024 19:42,2223170956,Checking,Utilities,3052.36,Tracy Sanders,33411 Steven Brooks,Kathymouth,Nurse,06-09-1977,4529,2.98379,-168.244178,No Fraud
+06-01-2024 03:20,6233247376,Savings,Clothing,2244.92,Jody Morgan,56657 Christina Rest Apt. 363,Kellyborough,Clerk,01-10-1994,8881,-19.291505,-165.854732,No Fraud
+17-02-2024 08:38,2812213428,Business,Utilities,5712.52,Stephen Norton,8194 Gregory Squares,North Randyton,Teacher,07-02-1967,6880,75.77781,-159.211848,Fraud Detected
+16-06-2024 07:42,2351426428,Business,Groceries,7576.24,Jesus Nguyen,3160 Lisa Isle,Lisafort,Salesperson,03-06-1956,9441,-79.797197,50.703433,Fraud Detected
+13-08-2024 04:24,7788295477,Checking,Food,2184.96,Andrew Wood,229 John Square Apt. 403,Blevinsville,Clerk,13-08-1993,8440,44.731188,-115.562613,No Fraud
+15-07-2024 20:05,7731041518,Savings,Utilities,9847.92,Joseph Lopez,9651 Carlson Ville,Port Jonathan,Teacher,08-03-1964,5651,85.05992,106.553924,Fraud Detected
+12-10-2024 00:48,2444506912,Savings,Groceries,5119.17,Michael Fitzgerald,679 Stacie Ville,Rachelborough,Clerk,07-05-2006,3374,-58.316127,51.031631,Fraud Detected
+03-09-2024 00:33,1456481430,Business,Groceries,411.34,Scott Scott,76436 Jackson Courts,East April,Doctor,19-05-1985,6096,42.454356,-85.411407,Fraud Detected
+10-10-2024 20:10,0410402110,Business,Clothing,7002.07,Micheal Williams,042 Paul Fort Apt. 623,West Dalefort,Driver,03-12-1956,2772,69.755839,-95.66,Fraud Detected
+19-11-2023 00:25,1420727463,Business,Clothing,8085.1,Andrea Murray,5991 Kathleen Valleys,Mcconnellmouth,Nurse,22-08-1984,5948,-78.641335,-24.650748,Fraud Detected
+18-09-2024 09:18,1091119301,Business,Travel,1916.71,Amber Lamb,64458 Jamie Street Apt. 503,Brettshire,Nurse,24-12-1965,7503,-47.437956,-139.37942,No Fraud
+03-12-2023 19:19,5435799841,Savings,Food,7767.2,Julia Wilson,91819 Johnson Burgs Suite 615,South Samanthaport,Engineer,25-12-2000,3236,71.912701,-34.112474,Fraud Detected
+24-12-2023 00:36,3682013548,Savings,Travel,9139.66,Brett Cannon,720 Jacob Dam,Davidtown,Nurse,06-05-1986,7101,82.352122,-152.831726,Fraud Detected
+10-08-2024 02:58,3750160449,Savings,Utilities,1272.96,Thomas Alexander,732 Woods Groves Suite 618,Shafferbury,Driver,25-01-1961,8058,-25.35668,-148.832432,Fraud Detected
+01-07-2024 01:38,3813027525,Checking,Groceries,6698.51,Jeffery Fischer,9112 Clarke Mills Apt. 373,Jessicamouth,Doctor,28-09-1997,9134,50.19096,56.955171,Fraud Detected
+31-08-2024 02:14,2401462135,Checking,Travel,6865.51,Amanda White,46488 Jonathan Neck,Dylanmouth,Doctor,24-10-1974,6524,71.223644,-143.687881,Fraud Detected
+27-09-2024 02:51,4345357153,Savings,Travel,8476.18,Carl Pitts DVM,730 Jones Orchard,Hollandville,Nurse,10-12-1961,6119,-16.533851,-93.025098,Fraud Detected
+15-07-2024 19:57,8319385573,Business,Groceries,378.86,Jeffrey Hawkins,70073 Megan Plains Apt. 603,Lake Marcus,Salesperson,06-07-2006,5616,39.205077,-75.156955,No Fraud
+30-12-2023 08:37,7862582912,Checking,Utilities,3375.32,Joshua Harris,88865 Kline Corner Apt. 731,West Kaitlin,Teacher,11-04-1964,4349,85.175718,69.179734,No Fraud
+11-08-2024 16:10,5078386572,Checking,Groceries,8625.28,Jeremy Jacobs,724 Brenda Squares,East Robertburgh,Salesperson,28-11-1997,1488,12.274504,104.261296,Fraud Detected
+25-06-2024 07:29,1206041114,Checking,Utilities,3625.47,Debbie Hall,504 Robin Radial,Rowebury,Clerk,16-09-1964,6731,-29.35193,-29.437773,No Fraud
+21-10-2024 09:54,6073672613,Checking,Groceries,9499.14,Richard Garcia,568 Andrews Prairie,Port Wanda,Doctor,17-02-1994,5055,44.728157,149.938672,Fraud Detected
+05-02-2024 14:25,7617537408,Checking,Clothing,1567.73,Danielle Mitchell,17530 Mary Lane Apt. 956,South Michaelfurt,Nurse,23-08-1977,2170,-48.981893,11.961544,Fraud Detected
+11-07-2024 05:21,7779825910,Business,Food,4308.12,Mary Harmon,4671 Winters Stream Suite 332,South Angel,Engineer,07-06-2005,6190,41.583559,-25.432034,No Fraud
+12-07-2024 04:10,5631999773,Savings,Clothing,8222.76,Shannon Martinez,575 Meadows Hills,Carterfort,Teacher,03-10-1986,8532,-61.455194,-26.972947,Fraud Detected
+08-10-2024 14:29,3432677287,Checking,Utilities,5975.55,Bailey Mclaughlin,5593 Smith Dale,West Joann,Doctor,06-04-1989,7339,-8.481758,75.566459,Fraud Detected
+06-09-2024 06:32,2167009846,Business,Travel,2804.93,Michael Warner,56231 Johnston Green,South Adam,Engineer,06-05-1998,4420,-80.872004,-123.999422,Fraud Detected
+20-10-2024 10:26,3187945732,Savings,Clothing,6246.27,Connie Decker,60921 Taylor Forks Apt. 755,New Mary,Salesperson,17-08-1995,2672,40.430371,116.042406,Fraud Detected
+04-02-2024 15:39,2097854209,Savings,Electronics,7684.42,Joseph Leonard,559 Carlos Inlet Apt. 035,Brittanyburgh,Doctor,23-09-2006,9723,-42.475392,41.947076,Fraud Detected
+01-08-2024 02:07,3589079541,Checking,Groceries,3560.83,Mark Mitchell,722 Julie Pass Apt. 266,West Kellyfort,Driver,22-02-1996,8125,-8.724108,147.425259,Fraud Detected
+28-12-2023 15:51,7123183087,Savings,Food,6331.82,Robert Tran,79461 James Point Suite 692,Port Edward,Nurse,31-05-2004,4524,-56.374499,-154.04376,Fraud Detected
+21-12-2023 04:32,3331161453,Savings,Travel,8776.41,Kevin Johnson,9686 Logan Junction Apt. 604,Melissafort,Engineer,21-01-1986,8636,-13.32729,173.52205,Fraud Detected
+05-07-2024 06:24,1090974686,Checking,Travel,2723.19,James Daugherty,632 Kara Terrace Suite 249,Donaldstad,Engineer,16-04-1994,8918,-17.031093,41.052635,No Fraud
+21-01-2024 07:48,6129779585,Business,Groceries,4303.43,Angela Hubbard,344 Samantha Parkway Suite 309,South Beverlyside,Engineer,27-03-1981,8743,57.531677,136.88008,No Fraud
+11-08-2024 10:35,9321551945,Checking,Food,5490.41,Patricia Hudson,9784 Vaughan Knoll Apt. 025,Port Christopherchester,Salesperson,11-04-1987,5689,-81.457866,62.446889,Fraud Detected
+27-09-2024 17:53,0312481855,Business,Clothing,5193.07,Cindy Oconnor,134 Larson Camp,Lake Kelly,Teacher,27-04-1985,5867,-71.419884,-146.557636,Fraud Detected
+05-02-2024 07:00,5436983794,Business,Food,998.36,Olivia Gomez,51743 Ford Park Apt. 451,New Pamela,Doctor,18-01-1990,3049,6.710289,-103.96044,No Fraud
+08-10-2024 03:51,3482313555,Checking,Food,7479.37,Lori Lester,9493 Tara Circles Apt. 540,Ryanchester,Engineer,13-09-1962,7851,-44.946218,-88.683097,Fraud Detected
+07-08-2024 07:36,7047056228,Savings,Travel,140.37,Roy Fox,6658 Troy Dam,West Rhonda,Driver,28-01-1970,4648,-24.246589,173.881419,No Fraud
+20-06-2024 16:06,7629193839,Checking,Electronics,4046.32,Jesus Smith,894 Jill Islands,Anthonychester,Driver,19-01-2000,5657,-29.049001,-62.951528,Fraud Detected
+19-12-2023 13:08,6799117550,Business,Food,1126.08,Matthew Guerrero,68186 Jon Dale Apt. 213,East Angela,Salesperson,28-11-1998,1716,44.388442,-133.921985,No Fraud
+30-09-2024 05:25,8735165099,Savings,Travel,8908.21,Troy Castillo MD,0816 Austin Turnpike Suite 116,Andrewmouth,Clerk,23-03-1963,6792,88.501354,169.499674,Fraud Detected
+11-12-2023 04:03,6191008441,Business,Clothing,370.75,Deanna Munoz,207 Ivan Meadow,Mendezton,Salesperson,14-05-1998,5804,-47.84303,-112.725257,Fraud Detected
+06-07-2024 03:12,3175569612,Checking,Clothing,6596.65,Samantha Floyd,9667 Derrick Cliff Apt. 774,Port Kristenshire,Nurse,07-02-1977,2883,-4.635247,20.641483,Fraud Detected
+10-11-2024 12:38,8420451245,Business,Groceries,9474.33,Anthony Johnson,958 Laura Extension Suite 061,Solisberg,Nurse,08-03-1957,3639,-3.724731,-71.093167,Fraud Detected
+16-08-2024 12:54,4521043139,Savings,Utilities,5882.49,Tonya Cooper,07785 Gordon Prairie,East Natashastad,Nurse,05-06-1994,8324,87.537076,-107.390671,Fraud Detected
+06-03-2024 15:52,2679338119,Checking,Utilities,1701.26,Nicholas Barrett,4308 Davis Estates Suite 529,South Jermaine,Doctor,18-07-1964,5542,-9.326253,118.515035,No Fraud
+09-10-2024 17:59,4369685051,Checking,Groceries,8526.25,Michael Torres,1272 Sara Meadow Suite 708,Lake Jacquelineton,Teacher,20-08-1983,4496,-25.507754,-2.217592,Fraud Detected
+01-12-2023 00:51,0189503965,Business,Electronics,2323.35,Joshua Oconnor,608 Wang Port Suite 909,South Kellychester,Clerk,29-04-1979,8883,-6.10972,-28.684697,No Fraud
+20-02-2024 06:20,4902932627,Savings,Electronics,5925.9,Alex Burton,2477 Evans Park,Virginiaborough,Engineer,20-12-1965,7466,-16.141069,111.071189,Fraud Detected
+26-02-2024 18:55,6963399832,Checking,Clothing,6134.63,Andrew Perez,21036 James Station,Port Nicole,Teacher,15-06-1977,8818,17.73231,-174.299313,Fraud Detected
+20-08-2024 09:21,2700154131,Savings,Utilities,6648.65,Andrea Brown,83488 Christina Lodge,Jonathanfort,Salesperson,13-05-1974,7109,84.425398,48.982399,Fraud Detected
+24-08-2024 22:11,4497500552,Business,Travel,7380.71,Jenny Stafford,119 Perkins Union,Curryfort,Driver,01-09-1963,7053,-75.292267,-161.423279,Fraud Detected
+02-04-2024 08:53,0059124381,Checking,Clothing,7076.88,Jeffrey Howard,017 Bell Loop Apt. 038,Arroyoborough,Teacher,27-06-1958,7976,22.761962,101.969956,Fraud Detected
+20-12-2023 13:15,3467002844,Checking,Electronics,974.43,Gary Hatfield,025 Lee Squares,Mitchellport,Doctor,21-08-1991,5351,-58.156131,32.916405,Fraud Detected
+25-06-2024 11:12,7261277842,Business,Utilities,5237.59,Janet Ortiz,2125 Rachel Union,Robinport,Salesperson,20-05-2005,8988,-53.892097,1.394277,Fraud Detected
+16-02-2024 12:08,6903973089,Checking,Groceries,9263.43,Joseph Fitzgerald,91446 Edwards Landing,Strongside,Teacher,14-01-1999,6747,59.423094,-154.807127,Fraud Detected
+02-10-2024 09:43,8832484708,Checking,Groceries,6231.21,Julie Williams,833 David Way,North Stefanie,Driver,17-02-1990,9230,-41.091622,9.448389,Fraud Detected
+14-12-2023 15:02,8794523959,Checking,Groceries,2376.56,Jennifer Myers,24903 Jennifer Light Suite 483,Jacksonfort,Nurse,09-01-1994,1400,3.56921,-171.971604,No Fraud
+16-05-2024 16:37,9196391505,Checking,Utilities,2144.09,Charles Melton,23609 Davis Creek,Lake Danielle,Doctor,04-02-1977,8403,14.624789,155.812911,No Fraud
+30-06-2024 04:18,9610045685,Business,Utilities,9828.19,Morgan Hernandez,6311 Anderson Plaza,East Peterburgh,Teacher,02-12-1984,3747,52.685517,-151.462899,Fraud Detected
+22-05-2024 04:21,1972621657,Checking,Groceries,6753.21,Ryan Hoover,4809 Sullivan Isle Apt. 558,Michaelhaven,Driver,01-04-2003,5474,-87.468067,36.04945,Fraud Detected
+07-11-2024 12:41,9353161999,Checking,Utilities,6379.38,Alex Drake,3759 Sanders Drive Suite 333,New Amanda,Engineer,05-03-1986,4249,14.367474,171.425417,Fraud Detected
+25-06-2024 19:04,8053150088,Business,Clothing,5355.09,Richard Sutton,06871 Combs Route Suite 933,Perezbury,Doctor,15-05-2000,9002,42.413081,102.937619,Fraud Detected
+21-11-2023 11:48,0227090477,Business,Food,9237.72,Blake Pennington,48010 Larry Station,Rosehaven,Engineer,18-10-1971,1183,62.022213,-16.351647,Fraud Detected
+12-01-2024 15:06,6539694249,Checking,Electronics,7332.64,Lisa Ellis,3702 Montgomery Trafficway,New Rebeccatown,Nurse,07-04-1962,5344,20.246848,156.095815,Fraud Detected
+01-03-2024 04:43,0037433277,Savings,Utilities,9554.93,Lance King,3085 Downs Crescent,North Noahstad,Doctor,02-10-1983,5281,31.55321,-55.455263,Fraud Detected
+02-02-2024 03:53,1512453993,Savings,Food,2510.45,Morgan Johnson,518 Porter Loaf,Lake Tiffanyton,Doctor,05-11-1977,7592,-18.363262,-24.525794,No Fraud
+12-03-2024 08:14,3743383783,Savings,Utilities,2802.92,Amanda Davis,6390 Taylor Lock Suite 484,New Cynthia,Clerk,11-04-1991,5210,-42.961255,-55.793485,No Fraud
+17-03-2024 21:33,3028038295,Savings,Food,9710.74,Chris Young,8190 Kennedy Forges,Kaitlynburgh,Nurse,23-10-1988,1181,-84.122796,113.157696,Fraud Detected
+25-06-2024 18:11,2155663568,Checking,Groceries,568.64,Nicolas Sullivan,8298 Francisco Unions,South Tinaborough,Nurse,16-01-1990,7266,-55.916102,80.592253,No Fraud
+13-10-2024 03:00,0179889699,Business,Utilities,6427.37,Johnathan Long,507 Lee Club Apt. 936,Michellefort,Engineer,30-04-2003,1817,-66.809761,176.805054,Fraud Detected
+25-08-2024 17:56,9919370863,Checking,Travel,2595.04,Steven Pierce,0623 Laura Centers,Port Williamfort,Engineer,03-08-2001,1717,-27.336711,109.498318,No Fraud
+01-05-2024 02:46,4396682150,Savings,Clothing,636.66,Patricia Duncan,87448 Wilson Prairie,Port James,Engineer,06-01-1991,1154,58.358121,-152.518476,No Fraud
+28-11-2023 20:29,5253515174,Business,Utilities,8830.74,Michael Bryant,39502 Harper Stravenue,Port Emilyburgh,Teacher,01-09-1994,7508,-51.81829,21.566613,Fraud Detected
+16-08-2024 02:36,1852791495,Checking,Electronics,5036.98,Jennifer Crawford,8554 Alexander Point Apt. 605,North Jaimeville,Doctor,11-09-1995,8138,-25.968783,-58.630931,Fraud Detected
+12-07-2024 08:22,8873948473,Checking,Groceries,6837.34,Patrick Johnson,613 Danielle Plaza Suite 485,Jessicamouth,Doctor,24-09-2005,7352,89.645172,149.394324,Fraud Detected
+09-11-2024 17:39,9709990052,Checking,Utilities,673.06,Lauren Parsons,34517 Sylvia Trail,West Cody,Clerk,16-04-1980,2865,89.203392,-173.6295,Fraud Detected
+30-12-2023 09:36,4248755305,Checking,Utilities,2804.01,Michael Clark,18214 Mack Fords,North Trevor,Teacher,20-08-1974,6352,-19.253031,-144.372652,Fraud Detected
+09-12-2023 14:24,8085861520,Business,Food,6643.52,Gina Good,1092 Alexis Ville,East Chadland,Nurse,25-12-1954,3113,-14.398793,86.874777,Fraud Detected
+01-06-2024 01:56,9735710257,Business,Food,5792.46,Christine Knight,42399 Carla Islands,East Michael,Clerk,11-03-1998,6115,-79.860252,-133.575006,Fraud Detected
+18-01-2024 07:21,5087604355,Savings,Clothing,6883.61,Warren Middleton,8982 Holmes Highway Apt. 671,Andreaview,Driver,21-12-2004,1276,36.202303,-111.183257,Fraud Detected
+07-02-2024 09:11,2439511579,Checking,Utilities,8237.58,Michelle Maldonado,2574 Bradley Loaf,Port David,Engineer,18-10-1990,1519,-18.412914,-132.133923,Fraud Detected
+23-09-2024 12:06,0453384534,Checking,Electronics,592.42,Thomas Lam,3819 Michael Falls,North Marie,Salesperson,09-05-1982,3045,-81.391827,-170.550362,Fraud Detected
+11-01-2024 12:29,8777565902,Business,Electronics,4825.78,Paul Smith,52991 Charles Rue Apt. 936,Andreaburgh,Driver,25-09-1994,4271,-17.922998,146.602966,No Fraud
+21-02-2024 01:31,6106148079,Checking,Clothing,2050.94,Krystal Farley,511 Weaver Ranch,South Robertstad,Engineer,27-09-1982,4740,50.449023,-20.06806,No Fraud
+22-11-2023 04:17,8824947090,Checking,Travel,3832.48,Mario Morris,637 Chad Streets Apt. 079,Lake Melanieberg,Nurse,20-02-1996,2425,-15.680556,80.099606,No Fraud
+05-11-2024 09:29,3016889652,Business,Clothing,4898.87,Lindsay Archer,141 Duane Field Apt. 807,Cassieside,Nurse,14-05-1986,1113,75.702559,76.823568,No Fraud
+09-12-2023 05:21,8895101404,Savings,Electronics,6883.45,Charles Williams,37392 Janet Fields,Tracihaven,Engineer,11-10-1967,7162,-26.901638,-71.258918,Fraud Detected
+01-12-2023 08:03,4417019501,Business,Travel,7689.59,Timothy Fry,13271 Stevens Way,Jesusside,Clerk,23-01-2001,4206,80.652182,111.265886,Fraud Detected
+12-05-2024 06:13,0201802751,Savings,Utilities,4546.77,Dr. Robert Osborne,24494 Boyer Drive,Port Dennis,Clerk,12-05-1994,9437,57.250868,-2.481434,Fraud Detected
+10-04-2024 10:36,7477593865,Business,Utilities,9153.77,Chelsea Dunn,07272 Mark Mews,South Sharon,Salesperson,04-10-1978,1013,-82.612581,14.848133,Fraud Detected
+30-11-2023 11:49,9258732868,Savings,Groceries,5704.22,Travis Thompson,43287 Steven Ports,Martinezside,Driver,22-09-1960,5416,73.013932,-25.102786,Fraud Detected
+14-04-2024 15:22,5501758836,Business,Groceries,4588.74,Matthew Moore,406 Johnson Forges Apt. 132,North Matthew,Engineer,06-11-1955,1089,24.29148,-166.148542,No Fraud
+02-09-2024 21:27,4230935676,Checking,Travel,8702.15,Jonathan Hogan,711 Torres Plaza Suite 998,West Coryfurt,Teacher,14-04-1998,3932,-86.923728,-59.917712,Fraud Detected
+10-03-2024 05:37,3249289075,Business,Electronics,8511.6,Nicole Baker,7923 Villanueva Court Suite 216,Delgadoport,Nurse,02-10-1965,6925,-12.522954,42.517077,Fraud Detected
+29-04-2024 16:07,5136542459,Checking,Utilities,1642.05,Jeffrey Ewing,2620 Valerie Falls,East Briannafort,Doctor,07-02-1962,8565,-89.717113,49.245628,No Fraud
+21-10-2024 05:55,3541162623,Savings,Clothing,6752.57,Theresa Medina,622 Hill Meadows,Duncanville,Salesperson,25-08-1969,3664,55.966474,-124.190278,Fraud Detected
+22-06-2024 09:17,3493389562,Savings,Electronics,2873.71,Wanda Lee,2899 Davis Gardens,South James,Doctor,16-05-2002,2673,85.733306,46.674267,No Fraud
+29-06-2024 07:25,8530933768,Business,Clothing,4164.47,Rebecca Kirk,85409 Pham Heights,Lake Debra,Engineer,06-11-1985,8844,42.167007,-53.262384,No Fraud
+03-07-2024 16:31,7992006348,Savings,Travel,272.55,Brittney Guerrero,972 William Common Suite 045,Murraytown,Teacher,27-07-1982,3809,-40.106549,44.643989,No Fraud
+16-02-2024 01:43,0350919482,Checking,Electronics,8862.74,Kristine Ward,76636 Thomas Trace,South Rebeccatown,Engineer,05-01-1999,1182,21.795891,108.164525,Fraud Detected
+14-03-2024 10:57,8839353111,Checking,Electronics,9877.33,Kristina Jenkins,5152 Deborah Lake Apt. 601,North Jenniferchester,Driver,13-07-2000,7809,64.044729,-134.404268,Fraud Detected
+14-06-2024 21:54,1412330661,Savings,Electronics,462.02,Regina Perez,62317 Jacob Falls,Briannaborough,Nurse,15-01-1965,4379,-88.024259,1.969685,Fraud Detected
+27-03-2024 09:14,0294069002,Business,Utilities,8105.08,Joseph Pugh,8090 Thomas Extensions,Andreaport,Clerk,20-02-1988,5961,-78.60726,104.958348,Fraud Detected
+27-09-2024 16:45,2968457546,Business,Groceries,700.4,Lynn Burton,24784 Michael Walks Suite 811,Gonzaleztown,Doctor,07-02-1991,4428,78.456755,-4.321044,No Fraud
+09-12-2023 06:47,0863301906,Business,Groceries,3895.41,Nicholas Wright PhD,5883 Carl Loaf,East Tamara,Teacher,15-06-1954,8408,-26.593672,-67.143401,No Fraud
+11-08-2024 23:56,9075691141,Business,Clothing,7797.96,Tony House,494 Kimberly Shore Apt. 224,Hollyborough,Clerk,08-04-1957,4125,3.488638,-114.925288,Fraud Detected
+29-04-2024 06:13,4907451878,Business,Utilities,7345.89,Jerome Manning,9662 Francisco Cliff,Port Carrie,Engineer,11-08-1993,5068,39.223795,-14.385089,Fraud Detected
+22-06-2024 15:13,3239327279,Checking,Groceries,5069.46,Jordan Roman,795 Douglas Viaduct Suite 230,Port Cesar,Driver,23-06-1967,7815,44.342806,-100.33523,Fraud Detected
+04-04-2024 16:08,8449874926,Business,Travel,1110.37,Tina Martin,78984 Bryan Greens Apt. 280,Marialand,Teacher,22-07-1985,6451,2.348198,-121.647435,No Fraud
+17-07-2024 20:56,4188107729,Checking,Travel,94.32,Tanya Walters,76995 Tara Brooks Suite 414,South Jackie,Clerk,30-10-1966,5043,-31.08719,-156.778312,No Fraud
+30-06-2024 17:38,8669318812,Business,Food,4090.33,Dawn Macias,86123 Eric Pike Suite 366,East Elizabeth,Nurse,23-03-1956,3159,-75.819619,25.277874,No Fraud
+28-08-2024 16:07,9497539720,Checking,Clothing,5606.35,Lisa Davis,3445 Anthony Valleys Apt. 673,Johnsonhaven,Teacher,18-03-1993,4562,80.252565,-24.647907,Fraud Detected
+12-05-2024 06:33,3083062114,Savings,Groceries,3401.59,Adam King,9125 Michael Row,New Michaelberg,Engineer,18-11-1991,1559,-15.005473,82.450783,No Fraud
+02-11-2024 00:41,2099192902,Business,Clothing,8881.65,Jasmine Rowe,3370 Douglas Junctions,Richardtown,Driver,02-10-1998,5555,-11.096412,-111.517777,Fraud Detected
+11-03-2024 06:54,1051266510,Savings,Groceries,5868.97,Jean Beard,1409 Kelly Throughway,Port Joshuatown,Clerk,15-08-1955,7079,76.721365,-4.144698,Fraud Detected
+03-04-2024 03:29,5843369199,Checking,Utilities,8502.03,John Gallegos,05686 Darrell Unions Apt. 328,East Ashleytown,Doctor,02-07-1963,9609,19.27422,-163.654783,Fraud Detected
+26-10-2024 11:12,8808172265,Checking,Travel,6060.8,Michael Murphy,309 Stanton Port Apt. 442,Fernandezport,Salesperson,05-01-1956,5245,-41.838034,67.361294,Fraud Detected
+21-11-2023 01:26,0223938027,Savings,Utilities,8499.82,John Boyd,63136 Smith Summit,North Veronicachester,Engineer,12-04-1958,3735,-19.23264,175.444977,Fraud Detected
+11-08-2024 08:38,8911627498,Savings,Clothing,2271.84,Keith Reed,3191 Garcia Meadows Suite 386,East Zachary,Teacher,09-11-1956,3143,-32.841647,-100.724526,Fraud Detected
+25-04-2024 10:44,6182151327,Savings,Utilities,5271.45,Connor Rodriguez,60688 Brian Forks Suite 304,Port Christopher,Nurse,21-06-1970,4867,20.9283,132.877889,Fraud Detected
+25-11-2023 16:38,0161659604,Business,Food,9951.94,Amanda Hebert,369 Kevin Land,Patriciabury,Teacher,27-10-1976,1308,-18.403844,153.917728,Fraud Detected
+16-01-2024 12:21,2578143152,Checking,Food,6250,Theresa Edwards,9500 Cassidy Grove Suite 682,North Amyfurt,Salesperson,05-09-1963,6611,-65.467189,-146.489417,Fraud Detected
+31-03-2024 01:33,6037445480,Savings,Travel,813.66,Victoria Hubbard,6494 Joseph Stravenue Suite 255,Robertstad,Engineer,08-08-1976,1769,-20.140665,-108.266947,No Fraud
+15-09-2024 17:36,3376562468,Checking,Electronics,6913.62,Michael Larson,7862 House Trail Suite 423,South Christopherport,Engineer,29-08-1983,1775,-37.033504,-114.362734,Fraud Detected
+04-07-2024 13:39,0391459629,Checking,Groceries,4284.34,Eric Brown,60072 Amanda Mission Suite 962,Hoganberg,Driver,11-04-1957,1489,37.986239,179.961162,No Fraud
+20-09-2024 10:39,8678523404,Business,Electronics,6127.91,Cesar Castillo,80854 Martin Isle Apt. 170,Crystaltown,Salesperson,17-07-1971,2584,34.124789,-155.818764,Fraud Detected
+22-12-2023 13:02,4217391426,Savings,Travel,5936.24,Pamela Williams,505 Chandler Prairie,Janetfort,Engineer,28-04-1998,8931,64.106365,-18.447188,Fraud Detected
+24-02-2024 06:48,1733601887,Business,Groceries,9169.88,Amanda Peters,168 Rodriguez Light,West Julie,Teacher,06-04-1995,3426,-38.636301,149.790784,Fraud Detected
+20-05-2024 18:54,9510300263,Checking,Food,1304.98,Lynn Herring,1659 Haas Island,East Keith,Clerk,26-06-1973,9082,23.31772,129.581624,No Fraud
+14-04-2024 05:00,5126764912,Savings,Clothing,2949.87,Kevin Miller,8631 Louis Overpass,West Lisa,Teacher,18-07-1963,3941,-9.862916,19.952911,No Fraud
+28-01-2024 14:38,8164101883,Savings,Utilities,1340.31,Robin Harris,6876 Shannon Islands Suite 298,South Gabriellefurt,Nurse,23-04-1967,8158,-54.865678,-17.215267,No Fraud
+11-10-2024 08:05,8432775611,Checking,Travel,1775.21,Michael King,216 Theresa Extensions,Millerhaven,Teacher,14-06-1970,2602,-27.348607,-157.566285,No Fraud
+13-06-2024 20:53,7373204233,Business,Food,9089.78,Timothy Lutz,6220 James Cliff,North Alice,Driver,24-05-1966,6185,-52.122148,-67.318318,Fraud Detected
+26-08-2024 21:40,8211314544,Checking,Clothing,9607.41,Steven Tran,7281 Berry Manors Suite 629,Fischerburgh,Teacher,25-11-1994,5478,-7.858441,-134.991354,Fraud Detected
+08-07-2024 09:33,9295277714,Savings,Food,9117.11,Kevin May,23766 John Lodge Suite 218,Rogersland,Salesperson,27-09-2002,3248,-64.746452,-147.391698,Fraud Detected
+21-03-2024 19:46,9373525527,Checking,Clothing,3131.87,Peter Meyers,8694 Kelly Locks Suite 048,South Christopherborough,Nurse,14-02-1989,7459,-63.375873,-153.158358,Fraud Detected
+13-08-2024 13:41,3732154165,Checking,Utilities,5425.01,Matthew Bryant,843 Jennifer Mountain,Johnmouth,Driver,11-04-1968,2092,48.173441,51.256611,Fraud Detected
+03-12-2023 13:11,3772517373,Checking,Utilities,7397.51,Jimmy Moore,995 Tammy Pike,East Mark,Clerk,10-06-1957,3978,45.091924,-84.657256,Fraud Detected
+15-02-2024 10:28,0760041499,Checking,Food,3669.47,Matthew Alvarez,36540 Cheryl Turnpike,Katherineberg,Teacher,16-06-1986,4209,-66.405087,-8.329694,No Fraud
+27-09-2024 11:16,1355294966,Savings,Utilities,8547.6,Kimberly Hoover,39526 Jones Rue Suite 518,Jacquelineland,Driver,06-04-1977,3043,-5.678935,104.050484,Fraud Detected
+18-04-2024 15:57,9753301012,Savings,Travel,9642.21,Robert Miller,98477 Miranda Mission Suite 002,North Mario,Teacher,08-04-1980,6891,76.303581,115.931047,Fraud Detected
+05-11-2024 17:54,0324797453,Business,Travel,7415.29,Harold Hayes,10366 Michael Street Suite 270,Lake Jennifermouth,Salesperson,08-06-1998,2906,-13.247863,-37.147614,Fraud Detected
+23-10-2024 15:42,8251878393,Checking,Food,6275.17,Kayla Archer,694 Vanessa Stravenue,Amyshire,Driver,01-01-1971,7759,62.967954,-50.286618,Fraud Detected
+13-03-2024 20:34,6428294962,Checking,Electronics,6679.87,Barbara Stewart,77108 Brady Estates Suite 575,Carrollview,Driver,26-04-1975,9970,-53.939454,-73.153328,Fraud Detected
+07-06-2024 12:59,8847156506,Savings,Electronics,252.78,Nicholas Smith,6206 Brown Station,South Scottmouth,Clerk,22-07-1959,2564,11.672678,56.411908,No Fraud
+28-12-2023 03:43,5282128771,Checking,Utilities,1580.97,Cheryl Gutierrez,872 Eric Lodge Apt. 593,Rachelberg,Clerk,12-03-1982,7733,-55.14287,93.439141,Fraud Detected
+09-02-2024 15:03,4597156417,Business,Travel,8174.23,Eric Price,0188 Potter Parkways,Martinezport,Salesperson,31-01-1999,6538,70.994716,-162.107858,Fraud Detected
+14-06-2024 06:37,0592212340,Business,Food,7027.89,Randall Dawson,86459 Keith Stream Apt. 259,South Christian,Engineer,18-12-1990,1118,45.953443,41.851369,Fraud Detected
+29-08-2024 00:07,6321903894,Checking,Food,1677.68,Russell Jones,1618 Pamela Hollow Apt. 862,Reedtown,Doctor,07-12-1968,4435,78.11802,15.760706,No Fraud
+07-07-2024 20:40,5432019415,Business,Utilities,7273.23,Henry Winters,42184 Kimberly Meadow Apt. 325,West Christopherland,Engineer,22-04-1998,6661,71.221308,-12.56058,Fraud Detected
+01-07-2024 22:31,6082695911,Savings,Clothing,5009.66,Megan Hart,37587 Chavez Mission,Port Kathyview,Engineer,02-10-1962,6226,73.54647,-39.494355,Fraud Detected
+20-01-2024 00:00,5373196754,Business,Utilities,9685.28,Jennifer Johnson,17494 Greene Spring,Jenniferport,Driver,26-03-1985,4967,-47.547108,179.931958,Fraud Detected
+20-03-2024 02:22,4970177303,Business,Travel,4902.52,Cheryl Hughes,36465 Brown Mills Apt. 534,West Jonathan,Teacher,21-08-2002,6880,-24.729401,81.47418,No Fraud
+23-02-2024 03:46,3937754668,Business,Clothing,4130.48,Caleb Bell,654 Ruiz Shores Suite 956,North Matthewchester,Nurse,14-05-1995,2065,-48.975305,141.675258,Fraud Detected
+27-02-2024 06:07,3543913589,Business,Clothing,8532.04,Luis Valdez,004 Jeff Points,Lake Connieview,Doctor,06-03-1960,1451,9.454155,34.624772,Fraud Detected
+26-08-2024 01:52,1420106843,Checking,Groceries,8237.18,Jesus Spencer,17856 Kelly Mountains,Bartonberg,Engineer,23-11-1958,6610,75.072559,-112.720528,Fraud Detected
+30-05-2024 16:09,2042129909,Checking,Clothing,293.53,Kathleen Miller,5060 Vincent Forge Apt. 662,Ryanhaven,Engineer,17-10-1986,6855,73.431043,-13.114215,Fraud Detected
+01-10-2024 07:59,5638817296,Business,Electronics,6324.15,Scott Gibbs,422 Edward Ville Apt. 698,Kelliestad,Teacher,06-06-1978,7637,65.559051,173.032232,Fraud Detected
+26-05-2024 18:17,4104577328,Savings,Electronics,1619.07,Deborah Wong,47643 Douglas Shoals,Collinsview,Doctor,11-06-1971,9654,-5.659275,-110.780153,No Fraud
+02-01-2024 16:40,2089444227,Savings,Clothing,51.14,Ronald Cook,5441 Lee Bypass,East Sarahstad,Teacher,18-03-1981,7722,30.52634,-122.701964,No Fraud
+06-05-2024 15:25,3792452578,Business,Utilities,3281.94,Kaitlin Johnson,23614 Nicole Lodge,Margaretfurt,Doctor,09-01-1988,2083,6.535705,140.410858,No Fraud
+30-04-2024 15:51,1080644895,Savings,Clothing,2051.99,Lori Mitchell,327 Donald Isle,Vegatown,Salesperson,13-11-1985,2630,-81.139634,175.732024,No Fraud
+18-03-2024 09:33,2891357816,Checking,Electronics,9580.26,James Moore,7558 Sara Plaza Apt. 362,Wilkersonview,Driver,22-03-1966,4421,-40.989638,-57.732966,Fraud Detected
+25-01-2024 13:51,9344564111,Business,Utilities,1269.19,Bridget Thompson,0096 Ford Springs,Jakebury,Doctor,12-03-1981,4183,-87.480191,-179.295475,No Fraud
+08-08-2024 00:43,0422193961,Business,Utilities,9721.95,Margaret Sanchez,6706 Richard Stream,New Collinville,Doctor,12-07-1985,2661,71.951085,39.758431,Fraud Detected
+02-05-2024 18:39,0910528535,Business,Clothing,4553.64,Lori Dougherty,3211 Michael Stream,Jacobfurt,Teacher,29-12-1962,6679,-72.506545,172.590003,Fraud Detected
+10-09-2024 07:28,4954899424,Savings,Electronics,619.95,Dr. Michael Williams,82427 Jamie Forks,East Laurafort,Salesperson,06-12-1980,8929,72.593371,-25.971808,Fraud Detected
+11-02-2024 13:13,9987849005,Business,Electronics,4876.15,Douglas Jackson,514 Rodriguez Crossing Suite 348,Yorkshire,Salesperson,06-02-1985,1323,58.041639,-129.690773,No Fraud
+19-07-2024 01:01,6557224285,Checking,Electronics,1608.49,Darrell Johns,7637 James Alley,Port Jeffreyburgh,Salesperson,14-05-1969,5730,67.75345,94.391583,Fraud Detected
+29-06-2024 19:24,3894336226,Savings,Travel,3534.02,Shawn Taylor,8941 Andrew Falls,North Angelica,Clerk,14-09-2005,6542,8.766566,-75.728734,No Fraud
+25-02-2024 15:57,1971086316,Savings,Groceries,2996.7,Alexis Conrad,35401 Vang Summit Apt. 018,Michaelberg,Salesperson,20-11-1973,5103,10.429354,127.771738,No Fraud
+12-07-2024 00:36,9165582187,Checking,Food,8690.83,James Solis,29052 David Landing,New Heathermouth,Doctor,14-11-1961,2891,-33.460505,-176.502833,Fraud Detected
+19-04-2024 03:24,8331914035,Checking,Groceries,7641.01,Mrs. Samantha Hicks MD,288 Vega Canyon,East Gabrielle,Teacher,06-05-2002,2125,-2.357082,32.761288,Fraud Detected
+16-04-2024 18:05,1066455932,Checking,Utilities,6481.18,Ashley Carr,7700 Blevins Lake,New Matthewtown,Salesperson,28-04-2005,7426,-7.969061,-145.675649,Fraud Detected
+21-04-2024 04:38,8330585096,Business,Groceries,500.04,Megan James,213 Trevor Extensions Apt. 172,Carolinehaven,Driver,04-05-1977,4225,36.098665,-36.395765,No Fraud
+21-06-2024 06:37,8796844872,Savings,Clothing,204.57,Jeffrey Mcintyre,234 Walker Prairie,Lopezhaven,Engineer,31-03-1998,4100,35.599388,32.276385,No Fraud
+23-02-2024 05:21,8534429452,Savings,Clothing,7980.54,David Taylor,2160 Hall Circle Apt. 619,Michaelside,Nurse,15-05-1991,1325,13.636088,18.329494,Fraud Detected
+17-08-2024 13:39,5000567283,Savings,Groceries,7218.24,Kim Jones,597 Stewart Throughway Apt. 035,Westmouth,Salesperson,05-05-1965,3576,54.875468,-112.808403,Fraud Detected
+05-11-2024 04:49,2974887391,Savings,Electronics,5554.92,Matthew Church,387 Rivera Drive Apt. 953,New Kennethfort,Driver,02-07-1988,7085,-81.664044,-160.964411,Fraud Detected
+27-07-2024 09:29,3777730347,Checking,Electronics,493.35,Jeffrey Ruiz,6555 Alex Lane Suite 882,Brownchester,Salesperson,19-12-1980,5674,-69.568578,23.045618,No Fraud
+21-02-2024 13:35,9149230977,Savings,Clothing,8854.01,James Brewer,43190 Marshall Greens,South Alice,Engineer,29-03-1977,7143,5.174669,-55.085574,Fraud Detected
+17-09-2024 20:28,6377005543,Savings,Utilities,102.72,Kevin Houston,6665 Mikayla Cape Suite 419,Port Annshire,Clerk,27-09-1970,5312,35.296635,40.676271,No Fraud
+12-12-2023 20:31,7252048869,Savings,Food,2575.13,Dr. Jacqueline Johnson DDS,758 Castro Meadows Apt. 171,North Annabury,Nurse,27-11-1974,9251,-2.482045,173.572784,Fraud Detected
+08-09-2024 11:42,1845639974,Checking,Food,6416.05,David Williams,2254 Copeland Road Suite 933,West Dalefurt,Clerk,14-06-1996,6779,10.645027,-117.566503,Fraud Detected
+09-05-2024 00:41,5754734296,Business,Electronics,8756.28,Robert Maynard,31019 Christopher Park Suite 092,Patelburgh,Salesperson,13-01-1989,8411,-33.169794,113.942186,Fraud Detected
+23-07-2024 20:15,4995187243,Checking,Clothing,4252.11,Shawn Williams,19449 Li Roads Apt. 191,Lake Adam,Nurse,19-09-1963,3487,64.79195,-158.437051,No Fraud
+19-10-2024 05:04,6540666172,Savings,Travel,7024.21,Alyssa Fisher,42836 Jason Port Apt. 793,North Carrie,Clerk,06-05-1956,8428,20.668304,-122.782795,Fraud Detected
+28-08-2024 10:58,9961202778,Savings,Food,7044.02,Jenna Middleton,196 Poole Lakes,South Rogerland,Salesperson,01-10-1954,9876,-70.648084,-52.820303,Fraud Detected
+27-06-2024 19:46,7774138289,Checking,Travel,6065.61,Lindsey Martin,0221 Nicholas Parks,Davishaven,Clerk,21-08-1988,5946,24.746036,142.166091,Fraud Detected
+03-03-2024 05:48,6195984567,Checking,Utilities,7191.48,Jason Lawrence,592 Clarence Spring Suite 979,Gonzalezfort,Teacher,08-01-1977,7808,6.464088,-14.819002,Fraud Detected
+23-10-2024 09:47,6713142913,Checking,Clothing,4631.45,Diane Gordon DVM,1994 Smith Crossing Apt. 498,Andreaborough,Salesperson,18-07-1965,2590,32.966017,61.225791,No Fraud
+04-04-2024 16:52,3775405190,Checking,Clothing,889.7,Mark Miranda,98317 Atkinson Fort Apt. 834,New Rosshaven,Nurse,16-10-1962,2529,14.790075,-58.984463,Fraud Detected
+15-03-2024 03:08,7778471151,Business,Travel,1081.96,Nicole Gonzalez,56132 Richards Lodge Suite 020,Sanchezport,Doctor,19-11-1959,6403,-5.754911,95.201794,No Fraud
+20-02-2024 06:01,9716317771,Savings,Utilities,4240.91,Cassandra Silva,187 Wallace View,West Crystal,Nurse,13-12-2004,2327,-63.422749,44.676612,No Fraud
+05-01-2024 15:18,0877973722,Business,Groceries,5944.79,Mark Carter,96549 Poole Mountain,Lake Cherylmouth,Salesperson,24-07-1977,9257,-54.516188,-52.648907,Fraud Detected
+21-09-2024 03:22,9560130514,Checking,Food,3978.1,Michael Adams,6469 Lee Cove,Jenkinston,Driver,03-04-1956,9131,68.445236,-104.208668,Fraud Detected
+12-04-2024 20:24,3354151274,Business,Clothing,7591.91,Hannah Anderson,2033 Mccall Forest,Leonardshire,Teacher,14-03-1997,7172,-82.145243,-132.582138,Fraud Detected
+07-12-2023 17:40,3470540946,Savings,Food,8448.51,Carol Jordan,06672 Cooley Roads Apt. 922,Wrightport,Salesperson,02-11-1973,7394,83.99899,26.634358,Fraud Detected
+01-01-2024 09:20,9067621786,Savings,Electronics,9463.11,Billy Page,08483 Kelly Ramp,Carlastad,Clerk,17-07-1954,7788,-35.911622,-39.774402,Fraud Detected
+12-02-2024 22:10,7329591114,Savings,Groceries,469.97,Paula Gardner,042 Oconnor Underpass Suite 940,Arielbury,Nurse,02-01-1983,1461,52.873957,-33.678974,Fraud Detected
+05-11-2024 16:36,0672098777,Business,Utilities,7119.4,Caroline Clark,72706 Rodriguez Isle Apt. 748,South Rita,Teacher,19-04-1998,9190,76.117548,42.10061,Fraud Detected
+21-04-2024 08:15,9682638770,Checking,Clothing,2952.41,Joseph Fuentes,13732 Hunt Ridge,Matthewborough,Doctor,07-10-1977,1544,87.961463,-147.612435,Fraud Detected
+06-02-2024 10:05,9195696880,Checking,Clothing,6038.75,Stephen Fitzgerald,24707 Brandt Hills Apt. 943,Farmerfort,Engineer,02-08-1991,9280,-2.409908,-22.148308,Fraud Detected
+09-10-2024 18:27,4042680220,Savings,Food,6773.12,Frances Wilson,888 Melinda Loaf Apt. 975,Fernandofort,Salesperson,13-06-1991,2335,-21.514223,108.810249,Fraud Detected
+21-08-2024 05:25,7063151070,Checking,Electronics,21.49,Sarah Ortiz,885 Aguilar Roads Suite 299,New Chris,Engineer,19-07-2001,3915,62.175368,85.604547,No Fraud
+08-03-2024 13:34,1681594923,Savings,Groceries,5391.18,Stephanie Peterson,060 Elliott Station,Nancyview,Nurse,01-11-2003,8528,-36.606745,-3.794262,Fraud Detected
+03-11-2024 15:16,6749666421,Savings,Travel,3550.6,Evelyn Neal,4639 Guerrero Brooks Suite 410,West Scottborough,Clerk,26-05-1957,1063,22.750505,46.831282,No Fraud
+30-12-2023 08:17,6308883813,Checking,Electronics,2429.78,Victoria Manning,695 Smith Crest Suite 509,Schmidtport,Clerk,13-01-1954,4670,-75.917076,-142.302122,No Fraud
+29-03-2024 04:01,1556060839,Business,Travel,4191.14,Spencer Riddle,1880 Bradley Stravenue Suite 088,Davisborough,Salesperson,21-02-1999,2400,51.039274,58.335973,No Fraud
+12-09-2024 11:53,1408832463,Business,Groceries,3620.36,Travis Hunt,57800 Lori Valley,Russellton,Nurse,13-01-1992,5157,-85.549477,15.236977,Fraud Detected
+21-05-2024 19:55,2557821400,Checking,Groceries,3921.58,Whitney Hess,6834 Jeffrey Mountain Suite 736,Lake Belinda,Engineer,29-02-1976,4988,39.163865,42.952648,Fraud Detected
+19-12-2023 12:35,1778732045,Savings,Food,2309.79,Brittany Smith,30907 Laura Isle Apt. 274,Brittanyside,Salesperson,01-11-1957,3895,-86.167498,-62.55135,Fraud Detected
+03-11-2024 20:17,4981439454,Checking,Food,9649.89,Michele Walls,13767 Williams Walks Apt. 791,North Teresa,Nurse,12-06-2003,3189,-80.82161,-30.807741,Fraud Detected
+28-05-2024 10:34,8240963031,Business,Utilities,8224.67,Melissa Holland,2225 Krause Stravenue Apt. 164,Samanthaland,Driver,01-03-1954,2817,-71.010177,127.571035,Fraud Detected
+16-09-2024 09:08,5101797916,Business,Utilities,7516.91,Matthew Holden,03109 Bradford Mountain Apt. 504,Laurieburgh,Driver,13-01-1971,2548,80.180188,-88.794316,Fraud Detected
+07-12-2023 09:49,0794958967,Business,Travel,5280.42,Michael Mendez,94034 Tamara Via,Port Craig,Salesperson,02-09-1957,6480,-54.786573,151.968506,Fraud Detected
+07-10-2024 13:29,2372678367,Checking,Groceries,1256.37,Ricky Smith,91668 Huang Ramp Suite 192,South Sara,Nurse,24-01-1961,5733,56.820958,57.249389,Fraud Detected
+07-09-2024 16:36,3826892280,Checking,Clothing,1693.37,Ruth Castillo,028 Drake Pines Apt. 626,Shannonhaven,Clerk,18-05-1991,8037,11.68347,95.028497,No Fraud
+08-02-2024 02:19,0936986730,Business,Food,9599.42,Jesse Silva,197 Hickman Streets,Daniellefort,Engineer,04-07-1962,6459,39.298696,-44.012169,Fraud Detected
+27-07-2024 18:25,9173383678,Checking,Utilities,9867.61,John Rowe,00996 Patton Streets Suite 759,Paultown,Clerk,19-04-1967,9873,47.662547,-67.364398,Fraud Detected
+15-02-2024 10:30,1909436235,Savings,Utilities,9409.52,Kristina Wilcox,6335 Melissa Ports,Angelaport,Doctor,02-11-1985,2099,79.769094,-2.71081,Fraud Detected
+15-11-2023 09:44,9789155614,Checking,Groceries,7018.74,Scott Mccall,8393 Hernandez Squares Suite 167,Branchport,Nurse,24-10-2003,7641,-47.275484,-4.384992,Fraud Detected
+17-06-2024 10:02,2989347952,Savings,Food,1536.9,Ronald Atkinson,7694 Penny Fall,Lake Victorborough,Engineer,10-08-1967,1122,-33.843181,123.039142,No Fraud
+23-07-2024 22:06,8298829460,Savings,Food,7901.75,Kelly Franklin,96932 Richardson Stravenue Apt. 278,Lake Jacobburgh,Doctor,08-05-1982,5324,11.275212,-75.006698,Fraud Detected
+21-09-2024 23:52,8654835392,Savings,Electronics,3672.64,Michael Sullivan,53094 Robin Greens Suite 815,New Tashahaven,Driver,18-08-1981,6593,29.890987,-16.809962,Fraud Detected
+05-07-2024 17:43,2915683056,Savings,Food,6403.18,Chad Price,808 Davis Square,Ashleyton,Clerk,19-07-2001,3246,7.666534,-24.603943,Fraud Detected
+13-12-2023 15:57,1387691932,Savings,Travel,9403.17,Krystal Hendricks,350 Shaw Spurs Suite 889,New Charles,Salesperson,13-12-1955,3098,84.98258,32.844637,Fraud Detected
+08-10-2024 17:37,4158886183,Checking,Electronics,7136.51,Angie Chapman,03044 Murray Loop Suite 167,Hallstad,Salesperson,20-01-1990,4539,69.127268,-94.867236,Fraud Detected
+11-05-2024 07:55,9005065945,Business,Food,4736.53,Jonathon Gibson,3094 Charles Fords Suite 156,Powellberg,Engineer,23-04-1985,2085,72.486945,-62.644653,No Fraud
+28-03-2024 08:34,8920297955,Business,Groceries,9625.39,Brian Whitaker,067 Laura Branch Apt. 889,Bishopland,Engineer,02-12-1987,6915,-30.469133,124.157249,Fraud Detected
+24-09-2024 03:06,3455214843,Savings,Electronics,8484.31,Matthew Kennedy Jr.,374 Sanchez Court,Harrisonfurt,Nurse,16-02-1996,2620,-51.681416,167.032631,Fraud Detected
+10-12-2023 08:37,3462924573,Business,Clothing,7262.2,Caitlin Phelps,835 Melissa Mount,West Kelly,Engineer,16-11-1960,3512,-0.383617,-109.471022,Fraud Detected
+24-07-2024 07:59,9408531385,Checking,Travel,2156.19,Briana Jones,2148 Roberts Creek Suite 796,South Jesus,Salesperson,18-07-1970,2478,37.313955,-135.486649,No Fraud
+18-04-2024 09:06,9882054811,Checking,Clothing,6715.03,James Benton,981 Bishop Crossing Suite 048,Jenniferview,Doctor,08-09-1997,4093,-13.557076,-141.116082,Fraud Detected
+14-08-2024 01:32,5613810270,Business,Electronics,2369.75,Deborah Hall,37263 Mcdonald Key,Boyerfurt,Doctor,09-05-2001,5820,17.188051,-58.575928,Fraud Detected
+24-06-2024 00:15,3354567305,Savings,Groceries,848.94,Charles Cain,2420 Gray Place,Smithshire,Teacher,28-12-1981,3822,58.658198,-82.689805,No Fraud
+22-04-2024 02:14,3913740141,Business,Electronics,7949.31,Sean Morrow,86680 Matthew Keys,East Aimee,Doctor,23-01-1998,3863,69.094988,97.294411,Fraud Detected
+25-06-2024 09:50,8508586096,Savings,Clothing,2349.41,Justin Smith,5437 Gibbs Ports Suite 290,Port Melvin,Salesperson,19-02-1972,3133,-64.177664,-74.129357,No Fraud
+30-06-2024 14:39,5971021630,Business,Electronics,8772.21,Kristin Campos,420 Kerri Ports,Port Zachary,Driver,10-10-1976,5594,7.231521,-66.891309,Fraud Detected
+31-10-2024 10:43,5876645498,Checking,Utilities,4490,Michael Velazquez MD,97143 Randall Dam,Arthurtown,Salesperson,08-09-1966,4953,7.183014,-112.945405,No Fraud
+29-12-2023 08:23,2597473360,Checking,Clothing,87.49,Grace Davis,82390 Norman Centers Suite 977,South Eric,Doctor,15-05-1988,6225,-13.367036,142.497905,No Fraud
+25-11-2023 15:52,2354326290,Savings,Utilities,2978.02,Darrell Roberson,7781 Bauer Courts Suite 018,East Patrickstad,Teacher,23-02-1997,2244,-1.030149,-61.047557,Fraud Detected
+09-07-2024 05:54,8062966471,Business,Clothing,4425.86,Danny Simpson,91757 Kennedy Mills,Johnsonland,Doctor,01-08-1967,9406,29.310405,-1.501357,No Fraud
+29-07-2024 20:56,9155185049,Checking,Food,7226.23,Katrina Peterson,66027 Stephanie Highway Suite 375,Lake Kathy,Doctor,02-09-1973,2622,7.666168,91.778549,Fraud Detected
+09-01-2024 16:05,9893623891,Savings,Utilities,915.04,Kenneth Perez,976 Angelica Plaza Apt. 867,North Donald,Nurse,08-02-1971,1364,51.040915,-164.66412,Fraud Detected
+13-05-2024 22:16,3578488835,Savings,Utilities,7756.45,James Chang,349 Clark Mews,Richardville,Teacher,13-08-2000,4995,40.227822,-34.670173,Fraud Detected
+08-02-2024 18:04,2966867096,Savings,Travel,1186.64,Timothy Newton,9839 Smith Turnpike,Christopherbury,Nurse,27-04-1993,9415,-27.058442,170.976132,Fraud Detected
+03-10-2024 15:33,4306013009,Business,Utilities,1919.99,Dr. Ian Cruz,6540 Jordan Forge Apt. 502,West Andrew,Nurse,08-06-1971,4752,7.719909,-139.933448,No Fraud
+01-01-2024 09:25,9521748032,Checking,Groceries,2520.26,Richard Morales,0881 Jessica Street Suite 676,West Sabrina,Doctor,18-04-1991,1853,-35.566642,-65.990548,Fraud Detected
+08-06-2024 02:34,8731415023,Business,Clothing,1436.77,Kaitlin Douglas,210 Rogers Point Suite 585,Richardville,Salesperson,10-08-1984,7727,-77.809398,-179.926726,Fraud Detected
+14-08-2024 21:56,3858995468,Business,Groceries,3061.58,Thomas Reynolds,207 Walker Fords Suite 597,Kevinberg,Clerk,02-10-1989,2085,50.39149,-65.097167,No Fraud
+22-01-2024 18:54,0449124594,Savings,Utilities,4329.03,James Miranda,9754 Wallace Row,Johnton,Clerk,19-08-1989,3450,-24.597966,112.627367,Fraud Detected
+21-08-2024 09:08,0121587365,Checking,Utilities,4307.63,Sharon Castillo MD,811 Claudia Ports Suite 411,Lake Amystad,Nurse,04-11-1978,6313,42.890861,134.486273,Fraud Detected
+05-04-2024 20:36,6689186904,Business,Electronics,8482.64,Gregory Sanchez,52384 Lee Course,Lake Dylan,Engineer,22-11-2000,6937,44.670572,-145.348021,Fraud Detected
+31-03-2024 17:28,2488429505,Savings,Electronics,4053.06,Tyler Porter,0852 Gabrielle Run Suite 336,Tiffanyfort,Clerk,14-05-1974,2227,-37.033878,-87.808056,No Fraud
+02-07-2024 22:35,0790026013,Savings,Travel,6432.06,James Price,24108 Bennett Tunnel,Parkerstad,Doctor,20-12-2003,6602,49.36231,-112.694041,Fraud Detected
+26-12-2023 00:39,9539445468,Checking,Travel,9072,Veronica Bray,23304 Gutierrez Shoal,New Wesley,Nurse,17-10-1965,7057,-54.952684,-96.34898,Fraud Detected
+29-10-2024 15:43,6917701716,Savings,Travel,3519.79,Lisa Lowe,959 Eric Freeway,West Lisa,Salesperson,12-04-1990,2422,-27.260931,-112.270686,No Fraud
+10-10-2024 08:17,5206729414,Checking,Travel,4450.89,Katelyn Edwards,75052 Rojas Drives,North Kimberly,Engineer,12-02-1961,2466,-40.548904,117.249431,Fraud Detected
+10-08-2024 02:16,7316441823,Checking,Utilities,3760.6,Anna Stewart,78487 Tyler Pine,South Justin,Nurse,16-04-1992,5192,-73.02904,-103.634908,Fraud Detected
+25-10-2024 03:15,1913609272,Savings,Clothing,9943.03,Crystal Ponce,463 Case Rapid Apt. 640,Mcdanielton,Engineer,19-02-1992,1558,-3.614409,162.638188,Fraud Detected
+18-11-2023 10:53,6733324362,Savings,Electronics,8818.61,Ms. Amanda Davis,01204 Brandon Fork,South Richardshire,Clerk,22-05-2000,7798,12.15383,-124.242403,Fraud Detected
+14-06-2024 08:03,8122601082,Business,Electronics,4712.44,Gabriel Wilson,0547 Stephanie Passage,Donaldview,Teacher,23-02-1992,9292,-82.835052,-3.812454,No Fraud
+26-08-2024 13:05,7965367465,Savings,Clothing,7946.09,Helen Hall,9571 Ashley Villages Apt. 703,Manuelborough,Engineer,13-10-1961,4051,-70.077737,99.813972,Fraud Detected
+26-04-2024 04:42,9699503387,Business,Groceries,3518.46,James Smith,165 Carter Landing Apt. 988,West Kevinhaven,Doctor,25-05-1983,3965,-6.296428,-126.914555,Fraud Detected
+17-12-2023 00:07,7641239574,Savings,Travel,8114.13,Larry Donovan,137 Robert Ford,Port Kristina,Driver,04-10-1975,5427,35.051828,22.070305,Fraud Detected
+23-03-2024 17:21,5265574181,Checking,Groceries,7880.04,Patrick Gonzalez,450 Martinez Knolls,Fergusonborough,Driver,10-12-1971,2317,65.148173,150.263248,Fraud Detected
+25-12-2023 15:22,3453160780,Savings,Food,4439.31,Steven Mathis,835 Johnson Pike,Cooperborough,Doctor,27-06-2005,2433,85.495111,-45.761895,No Fraud
+26-04-2024 15:08,8321706684,Business,Clothing,9323.79,Christopher Young,971 Ramirez Road,Joelbury,Doctor,28-11-1982,4350,21.440415,91.822266,Fraud Detected
+18-06-2024 00:44,0736228411,Business,Electronics,5989.84,Janet Aguirre,9930 Fischer Isle Suite 727,Reginaldburgh,Doctor,12-04-1994,1304,-15.212708,138.435405,Fraud Detected
+26-08-2024 20:43,7107783950,Checking,Clothing,89.43,James Cannon,58559 Cobb Squares,Port Terrichester,Salesperson,06-02-1986,5437,82.961252,132.293641,No Fraud
+12-08-2024 00:41,2738374209,Checking,Electronics,2693.96,Debra Aguilar,842 Cummings Terrace,Michaelview,Teacher,27-10-1981,5714,-43.03401,-3.860629,No Fraud
+13-07-2024 20:31,9256346354,Savings,Clothing,7776.46,Samantha Byrd,241 Michele Course Suite 800,Jennifertown,Clerk,07-06-1975,8900,-81.295614,60.491189,Fraud Detected
+10-07-2024 07:26,4610685616,Savings,Groceries,7690.8,Linda Davis,05806 Johnson Forks Apt. 803,New Matthew,Teacher,21-06-1955,9341,-44.590297,109.45057,Fraud Detected
+18-08-2024 21:32,5070417698,Business,Food,5692.54,Michelle Nelson,2826 Shane Port Suite 950,Port Curtis,Teacher,18-09-1978,6286,-16.029307,91.867201,Fraud Detected
+06-07-2024 13:01,7252672100,Savings,Utilities,8657.46,Lisa Hopkins,428 John Lodge,Mooreview,Clerk,04-04-1987,5495,57.38781,26.315666,Fraud Detected
+29-11-2023 02:36,6128343137,Checking,Groceries,4868.49,Kenneth Keller,59702 Jenkins Creek,Armstrongchester,Engineer,17-07-2006,6093,-8.228001,-130.884064,Fraud Detected
+17-07-2024 20:59,8448869956,Checking,Groceries,811.14,Jordan Martinez,657 Garcia Row,West Lisa,Clerk,28-06-2000,4931,-22.461429,-12.328023,No Fraud
+02-11-2024 22:49,7731858435,Savings,Food,435.82,Thomas Martinez,5482 Powers Loop,North Joseph,Nurse,14-07-1973,5609,-41.962465,-86.659101,No Fraud
+26-11-2023 17:38,8976148295,Checking,Food,1823.54,Julie Gibson,819 Daniel Squares,New Sarah,Nurse,05-05-1979,3971,54.749037,-10.63729,No Fraud
+04-10-2024 13:43,5309207838,Business,Groceries,5204.18,Jason Bennett,39644 Stephen Flat,Sullivanhaven,Teacher,29-11-1994,6269,-36.683503,-27.639249,Fraud Detected
+25-02-2024 22:48,0194222732,Checking,Clothing,9128.59,Gabriela Short,0128 Duncan Village Suite 298,North Timothy,Engineer,20-12-2001,8388,-36.672337,-7.659726,Fraud Detected
+24-11-2023 08:19,6872913858,Checking,Food,7017.16,David Castillo,5424 Erica Squares,North Nicholas,Engineer,14-10-1999,7122,11.198503,28.938226,Fraud Detected
+15-08-2024 08:01,7780341426,Savings,Groceries,9503.74,Allison Cummings,237 Shannon Stream Suite 609,South Juan,Doctor,28-07-1980,3414,-80.697211,-82.945575,Fraud Detected
+10-06-2024 05:25,1548715460,Business,Clothing,8297.71,Jared Duran,26113 Baker Springs Suite 726,New Amy,Clerk,09-11-1976,1448,45.060305,-54.189894,Fraud Detected
+20-10-2024 13:20,0252897293,Business,Food,1892.55,Jeffrey King,6830 Steven Fords,Pamelafort,Teacher,12-09-1984,5132,-65.954532,-19.825288,Fraud Detected
+27-08-2024 11:58,1021325498,Checking,Electronics,7087.45,Darren Campbell,0158 William Forest Suite 737,Lake Jefferyview,Driver,28-11-1989,8968,-51.08978,151.902724,Fraud Detected
+02-05-2024 21:07,7832511822,Checking,Clothing,6472.45,Linda Noble,55673 Zachary Ways,Reynoldsview,Salesperson,23-06-1965,3785,-28.951297,25.2949,Fraud Detected
+27-04-2024 08:50,6180396248,Savings,Utilities,1453.86,Kelly Miller,4957 Samantha Skyway Suite 531,Murrayfort,Teacher,14-03-1975,8892,-19.44864,111.952074,No Fraud
+12-02-2024 10:38,9126240981,Checking,Groceries,3676.45,Joseph Nunez,214 Daniel Center Suite 859,Hamiltonmouth,Salesperson,08-08-1959,1056,4.002038,166.205023,Fraud Detected
+21-11-2023 15:07,5852538658,Business,Clothing,8578.79,Brittney Johnson,82403 Smith Corners Apt. 367,Meredithfurt,Driver,08-10-1978,1087,-31.82925,-33.494422,Fraud Detected
+13-10-2024 02:54,8834564279,Checking,Utilities,8706.41,Renee Cannon,52252 Page Key,Jimenezland,Teacher,27-04-2004,1758,64.407648,102.537312,Fraud Detected
+09-11-2024 21:34,9356369909,Business,Electronics,1447.67,Michael Jenkins,6276 Hannah Summit Suite 529,Hayleystad,Clerk,26-04-1964,5826,-31.790781,-112.692746,No Fraud
+25-12-2023 22:27,6922598606,Checking,Electronics,9306.4,James Cobb,74310 Carey Park,East Sean,Doctor,14-03-2004,4045,-58.116366,-83.099788,Fraud Detected
+04-11-2024 13:02,7812473038,Business,Clothing,9978.82,Tonya Barron,92934 Paul Causeway,North Kimberly,Salesperson,25-06-1997,1434,-40.864312,159.988259,Fraud Detected
+13-01-2024 08:59,3187058919,Savings,Clothing,4052.55,Kelly Ramsey,631 Austin Gateway Apt. 871,South Jeffrey,Teacher,16-02-2001,5746,39.208072,-167.4685,No Fraud
+11-12-2023 04:49,2783168562,Checking,Utilities,6424.52,Thomas Marquez,28858 Jordan Terrace,Port Jonathon,Clerk,25-05-1976,4243,-0.603773,155.797523,Fraud Detected
+04-06-2024 02:22,0921567159,Checking,Groceries,9954.36,Jessica Schultz,214 Robbins Drive Apt. 995,Lisaport,Teacher,20-10-2006,8910,7.94396,121.873384,Fraud Detected
+08-02-2024 06:19,9621588358,Business,Food,4347.91,Stephanie Duncan,687 Frederick Village Suite 897,New Jared,Clerk,25-05-1994,2937,-70.078118,65.344656,No Fraud
+30-04-2024 06:23,0744132219,Checking,Utilities,1904.83,Jeremy Sanchez,6916 Lisa Terrace,New Hannahchester,Teacher,25-04-1961,4387,25.178841,-126.227099,Fraud Detected
+25-07-2024 08:29,4137427248,Business,Clothing,260.27,Sarah Peters,32387 White Forks,Hallshire,Salesperson,25-08-1984,5646,39.094127,35.676097,No Fraud
+29-12-2023 13:15,2404258325,Business,Clothing,4453.38,Andrew Anderson,653 Greene Fields Suite 498,North Sarahfurt,Doctor,03-09-1997,6230,-63.511511,-167.727817,Fraud Detected
+30-08-2024 08:16,8096433036,Business,Groceries,7731.25,Michael Walker,030 Morgan Key Apt. 646,South Judy,Driver,21-10-1971,3965,-42.572452,-109.715604,Fraud Detected
+23-01-2024 10:15,8708945906,Business,Groceries,4169.67,Shannon Todd,69073 Malone Vista,Port Chelseatown,Nurse,02-04-1999,4762,73.962655,86.561879,No Fraud
+03-08-2024 16:13,6840487463,Business,Food,8716.76,Matthew Mcneil,31631 Walters Harbors Apt. 489,Dennismouth,Doctor,06-02-1968,1362,-69.987894,-0.323604,Fraud Detected
+19-08-2024 21:09,3945283954,Checking,Groceries,4916.83,Gina Jennings,07896 Shannon Spring Apt. 660,Nicoleborough,Salesperson,22-09-1973,4867,65.376471,170.233011,No Fraud
+31-12-2023 09:10,1535827410,Checking,Food,7991.45,Justin Kelly,5551 Jordan Keys,Austinside,Nurse,17-11-1960,1272,-28.597274,32.883896,Fraud Detected
+05-04-2024 22:14,3464661146,Savings,Utilities,8251,Jeffrey Alvarado,29324 Jenkins Drives Apt. 505,Donnaborough,Driver,02-06-1990,7047,79.964979,124.441619,Fraud Detected
+07-02-2024 12:19,1214079340,Checking,Travel,5149.11,Julie Thomas,90240 April Avenue,East Stephen,Nurse,06-09-1958,8775,-35.594969,9.494911,Fraud Detected
+03-01-2024 07:24,5084978223,Business,Travel,7783.31,Nicole Finley,020 Burke Extensions,Nortonview,Nurse,25-11-1973,4003,-33.440086,8.784867,Fraud Detected
+17-12-2023 16:49,9861571917,Savings,Electronics,4674.88,John Fernandez,4358 Christine Key,Jeffreyside,Engineer,04-09-2006,5062,27.821866,158.586938,Fraud Detected
+20-11-2023 17:58,0508133060,Savings,Electronics,3998.68,Michele Smith,9105 Scott Neck,Floydhaven,Engineer,16-05-2001,3314,-0.554901,-147.712083,Fraud Detected
+14-09-2024 17:00,5279586970,Savings,Electronics,7867.57,Scott Richards,84711 Bell Dam,Angelamouth,Nurse,05-07-1979,4423,7.746905,74.445142,Fraud Detected
+20-08-2024 06:04,7796045566,Savings,Travel,1299.96,Jennifer Clark,1455 Ferrell Expressway Apt. 960,West Brian,Clerk,14-07-2005,9923,0.206125,-27.495961,Fraud Detected
+02-07-2024 05:51,3786168224,Business,Food,2868.22,Zachary Taylor,65364 Fred Tunnel Apt. 560,Port Dennis,Doctor,29-01-1955,4066,-87.047505,177.649753,No Fraud
+28-10-2024 15:25,7388377898,Savings,Travel,2004.66,Katherine James,67353 Klein Walk,Ramosfurt,Nurse,11-11-2004,7484,-82.620023,-157.83213,No Fraud
+26-08-2024 05:27,7646947411,Savings,Travel,6735.57,Angela Cordova,464 Darren Tunnel Suite 064,Valerieside,Engineer,13-10-1982,1999,32.723826,-68.11037,Fraud Detected
+24-08-2024 07:49,9127160113,Business,Food,2886.33,Adrian Barnes DDS,189 Francis Squares,Gonzalezborough,Salesperson,07-01-1994,7610,-77.589087,-3.502978,No Fraud
+06-12-2023 07:21,1639545080,Savings,Clothing,6697.17,Patrick Saunders,990 Gibson Creek Apt. 703,East Richard,Doctor,04-05-2002,2956,-18.96875,-66.80469,Fraud Detected
+08-03-2024 00:22,0621811417,Checking,Utilities,2709.72,Walter Johnson,275 Valerie Harbors,West Luisfort,Salesperson,06-05-2001,5882,-69.834106,21.336984,No Fraud
+12-12-2023 15:39,9115899181,Checking,Groceries,9544.23,Kayla Hernandez,1991 Burgess Divide,West Michael,Engineer,19-07-1987,3134,38.889256,160.22458,Fraud Detected
+02-06-2024 16:05,8471491876,Savings,Electronics,2780.04,Kevin Ramirez,859 Hurst Village Apt. 573,Bobbytown,Doctor,06-08-1966,7003,-80.717432,-130.689021,No Fraud
+17-11-2023 19:45,8646303112,Business,Travel,521.6,Colleen Cruz,8090 Deborah Expressway Suite 261,North Rachel,Doctor,13-08-1957,9578,-14.143013,-52.397162,Fraud Detected
+20-12-2023 23:02,3475923697,Business,Electronics,4072.07,Gina Holloway,23727 Billy Fords Apt. 408,Morrisborough,Clerk,07-06-1973,9841,14.730975,75.158476,Fraud Detected
+05-09-2024 21:04,8062521886,Business,Food,7997.09,Brandon Moore,8378 Heather Via,South Tammy,Doctor,04-10-1982,8300,-43.204886,93.791247,Fraud Detected
+04-02-2024 16:34,2320056420,Checking,Food,2981.65,Kristy Brown,3321 Kelly Prairie Suite 442,New Calvintown,Engineer,25-01-1969,5519,-84.283505,7.411366,Fraud Detected
+13-06-2024 20:02,0501010069,Business,Clothing,4019.41,Karen Flores PhD,908 Roberto Motorway,North Benjaminview,Engineer,13-03-1987,2585,84.546997,94.043342,No Fraud
+25-04-2024 21:29,0207176680,Business,Clothing,5764.53,Jeffrey Beck,4623 Johnson Square,Villanuevaville,Salesperson,16-02-1994,3652,-3.905474,176.822393,Fraud Detected
+06-04-2024 18:09,9213260794,Checking,Groceries,6508.47,Pamela Mcclure,847 Griffin Hollow,Latoyaside,Teacher,02-01-1980,3905,-60.271558,-44.596893,Fraud Detected
+12-04-2024 01:55,1555059765,Business,Travel,5852.02,Jeffrey Johnson,399 Flowers Streets,New Brian,Doctor,14-08-1956,7240,54.518138,-149.738781,Fraud Detected
+15-08-2024 17:00,1417358787,Checking,Utilities,7339.68,James Cooper,6267 Sutton Gardens Suite 302,Port Emily,Salesperson,09-01-1969,4925,11.178694,-79.569817,Fraud Detected
+22-07-2024 20:10,4800118685,Checking,Utilities,4304.97,Robert Lopez,6823 Small Bridge,Amberborough,Nurse,23-09-1974,5426,-50.556855,-103.137618,No Fraud
+30-08-2024 20:57,7336912117,Savings,Clothing,4197.18,Kimberly Morgan,31064 Donald Curve,West Luis,Teacher,18-03-1957,1909,-41.588881,134.551555,No Fraud
+26-07-2024 08:23,6810325584,Business,Groceries,3855.8,Candice Simpson,7987 Hayes Dam,West Joshua,Nurse,27-08-1968,8182,70.930465,96.791365,No Fraud
+10-03-2024 15:54,8434525773,Savings,Electronics,5322.14,Scott Rivera,58073 Christina Courts Apt. 911,Carolmouth,Doctor,22-07-1985,1382,-27.674592,47.03606,Fraud Detected
+19-07-2024 22:52,5189916713,Checking,Utilities,1294.75,Zachary Austin,8581 Davis Expressway Suite 435,East Kellychester,Clerk,22-04-1956,6732,-31.626239,-127.911168,Fraud Detected
+11-04-2024 08:06,2868008944,Business,Utilities,9562.88,Richard Jones,601 Lucero Station,Wattsside,Teacher,19-12-1956,6898,-80.297546,41.406161,Fraud Detected
+09-11-2024 01:04,6219851162,Business,Clothing,7297.17,Kelly Callahan,261 Greene Brook Apt. 585,South Anthonyland,Nurse,13-09-1990,5447,-85.054126,-91.035152,Fraud Detected
+02-04-2024 02:22,1469015451,Checking,Clothing,4162.74,Karina Meyer,739 Carroll Parks Apt. 143,South Edwin,Engineer,09-07-1985,2379,-64.71963,91.9537,Fraud Detected
+31-12-2023 17:34,9354732393,Savings,Food,5547.82,Hannah Grant,3195 Lindsey Isle Apt. 725,South Theresa,Engineer,02-05-1967,6614,21.780214,163.413777,Fraud Detected
+03-01-2024 15:11,6418302535,Checking,Electronics,1858.74,Whitney Steele,136 Barry Mountains,Port Timothy,Salesperson,20-11-1977,2698,-45.602661,-61.905582,No Fraud
+12-07-2024 10:01,3770115616,Business,Clothing,7279.85,Jennifer Lynch,003 John Ridges Suite 337,Jonathanport,Salesperson,31-07-1972,6593,59.732836,-73.263946,Fraud Detected
+23-10-2024 05:42,7612894183,Checking,Groceries,3007.55,Hannah Adams,8634 Molly Corner Apt. 165,South John,Teacher,10-01-2000,5791,16.551024,34.460996,Fraud Detected
+24-08-2024 18:04,1020390979,Checking,Groceries,4336.94,Hannah Cooke,02646 William Coves,East Olivia,Driver,16-09-1992,1758,-30.581941,109.184007,Fraud Detected
+21-08-2024 03:31,6239387767,Business,Clothing,7786.15,Cindy Clayton,821 Sanchez Road,Brendanmouth,Nurse,12-05-1971,8863,73.300856,-169.898671,Fraud Detected
+17-07-2024 18:50,6010547670,Business,Groceries,4451.83,Mrs. Mary Hammond,3062 Bryant Estates Suite 419,East Dylanberg,Engineer,18-06-1961,7427,81.807669,-172.190753,No Fraud
+21-01-2024 03:46,4984851464,Savings,Food,249.87,Robert Parker,22606 Perkins Throughway Apt. 658,Port Michael,Salesperson,06-05-1996,6792,-88.396963,46.337634,No Fraud
+16-10-2024 12:03,4280997349,Savings,Clothing,3966.92,Tiffany Johnson,2080 Carter Park,North Jacobtown,Driver,25-11-1961,4843,80.667748,-153.114744,No Fraud
+10-04-2024 04:19,1801879066,Checking,Utilities,8241.21,Ebony Wilson,18489 Juan Mill Apt. 307,New Kimberlyland,Teacher,01-09-2003,7440,52.351582,-169.670558,Fraud Detected
+21-08-2024 21:21,1244012300,Savings,Travel,6704.28,Veronica Hunt,7211 Lori Road,Carrollstad,Engineer,20-12-1955,7293,0.711151,-87.17863,Fraud Detected
+27-06-2024 10:28,7625254571,Business,Utilities,7347.69,Jerry Perry,06632 White Corner Apt. 292,Davidside,Nurse,08-11-1995,9689,-71.947074,-51.184084,Fraud Detected
+30-03-2024 17:26,1968882600,Checking,Food,4150.3,Jennifer Miller,82430 Ronald Port Suite 330,South Jennifer,Engineer,19-02-1989,7181,-81.312691,-177.043618,No Fraud
+13-09-2024 00:21,6839748093,Checking,Utilities,6367.9,Yesenia Thompson,1595 Laura Islands,Lake Jessica,Teacher,25-11-1995,7857,8.383819,-18.251872,Fraud Detected
+07-08-2024 08:18,7448486058,Savings,Travel,4563.85,Jeffrey Hale,4570 Richardson Unions,West Jessica,Engineer,30-04-1979,1745,-51.975478,-1.057578,Fraud Detected
+14-08-2024 12:39,3428983796,Checking,Travel,9953.82,Russell Little,69024 Rojas Turnpike,Jamestown,Engineer,07-11-1958,6764,-49.19542,-173.851328,Fraud Detected
+16-05-2024 23:50,8893252892,Business,Food,7114.21,Seth Stanley,113 Williams Ridges Suite 356,North John,Nurse,11-11-1990,7658,11.48,-137.769176,Fraud Detected
+07-01-2024 10:06,9862330337,Checking,Clothing,7080.6,Joshua Krause,1728 Anthony Groves Apt. 715,East Tammy,Salesperson,25-06-1981,5945,-51.086059,0.076687,Fraud Detected
+07-10-2024 10:34,8281291433,Checking,Travel,4977.03,Michael Atkinson,203 Nicole Cliff,Port Daniel,Salesperson,19-11-1991,1006,-64.382037,148.098975,Fraud Detected
+18-02-2024 07:41,6744039393,Business,Electronics,1474.01,Brenda Harper,672 Hunter Ford Apt. 778,Port Mary,Salesperson,01-07-2004,7787,-63.185568,166.801637,No Fraud
+11-06-2024 10:06,7637267564,Savings,Travel,840.46,Jennifer Aguilar,08036 Kristin Street,Howardmouth,Driver,18-06-2000,6364,77.85049,156.639287,Fraud Detected
+28-02-2024 12:45,1884230112,Business,Food,9638.09,Erik Stokes,24530 Rogers Mountain,East Jennifer,Teacher,19-05-2004,8401,66.739818,-171.084973,Fraud Detected
+21-01-2024 08:50,7733520347,Checking,Food,2886.23,Jerry Martinez MD,554 Thomas Courts,Hallton,Teacher,14-08-1985,8877,41.071336,29.596064,Fraud Detected
+16-10-2024 07:00,0116272105,Checking,Utilities,2481.1,Crystal Morton,0513 Isaac Ports,Lake Stephanie,Teacher,18-05-1995,6999,-60.580147,170.714544,No Fraud
+02-11-2024 12:48,3551807608,Business,Utilities,9565.83,David Parker,154 Ashlee Squares,New Lawrence,Salesperson,14-08-1954,9928,-20.990809,-140.702718,Fraud Detected
+23-10-2024 00:37,3021240031,Checking,Clothing,7205.88,Sue Horne,056 Edwards Extensions Apt. 633,Smithshire,Nurse,13-08-2001,4157,-31.74123,-169.58342,Fraud Detected
+09-09-2024 16:36,1139187219,Savings,Electronics,2821.17,Paul Fox,992 Hunter Valleys,Edwardston,Clerk,13-07-1972,6227,50.775557,-137.456167,Fraud Detected
+03-08-2024 06:25,1752241741,Savings,Groceries,2561.44,David Campbell,29024 Allen Walk Suite 803,North Taylorview,Teacher,08-10-1989,2486,71.834148,-105.72831,No Fraud
+22-12-2023 21:39,1515508411,Business,Groceries,9408.96,John Zuniga,709 Elizabeth Row Apt. 300,Hinesside,Nurse,25-01-1968,4489,64.639416,-126.229479,Fraud Detected
+01-02-2024 23:31,8258622801,Savings,Groceries,706.9,Michael Dickerson,07083 Cross Dale Suite 437,New Brandy,Teacher,26-04-1965,9901,35.129254,-39.649227,Fraud Detected
+11-07-2024 18:23,9374895070,Business,Clothing,5133.08,David Walker,99475 Perry Glen,Lake Carol,Salesperson,02-10-2005,8057,-1.365961,-90.464192,Fraud Detected
+02-06-2024 22:16,8118804143,Checking,Utilities,7885.58,Charles Arnold,05772 Collin Curve,Larsenborough,Teacher,23-02-1957,4458,17.19867,-132.212897,Fraud Detected
+16-04-2024 00:27,2557747027,Savings,Groceries,7701.29,Alexander Hall,0187 Arnold Radial Suite 312,New Samuel,Salesperson,28-11-2003,3925,-39.146342,-11.999805,Fraud Detected
+24-08-2024 04:09,0624228663,Savings,Groceries,3268.21,Jennifer Stephenson,021 Linda Rue,Alexandriamouth,Engineer,15-11-1985,1149,-72.200281,-104.367378,No Fraud
+04-08-2024 22:12,4742544406,Checking,Utilities,891.47,Dana Castro,760 Jerry Port Apt. 769,Amymouth,Clerk,17-03-1958,8269,33.305133,45.777052,No Fraud
+10-10-2024 22:18,2847081808,Business,Food,9131.25,Lauren Jackson,3980 Gray Divide Suite 131,Daltontown,Salesperson,01-02-1969,6549,56.250913,-9.439085,Fraud Detected
+08-03-2024 23:44,6892648127,Business,Groceries,5483.51,William Evans,6221 Timothy Isle,Brianstad,Salesperson,27-07-1979,5756,-69.774588,-143.379286,Fraud Detected
+07-10-2024 18:07,9612645785,Savings,Travel,4400.21,Rebecca Harmon,1681 Cory Point,Coreyport,Clerk,21-10-1995,7772,14.01366,-12.665904,No Fraud
+26-04-2024 16:30,6923868790,Business,Groceries,9069.1,Rachel Boone,644 Blake Islands Apt. 595,Adamsbury,Doctor,30-08-2001,7600,-11.712159,145.072532,Fraud Detected
+06-06-2024 02:03,4901921659,Checking,Food,7462.37,Christopher Wagner,12528 Kristie Circles Suite 880,Katiemouth,Salesperson,18-12-2000,4719,74.890093,74.639341,Fraud Detected
+02-07-2024 22:29,5525884925,Business,Clothing,4710.05,Joseph Snyder,281 Robinson Lakes Suite 076,North Jonathan,Engineer,13-04-1979,2215,75.815223,-42.248031,Fraud Detected
+05-08-2024 00:42,9446847618,Checking,Utilities,2265.62,Brady Smith,69034 Chan Mountain,Estesville,Salesperson,19-04-1984,4771,-80.469046,12.427495,No Fraud
+05-12-2023 00:35,6582277607,Checking,Electronics,1073.55,Angela Nixon,36175 Sergio Circles Suite 783,Lake Sethshire,Doctor,18-04-1981,9831,-33.938193,179.71362,Fraud Detected
+18-01-2024 09:43,3531452866,Savings,Groceries,6898.47,Dr. Joanna Hill,3170 Kevin Turnpike,Stephaniefurt,Salesperson,06-08-1992,5418,53.199161,167.893594,Fraud Detected
+01-07-2024 03:55,2539499240,Checking,Groceries,5377.7,Gregory Foster,164 Vang Points,Dawnport,Engineer,26-03-1961,4064,-39.409814,-91.869484,Fraud Detected
+23-10-2024 07:53,4235574126,Checking,Electronics,2520.01,Stephanie Moore,50107 Catherine Isle Suite 303,Burnettmouth,Nurse,16-05-1979,1560,-89.901231,-139.074774,Fraud Detected
+13-09-2024 01:32,0670543998,Checking,Travel,6188.11,Daniel Williams,7589 Crystal Garden,North Johnfurt,Doctor,01-09-1959,1891,-9.332928,154.253957,Fraud Detected
+15-04-2024 23:05,6217774900,Business,Food,4692.66,Kayla Jones,95990 Kayla Isle Apt. 788,Lake Karen,Engineer,20-08-1978,4872,-25.353269,-144.262369,No Fraud
+17-09-2024 12:43,4209272530,Business,Electronics,8057.42,Jerry Strickland,840 Angela Rapids Suite 084,New Josefort,Engineer,09-11-1968,4375,-12.457236,-0.364407,Fraud Detected
+28-03-2024 14:03,3173160036,Savings,Groceries,5211.5,Brandy Sims,30504 Bishop Views,South Alex,Clerk,02-07-1989,2989,17.368476,-14.542888,Fraud Detected
+13-11-2023 15:40,7665043931,Business,Groceries,6618.92,Alexis Hernandez,9074 Fox Park Suite 688,Armstrongchester,Driver,30-04-1995,2543,-60.576128,77.342485,Fraud Detected
+04-12-2023 00:55,3377214746,Checking,Food,342.58,Holly Stuart,7559 Megan Port,Port Brianmouth,Teacher,17-11-1957,1509,37.271841,-56.71119,No Fraud
+07-06-2024 09:14,2621777003,Checking,Electronics,732.77,Melissa Anderson,01905 Michael Street Suite 677,New Christina,Driver,25-08-1979,4611,62.189057,-106.381551,Fraud Detected
+07-11-2024 09:38,1700314165,Savings,Clothing,4175.9,Nicholas Bass,81609 Torres Mall Apt. 042,Port Patriciaview,Salesperson,12-06-1980,8356,26.124241,-31.186603,No Fraud
+14-03-2024 04:18,8208989839,Business,Food,5829.97,James Wells,5393 Alexander Plaza Suite 828,Port Ashleyport,Clerk,24-03-1981,4344,20.711723,33.712958,Fraud Detected
+12-07-2024 13:35,5737101848,Checking,Food,4363.95,John Phillips,8883 Raymond Views Suite 036,South Christinachester,Driver,11-11-1992,9701,-75.894198,-7.733392,No Fraud
+08-01-2024 04:01,1228489108,Savings,Groceries,8604.84,Susan Bailey,335 Martinez Plaza,Bradtown,Driver,08-10-1989,8696,89.223342,-49.955659,Fraud Detected
+06-04-2024 05:53,4772393414,Business,Food,2765.82,Jamie Riley,477 Roberts Springs,Lake Maria,Nurse,05-09-1965,8901,-11.164287,-161.774869,Fraud Detected
+01-05-2024 19:02,1331790992,Checking,Travel,3332.88,Kathryn Craig,97551 Quinn Crossroad Apt. 494,East Kristina,Nurse,29-01-1999,3557,-73.218617,153.54102,No Fraud
+08-09-2024 05:12,3992707007,Business,Utilities,1076.77,Sarah Lopez,33652 Alexander Rapid Apt. 068,Vangville,Teacher,16-07-2006,7464,60.964672,37.421441,Fraud Detected
+10-03-2024 08:00,9884802302,Savings,Groceries,7134.88,Jose Hicks,78106 Samuel Track Suite 746,Keithview,Nurse,21-06-1978,7889,-41.471971,160.942275,Fraud Detected
+30-12-2023 03:01,2309519649,Business,Food,8101.19,Kelly Mccullough,157 Richard Viaduct,Greenchester,Doctor,31-03-1993,6943,38.333023,-60.522047,Fraud Detected
+11-02-2024 13:57,5578041885,Savings,Electronics,5454.72,Katie Mckenzie,113 Allen Pass Apt. 210,Port Andrew,Engineer,26-08-1966,6201,-80.068126,-107.83209,Fraud Detected
+26-11-2023 00:57,4544626832,Business,Food,893.92,Glenn Hamilton,11213 Marks Union,Port Andrewbury,Nurse,18-04-1989,1728,16.489521,-78.416411,No Fraud
+29-03-2024 22:16,1437816342,Business,Utilities,6296.4,Matthew Williams,299 Lopez Brook Suite 937,South Frances,Clerk,25-04-1980,2077,-34.332507,-10.005525,Fraud Detected
+26-02-2024 22:33,2444380378,Checking,Utilities,7367.41,Tracy Ellis,77508 Chad Streets Suite 217,Harrisburgh,Salesperson,28-11-2004,3539,-69.933898,61.238927,Fraud Detected
+13-01-2024 18:20,3883844498,Checking,Clothing,3179.07,Dakota Garcia,013 Yvette Burgs,Smithhaven,Engineer,02-01-2006,1183,34.780558,47.312626,No Fraud
+23-05-2024 19:01,3606228510,Business,Food,6730.24,Riley Smith,4301 Montoya Ford,New Tammy,Salesperson,02-04-1987,1028,-9.489588,-82.498615,Fraud Detected
+11-10-2024 19:52,9871699817,Checking,Travel,9648.42,Teresa Lopez,695 Jeffrey Viaduct Apt. 499,Kimberlyfort,Engineer,14-07-1981,7387,-29.06334,-162.901516,Fraud Detected
+02-10-2024 22:51,3515686725,Checking,Electronics,5982.19,Vincent Ward,5735 Bennett Rapids Apt. 267,New Samanthaland,Salesperson,04-06-2002,1863,-41.07748,38.011823,Fraud Detected
+05-08-2024 19:54,4389585092,Savings,Utilities,1179.27,Alexa Ewing,4181 Mcgee Plain Apt. 565,Clarkchester,Engineer,07-12-1983,5358,-45.098338,143.449127,Fraud Detected
+03-01-2024 00:35,9231109146,Business,Food,8490.3,Lawrence Hebert,309 Rowe Curve,Brownshire,Doctor,25-07-1970,9044,-49.731975,82.38294,Fraud Detected
+17-07-2024 19:01,0387577917,Checking,Food,7787.53,Emily Short,89420 Alvarez Port Suite 286,Timothyview,Salesperson,28-07-1997,1227,-74.341292,94.108552,Fraud Detected
+25-03-2024 04:25,9406446142,Savings,Groceries,1187.35,Jonathan Cox,01329 Ramirez Mission,Kevinmouth,Driver,25-07-1963,9006,6.538646,-51.099048,No Fraud
+13-12-2023 17:04,3685302321,Savings,Groceries,4745.49,Kevin Casey,455 Joshua Keys,East Kristin,Doctor,18-04-1983,9650,-34.880055,47.399308,Fraud Detected
+18-05-2024 08:11,1381130367,Savings,Food,9131.53,Patricia Smith,68877 Sandy Club,Lake Brittneyland,Doctor,30-05-1957,7406,-76.64991,-122.601885,Fraud Detected
+12-01-2024 08:23,4503627838,Checking,Travel,8702.29,Heather Clark,47939 Peters View Suite 984,Rivasborough,Doctor,17-11-1980,1200,-42.005216,99.227917,Fraud Detected
+07-01-2024 15:55,3978285357,Savings,Food,4074.27,Christina Lopez,52820 Tonya Forks,Michelleburgh,Driver,21-01-1978,3095,-77.152672,18.640655,No Fraud
+19-01-2024 02:43,7255392838,Savings,Electronics,3399.46,Matthew Carr,8151 Gonzalez Course Apt. 172,East Ginachester,Doctor,17-02-1994,5489,-2.785693,-177.07776,No Fraud
+01-09-2024 23:43,7899836137,Business,Food,8020.22,Laurie Shepard,1729 Hicks Curve Apt. 100,West Alanton,Clerk,15-01-1998,9360,21.017663,106.324979,Fraud Detected
+21-05-2024 00:47,6996928696,Business,Travel,2598.17,Susan Brown,7378 Maria Street Suite 368,Port Josephshire,Teacher,18-04-1990,7133,-30.220669,-118.078526,No Fraud
+27-02-2024 04:23,7813826169,Savings,Travel,7159.1,Amanda Holland,93643 Hernandez Harbor,Williamsland,Salesperson,06-03-1966,9153,34.621544,93.047418,Fraud Detected
+26-10-2024 19:09,1575013151,Business,Travel,7010.51,Kathryn Barnes,25861 Sandra Lane Apt. 264,South Joshua,Clerk,09-09-1968,5912,-60.556967,8.833663,Fraud Detected
+30-05-2024 13:31,4234916779,Business,Utilities,2480.76,Thomas Howe,50475 Jennifer Ridges,Howardport,Doctor,21-02-2006,7993,-57.878644,-100.535609,Fraud Detected
+07-12-2023 00:59,1987819328,Business,Utilities,8437.79,Michelle Morgan,103 Victor Vista,Wyattbury,Driver,22-03-1979,2364,-85.363592,-117.536471,Fraud Detected
+07-08-2024 21:23,4746230271,Checking,Utilities,632.17,William Sandoval,7111 Cody Lodge Apt. 373,Mooreland,Clerk,14-08-1960,8982,-43.357913,131.854011,No Fraud
+12-09-2024 14:05,5703136338,Business,Utilities,5558.33,William Lynch,20620 Jordan Lake,New Sarastad,Teacher,25-09-1974,5564,71.413512,83.529664,Fraud Detected
+11-09-2024 08:54,4182032982,Savings,Groceries,315.95,Steven Miller,066 Morris Isle Suite 556,Jeffreyland,Salesperson,04-11-1981,3178,50.012937,-58.160908,No Fraud
+07-02-2024 23:00,7731661890,Business,Electronics,3428.66,Caitlin Rodriguez,88819 Reid Freeway Apt. 414,Port Susan,Driver,02-09-1959,6856,-89.39401,-107.882593,No Fraud
+28-10-2024 17:41,1772546583,Checking,Electronics,5443.97,Miguel Franklin,79240 Morton Roads Apt. 141,North Jesus,Nurse,05-08-1997,9714,25.114535,145.462803,Fraud Detected
+03-04-2024 00:41,6979767606,Savings,Travel,8452.85,Christopher Bradshaw,3594 Rebecca Port,West Nancy,Teacher,20-11-1974,1201,12.307979,100.325539,Fraud Detected
+27-06-2024 03:37,4805776454,Savings,Clothing,7026.15,Melissa Hess,877 Anderson Views,Ramirezhaven,Engineer,16-01-1956,7161,57.380932,23.460341,Fraud Detected
+20-04-2024 11:29,8548413738,Savings,Clothing,856.08,Ashley Ayala,66103 Nguyen Village Suite 670,Robertport,Teacher,19-07-2004,4567,70.326043,-172.606384,No Fraud
+25-06-2024 15:45,2791789259,Savings,Utilities,1182.94,Nicole Olson,903 Murphy Springs,East Angelamouth,Teacher,02-02-1993,4905,-16.238431,84.491448,Fraud Detected
+06-06-2024 10:17,2601632259,Checking,Food,8852.45,Ariel Duran,7084 Yolanda Ville,Lake Kenneth,Salesperson,03-10-1999,7454,1.649222,-77.182374,Fraud Detected
+23-12-2023 05:49,3290883996,Savings,Travel,9218.16,Richard Reid,216 Murphy Flats Apt. 414,Kaiserchester,Nurse,24-04-1967,2447,-59.681449,55.14788,Fraud Detected
+10-07-2024 17:17,5959841954,Savings,Clothing,3423.73,Kimberly Jones,22924 Cummings Track Suite 421,South Scottchester,Doctor,01-07-1982,4815,32.860474,-83.835576,No Fraud
+23-05-2024 21:56,7946135072,Savings,Clothing,5397.92,Adrian Rowe,3277 Dawn Circles Apt. 559,Port Joanna,Clerk,04-11-2003,1311,-40.94903,21.463778,Fraud Detected
+24-11-2023 23:00,5055512998,Savings,Groceries,8304.22,Bryce Cruz,27587 Maxwell Highway,Meadowsview,Salesperson,05-12-1957,5180,-89.949934,-18.969202,Fraud Detected
+18-04-2024 08:52,3869901712,Savings,Food,7219.95,Stacey Edwards,412 Travis Oval,Lake Christopher,Driver,03-04-1989,1980,-2.281576,100.540517,Fraud Detected
+23-04-2024 22:56,8895334197,Savings,Clothing,1194.76,Angela Myers,29392 Smith Throughway Apt. 376,Port Lisachester,Doctor,25-03-1985,6478,-0.897172,-62.59784,Fraud Detected
+03-04-2024 05:50,1997898279,Savings,Clothing,8464.11,Victoria Williams,718 Garcia Mountain Apt. 070,Barbarachester,Nurse,18-07-1980,2677,-85.522704,166.825601,Fraud Detected
+09-02-2024 17:33,2434709190,Business,Clothing,8007.9,Thomas Johnson,3126 Glenn Knolls,East Denise,Engineer,04-12-1977,5601,75.845132,68.329619,Fraud Detected
+04-12-2023 15:43,4576722713,Checking,Electronics,7955.5,Jennifer Castro,950 Julie Groves Apt. 424,South Oscar,Driver,27-11-1992,1111,26.653038,1.081709,Fraud Detected
+17-12-2023 20:23,9880976141,Business,Travel,1294.28,Jennifer Mcclain,8005 Estrada Circle Apt. 535,Adamborough,Salesperson,04-09-2004,6601,-68.585394,-10.32514,No Fraud
+08-05-2024 12:59,3563109270,Checking,Clothing,1299.43,Victoria Brown,91258 Michael Dale Apt. 495,North Joseph,Engineer,09-01-1956,4759,33.35447,104.659443,No Fraud
+02-07-2024 20:27,9534959731,Checking,Travel,4158.26,Sherry Thomas,15140 Alicia Oval Apt. 599,Lake Joseph,Doctor,21-12-1999,4296,-0.635546,-144.580268,Fraud Detected
+16-06-2024 15:46,1912253394,Savings,Travel,1648.76,Bethany Clark,6599 Dakota Drive,Dennisshire,Nurse,23-09-2001,5947,-78.098999,105.287263,No Fraud
+24-09-2024 16:14,2114987394,Business,Food,602.11,Sandra Ray,0557 Romero Fork Suite 359,New Mario,Salesperson,08-02-1989,7943,-4.836386,124.901498,No Fraud
+15-04-2024 19:18,9546884552,Checking,Travel,4803.63,David Powell,11683 Davis Overpass,Garyfort,Salesperson,31-03-1967,5059,-5.596203,134.217061,No Fraud
+11-12-2023 15:03,0111258485,Savings,Groceries,7700.23,Mark Williams,96289 Patrick Throughway,Bonniestad,Nurse,07-05-1991,9553,59.664842,124.71193,Fraud Detected
+06-08-2024 11:27,8832485822,Checking,Clothing,2896.96,Andrea Smith,340 Luis Canyon Apt. 416,Danielleside,Driver,04-12-1972,3895,-3.826292,24.876639,No Fraud
+09-02-2024 08:15,9645530029,Business,Utilities,5496.97,Raymond Wall,94628 Margaret Harbor Apt. 603,West Brittanyburgh,Engineer,28-04-1998,3882,54.832621,-37.144994,Fraud Detected
+18-03-2024 07:51,3395191522,Checking,Groceries,801.42,Teresa Wilson,109 Brianna Turnpike Suite 230,Amandatown,Driver,10-05-1966,9856,-48.161691,48.390962,Fraud Detected
+16-06-2024 19:35,2104757921,Checking,Utilities,2356.68,Patrick Morris,978 Matthews Key Suite 167,Randyberg,Doctor,15-09-1985,6987,58.18721,66.266675,Fraud Detected
+02-04-2024 05:58,8115212003,Savings,Clothing,8052.13,Kenneth Brown,769 Monique Spur Suite 064,North Kimberlyport,Clerk,14-09-1987,3631,80.667849,-54.010484,Fraud Detected
+01-01-2024 17:55,7670955159,Savings,Clothing,6546.13,David Rivera,3094 Brooks Road,Lake Sarahborough,Driver,11-07-1974,5997,-50.462298,-159.987084,Fraud Detected
+12-12-2023 17:03,5921157111,Checking,Travel,8548.02,Mr. Bradley Stewart,32499 Brown Lodge Apt. 740,West Raymond,Doctor,29-03-1998,4380,-32.96185,-57.725378,Fraud Detected
+24-03-2024 01:28,5849283484,Checking,Groceries,4599.77,Jamie Castillo,70055 Johnathan Throughway Suite 144,Angelafurt,Driver,08-04-1968,2754,-30.023126,-170.940338,No Fraud
+26-11-2023 14:06,1652795437,Checking,Food,5478.69,Benjamin Robinson,672 Perez Shoal Suite 034,Port Whitney,Engineer,22-06-1974,5130,38.663818,-27.802758,Fraud Detected
+19-09-2024 22:21,6213552501,Business,Food,5748.48,Sandra Dixon,0537 Connie Crossing Suite 932,West Chelsea,Engineer,12-03-1993,5178,14.635061,-136.609783,Fraud Detected
+27-05-2024 17:52,2703070320,Checking,Travel,9927.42,Benjamin Moore,0490 Adam Roads,Troyville,Clerk,12-05-1997,1900,-24.395532,-139.498252,Fraud Detected
+06-08-2024 00:13,7962028998,Checking,Travel,8606.58,Keith Beck,12190 Smith Coves,East Richardburgh,Nurse,27-02-1954,5515,-50.124133,165.317797,Fraud Detected
+15-07-2024 05:33,6551236570,Business,Food,6754.93,Krystal Bell,7163 Parks Road Suite 547,Port Christopher,Nurse,24-11-1999,7784,-88.560044,-156.064733,Fraud Detected
+14-10-2024 15:35,0320865702,Business,Travel,9149.98,Monica Morales,597 Perez Ridges,Port Taylor,Clerk,23-01-1968,6216,-63.75839,52.829087,Fraud Detected
+28-02-2024 12:22,9539567918,Business,Food,6236.35,Natasha Conway,144 Matthew Corners,East Jaclyn,Nurse,13-06-1968,4802,57.060521,53.605935,Fraud Detected
+31-07-2024 11:44,8009062727,Savings,Travel,5955.96,Gregory Waters,8223 Raymond Falls Suite 583,Amberberg,Clerk,15-10-1986,1971,-26.069185,-20.410324,Fraud Detected
+19-09-2024 11:28,0287785569,Checking,Clothing,8649.53,James Rowland,881 Autumn Views,Kristenview,Nurse,28-02-1974,3690,-1.913709,168.262344,Fraud Detected
+25-11-2023 11:18,2170674937,Checking,Food,2450.54,Jose Wright,22836 Warren Hills,West Kristatown,Salesperson,30-11-1989,6279,-29.697419,16.798024,No Fraud
+26-08-2024 09:26,2561349239,Checking,Utilities,6033.88,Brian Graham,72516 Wanda Rapids,South Stacey,Doctor,20-03-1970,5371,40.169653,-43.597327,Fraud Detected
+03-08-2024 05:23,0796548218,Savings,Food,2089.48,Kimberly Stone,953 Emily Camp,Woodfurt,Engineer,10-10-1986,1437,7.578587,142.839145,No Fraud
+24-11-2023 12:53,8053304396,Savings,Electronics,420.45,Andrew Howard,465 Megan Brooks,New Michaelburgh,Teacher,01-01-1957,4910,28.208629,-9.576933,No Fraud
+13-12-2023 15:38,7169473713,Checking,Food,82.27,Catherine Adams,45895 Garcia Unions,Royfort,Doctor,09-07-1987,2175,-51.912417,-12.930091,No Fraud
+22-11-2023 00:11,1413015041,Checking,Groceries,1909.46,Dr. Travis Smith,4980 Sims Dale,West Andrea,Engineer,13-08-1963,2823,-72.148867,-55.735238,No Fraud
+25-09-2024 14:25,0355895854,Checking,Electronics,4547.29,Cynthia Pena,0139 Brian Walk,Shellymouth,Driver,12-05-2003,1490,38.564964,128.007076,Fraud Detected
+20-02-2024 16:15,5105756166,Savings,Clothing,3774.96,Stacy Vega,51550 Jones Points Suite 461,West Jill,Engineer,15-01-1999,7331,-8.622883,52.115156,No Fraud
+26-05-2024 09:46,8645434189,Checking,Utilities,4344.74,Rachel Martin,5568 Heather Shores Suite 777,East Patrickberg,Driver,24-06-1957,7774,-23.715404,99.277242,No Fraud
+06-01-2024 08:24,2774821884,Business,Travel,8995.89,Parker Fox,590 David Path Apt. 875,Warrenborough,Nurse,28-12-1967,3598,-78.281679,-137.015253,Fraud Detected
+10-07-2024 08:18,5312960196,Business,Clothing,3956.99,Mrs. Janice Roberts DVM,34542 Wagner Islands Apt. 141,South Amanda,Engineer,30-09-2005,1899,-18.847557,79.737923,No Fraud
+15-02-2024 03:42,8425920964,Business,Utilities,5515.66,Dr. Michael Lutz,49820 Katelyn Falls,Rachelburgh,Salesperson,21-02-1980,6531,56.262625,107.836732,Fraud Detected
+26-08-2024 18:06,0536742813,Checking,Food,4088.49,Vanessa Thompson,107 Williams Terrace,Port Samuelport,Driver,26-11-1961,7431,-61.881352,-114.582531,No Fraud
+06-08-2024 04:07,2421666725,Business,Food,5371.31,Kenneth Good,6029 Pham Harbor Apt. 941,Donaldbury,Salesperson,19-02-1975,5809,49.617269,59.021247,Fraud Detected
+14-01-2024 15:06,4823620251,Savings,Utilities,3094.68,Sharon Fuller,37477 Mary Falls Suite 963,Jasonville,Clerk,01-06-1987,1259,10.932288,90.608327,No Fraud
+24-01-2024 12:07,4567076053,Savings,Food,6599.9,Jenna Richardson,507 April Circle Apt. 041,Port Matthew,Salesperson,07-11-1992,9075,-86.388164,136.8204,Fraud Detected
+04-10-2024 14:50,0601936798,Business,Travel,4632.74,Daniel Estes,661 Andrew Run Suite 068,Port Monicaport,Engineer,02-01-1989,9676,45.107042,31.159709,No Fraud
+09-01-2024 03:37,9440455612,Savings,Clothing,9297.26,Sharon Dyer,301 Hall Lakes,South Richard,Nurse,28-03-1976,8860,37.101339,179.27015,Fraud Detected
+31-01-2024 17:35,5912307733,Savings,Groceries,618.95,Cynthia Morgan,8072 Rosales Summit Apt. 982,Port Charles,Engineer,10-11-1993,1217,13.636794,-84.365843,No Fraud
+28-02-2024 04:59,1427948309,Business,Travel,639.18,Erica Thomas,77181 Baker Estate Apt. 438,South Johnburgh,Salesperson,05-02-2003,5048,-16.430446,-77.166631,No Fraud
+04-05-2024 03:56,4253520039,Business,Groceries,2648.62,Krista Herrera,681 Lucero Divide,Port Jessicaport,Nurse,25-05-1998,2095,50.807567,-57.983695,Fraud Detected
+04-09-2024 21:50,1447574423,Savings,Utilities,7374.45,Ashley Weeks,9856 Smith Row,New Stefanieland,Doctor,30-08-1973,2315,30.43952,-106.551776,Fraud Detected
+26-12-2023 05:15,2042595396,Business,Clothing,831.62,Michael Burke,3042 Kristen Wall,Navarroburgh,Teacher,21-09-1973,4049,-32.606214,67.490138,Fraud Detected
+15-10-2024 07:29,6695129685,Checking,Utilities,3633.61,Michelle Davis,38117 Huber Row,Kevinberg,Nurse,29-06-1985,1904,87.40952,-106.729915,No Fraud
+20-04-2024 02:15,6385719961,Checking,Groceries,7748.73,Daniel Price MD,196 Lane Ferry,Port Kyle,Driver,24-06-1963,5187,-50.410049,3.992447,Fraud Detected
+21-07-2024 08:52,7498385621,Checking,Clothing,4929.49,Jason Simon,96830 Gibson Village,North Gabriel,Driver,27-07-2001,1392,59.084279,-140.619558,Fraud Detected
+01-09-2024 05:54,3813101094,Savings,Groceries,6809.01,Tyler Munoz,961 Amanda Tunnel Apt. 511,Lake Keithport,Engineer,28-02-2002,6513,-85.024048,-143.51991,Fraud Detected
+12-07-2024 17:43,0208163471,Business,Electronics,8167.29,Justin Miller,542 Erika Lakes Apt. 996,North Duane,Clerk,07-02-1971,5362,-41.763917,-122.710116,Fraud Detected
+08-03-2024 18:09,5318239968,Savings,Travel,9732.46,Melissa Barnes,2548 William Gateway,East Jerrystad,Doctor,26-05-1954,1403,89.705274,-112.040392,Fraud Detected
+08-11-2024 07:43,7991640162,Business,Food,9977.3,Michael Mcconnell,38372 Foster Valleys,Heathermouth,Clerk,05-12-1964,7294,41.304472,94.456661,Fraud Detected
+10-11-2024 03:16,3328368863,Checking,Utilities,3690.61,Janice Boyer,181 Ramirez Drive,Garzaside,Doctor,03-06-2000,4738,74.071036,50.599762,No Fraud
+28-10-2024 04:56,9609703111,Savings,Groceries,6858.89,Anthony Bird,7012 Anne Fords Apt. 001,North Jamiestad,Nurse,10-07-1972,2424,-45.561575,-3.273299,Fraud Detected
+08-07-2024 06:08,0003514224,Business,Clothing,5267.21,Lisa Hansen,07174 Joshua Estate,New Timothy,Engineer,21-07-2002,5489,-61.322594,-156.451143,Fraud Detected
+10-04-2024 05:35,1001095219,Checking,Clothing,381.91,Steven Farrell,6005 Angela Tunnel,Greenburgh,Driver,15-02-1993,8936,32.076463,-30.111694,No Fraud
+22-01-2024 01:09,0987163882,Business,Electronics,3977.19,Mr. Michael Barber,3121 Evans Pike Suite 797,New Douglasland,Engineer,25-02-1979,4757,47.828195,-154.020988,Fraud Detected
+26-09-2024 15:57,9393437202,Checking,Travel,9613.38,Rachel Davis DVM,6895 Jesus Meadow,East Dianemouth,Doctor,03-03-1984,7941,61.976194,12.106986,Fraud Detected
+05-12-2023 17:45,9233445776,Checking,Food,9790.48,Lauren Rivera,944 Santos View Apt. 435,Lindsayborough,Driver,27-03-2005,4636,-80.939563,51.574942,Fraud Detected
+22-06-2024 06:02,6156741801,Savings,Groceries,8971.9,Linda Davis,4393 Robert Points Suite 018,Port Jacob,Driver,15-03-1997,6231,12.548714,-12.03645,Fraud Detected
+25-09-2024 15:07,9032995195,Checking,Groceries,7346.92,Alicia Kramer,56316 Brandy Crossroad,West Raymond,Clerk,04-03-1993,4038,22.829862,-74.116195,Fraud Detected
+17-06-2024 03:11,6861577928,Checking,Clothing,3171.98,Monica Davis,8676 Kathryn Turnpike,Port Hollystad,Engineer,18-01-1996,7370,-71.381591,-163.747566,Fraud Detected
+08-06-2024 03:01,5516890381,Business,Electronics,1876.81,Jenna Anderson,595 Lynn Mountains,Hartmanberg,Clerk,15-03-1993,2587,54.956814,165.86556,No Fraud
+29-02-2024 17:04,8230875592,Checking,Travel,7234.62,Terri Nielsen,493 Graves Rapids Apt. 399,New Debraborough,Doctor,18-07-1999,6816,-67.157065,5.377221,Fraud Detected
+31-05-2024 17:54,1868286089,Checking,Groceries,1459.77,Sharon Gonzalez,215 Cruz Radial Suite 501,New David,Nurse,22-04-1964,6980,-12.663978,32.960649,Fraud Detected
+29-10-2024 11:19,4958846396,Savings,Groceries,2698.35,Terry Garza,4387 Wagner Hill,Davidborough,Doctor,05-03-1977,8839,-68.15761,-51.711239,No Fraud
+06-06-2024 18:25,8945465130,Business,Clothing,7.57,Carlos Perez,1993 Marquez Camp,Paulaton,Driver,30-07-1979,3745,-48.91123,174.770343,No Fraud
+10-09-2024 00:08,9183018957,Business,Electronics,8123.39,Eric Navarro III,55496 Harris Drives,West Vanessa,Engineer,13-04-1989,6896,51.250535,112.765578,Fraud Detected
+14-02-2024 16:28,4938646759,Savings,Utilities,2430.73,Steven Beck,83733 Amanda Meadows,Williamsview,Salesperson,29-09-1974,9647,-15.098626,100.357956,Fraud Detected
+16-03-2024 07:53,1779955272,Checking,Electronics,7602.92,Catherine Harrell,27135 Roth Burgs,Ortizhaven,Doctor,05-04-1988,2876,38.131248,-171.25271,Fraud Detected
+26-03-2024 01:02,2384907767,Savings,Electronics,1014.23,Joshua Castillo,021 Jimmy Motorway,Garnerfurt,Doctor,23-11-1979,1029,-52.582835,-19.871416,No Fraud
+23-08-2024 18:28,4042073195,Checking,Food,5761.64,Robert Nelson,742 Ruiz Mill Suite 934,Robintown,Engineer,04-01-1992,3347,-0.233525,-123.989447,Fraud Detected
+04-03-2024 12:47,2540192965,Business,Groceries,1052.32,Melissa Phelps,324 Samuel Prairie,New Robert,Driver,18-08-1983,2730,-37.207741,-50.182751,No Fraud
+06-04-2024 21:08,2620311190,Checking,Clothing,8226.44,Rebecca Doyle,9981 Campbell Fall Suite 004,North William,Salesperson,20-12-1971,9840,30.412348,146.351308,Fraud Detected
+31-05-2024 03:49,6596192572,Business,Electronics,9566.04,Charles Clark,49795 Peters Mall Suite 122,Lake Brianfurt,Driver,04-05-1971,7675,-59.351722,168.112595,Fraud Detected
+30-05-2024 12:04,5053311989,Checking,Utilities,1674.12,April Martinez,88431 Simpson Stravenue,East Michael,Engineer,02-02-1999,4020,-18.289897,165.712135,Fraud Detected
+10-05-2024 00:23,5405111997,Business,Travel,5981.6,Mr. Fernando Robinson,07812 Evans Forks Suite 596,West Aaron,Engineer,04-05-2000,5490,20.826592,-108.001043,Fraud Detected
+22-05-2024 14:33,9221902737,Business,Groceries,3397.82,Eugene Ibarra,000 Wilson Stream Suite 040,Hughesfurt,Teacher,30-03-1973,9603,89.888193,-8.59144,No Fraud
+20-08-2024 01:02,3320549597,Business,Clothing,4650.26,Matthew Gross,0168 Gonzalez Gardens Suite 115,Sarahchester,Teacher,12-01-1964,1450,19.026734,-148.142703,No Fraud
+22-10-2024 20:21,9783234027,Savings,Clothing,6880,Chelsea Bailey,053 Beck Avenue Suite 952,Vazquezmouth,Doctor,08-02-1994,1032,0.684272,-155.363775,Fraud Detected
+06-10-2024 10:00,7820101313,Business,Electronics,3801.19,Joshua Costa,068 Courtney Stravenue,Reesehaven,Teacher,01-02-1960,9893,-6.103215,-134.172644,No Fraud
+11-11-2024 03:24,4011262850,Business,Utilities,3488.13,Juan Jones,54997 Rachel Harbor Apt. 874,Curryborough,Teacher,05-12-1957,9300,-2.203321,-109.979214,Fraud Detected
+10-09-2024 13:31,4854517786,Checking,Utilities,2673.28,Troy Kerr,83696 Paul Keys,Welchview,Engineer,19-03-1979,3462,-75.534695,-108.994848,No Fraud
+30-11-2023 05:50,6754100216,Checking,Clothing,279.65,Samuel Baldwin,8388 Moore Neck,South Alanville,Salesperson,07-10-1975,5560,-65.390868,130.781413,No Fraud
+02-08-2024 08:45,0271473332,Business,Travel,8383.99,Julia Henderson,74734 Jackson Estate,Gibsonstad,Teacher,27-12-1977,5068,-81.446531,-2.915726,Fraud Detected
+18-01-2024 04:28,4075875785,Business,Clothing,8307.33,Kimberly Juarez,259 Larry Cape,West Alyssa,Nurse,21-10-1973,8683,-88.517291,-53.36721,Fraud Detected
+25-12-2023 06:12,8640514860,Savings,Clothing,9649.21,Barry Alexander,259 Jennifer Pass Apt. 683,Montoyatown,Nurse,01-08-1988,3054,9.256552,-20.828987,Fraud Detected
+26-08-2024 01:47,9112319925,Savings,Food,7501.74,Jose Cooper,963 Edwards Highway Suite 893,Ramoshaven,Doctor,21-08-2002,2553,-29.607538,174.92979,Fraud Detected
+31-08-2024 18:44,7511776586,Checking,Electronics,9881.23,Nancy Cruz,0221 Church Freeway Apt. 961,North Ronald,Driver,18-10-1987,9860,-16.328505,-79.70262,Fraud Detected
+04-01-2024 14:56,9324356383,Savings,Travel,6991.12,Michael Weaver,2175 Guerrero Roads Suite 108,Jimenezstad,Nurse,13-08-1967,3631,62.725423,-114.418838,Fraud Detected
+10-07-2024 22:01,7094459229,Checking,Utilities,1342.01,Andrew Jensen,0102 Nicholas Turnpike Suite 247,South Joeville,Teacher,07-08-1964,2876,-50.785066,-53.320634,Fraud Detected
+05-03-2024 01:40,1051553779,Savings,Groceries,2186.23,Laura Perry,6595 Palmer Lock Apt. 875,Reneeside,Doctor,02-11-1984,7542,85.445816,-39.835786,No Fraud
+27-12-2023 01:43,5754174313,Savings,Utilities,4672.12,James Miller,13154 Anna Run Suite 196,Lake Lisa,Doctor,24-01-1971,5081,-21.858455,117.177534,No Fraud
+05-09-2024 21:26,7527714785,Savings,Electronics,3350.17,Barbara Nunez,52016 Michael Radial,Coxstad,Doctor,21-10-1955,7218,-89.80962,104.294371,Fraud Detected
+17-08-2024 20:59,0879591599,Savings,Travel,8676.32,Carol Harris,49870 Gabriel Rue,Nancyfurt,Nurse,28-04-1966,7965,71.006446,-138.527097,Fraud Detected
+28-10-2024 07:12,8894359149,Savings,Travel,6155.04,Kyle Russell,41525 Bobby Summit,Phamtown,Salesperson,09-11-1955,1828,-18.570949,14.42812,Fraud Detected
+09-11-2024 09:50,1091687425,Savings,Groceries,472.13,Kimberly Fox,611 Yoder Pines Apt. 089,New Rodneyshire,Clerk,23-11-1976,5918,54.268535,161.592815,No Fraud
+27-09-2024 18:19,5610653332,Business,Travel,3646.26,Brandon Middleton,153 Moss Stravenue Suite 890,North Markstad,Doctor,06-01-1980,6089,-40.403613,-139.272022,No Fraud
+11-01-2024 09:53,7980937159,Savings,Travel,5516.84,Carlos Lee,69372 Roberts Square,Donaldshire,Nurse,04-01-1958,9435,37.121483,-70.150432,Fraud Detected
+18-04-2024 03:20,1195978312,Checking,Travel,4797.7,Margaret Reynolds,13981 Brown Coves,Melissaburgh,Engineer,21-03-1985,9410,-26.563025,3.950587,No Fraud
+13-12-2023 10:36,5625245931,Business,Groceries,2251.83,Martin Baker,5708 Cross Isle Suite 519,Branchmouth,Doctor,18-02-1974,3842,46.97883,-159.5704,No Fraud
+30-12-2023 09:55,8459281335,Savings,Travel,9955.45,Margaret Morrison,45265 Julia Ville,Shelbyborough,Driver,26-05-1961,2425,-5.846183,-33.00722,Fraud Detected
+28-10-2024 14:26,9297552444,Business,Clothing,7475.66,Gregory Mack,85837 Hood Fords Apt. 598,West Charles,Salesperson,04-12-2000,6047,33.748579,-106.413983,Fraud Detected
+25-03-2024 11:05,9341234944,Business,Food,4186.95,Matthew Villegas,412 Sara Island Apt. 038,Singletonshire,Engineer,19-01-1981,3426,-25.851826,-72.407659,Fraud Detected
+15-06-2024 21:08,5784070093,Checking,Groceries,705.3,Joseph Lewis,981 Jill Mountains,Zoefort,Doctor,30-01-1965,4103,19.439027,-17.719797,No Fraud
+26-08-2024 20:37,4653177897,Business,Clothing,9681.47,David Ruiz,227 Brenda Place,Angelaville,Engineer,19-10-2001,3592,84.622189,12.624805,Fraud Detected
+29-10-2024 22:09,3212321735,Business,Travel,9137.85,Sara Roberts,3800 Bryan Village,Andrewsburgh,Engineer,05-11-1994,3524,-65.758351,-57.738081,Fraud Detected
+02-08-2024 21:10,1476072881,Savings,Food,7199.52,Nathan Beck,21289 Nancy Burg Suite 943,South Adamfort,Engineer,23-10-1974,7494,-11.287657,-86.199305,Fraud Detected
+19-03-2024 11:31,7217732999,Savings,Electronics,6043.39,Sherry Davis,125 Jacqueline Crest,Carlton,Nurse,01-06-2000,5997,75.846528,48.157176,Fraud Detected
+08-02-2024 08:55,5225515720,Savings,Travel,1625.63,Jon Salazar,22898 Heather Drive Apt. 485,Douglasberg,Doctor,19-06-1991,1128,-79.208122,90.903743,No Fraud
+21-01-2024 08:13,5625437177,Savings,Electronics,2908.07,Crystal Taylor,056 Phillips Mount,South Johnmouth,Clerk,18-02-1959,1115,70.523673,135.205541,No Fraud
+16-08-2024 11:14,2202033493,Business,Travel,949.75,Cynthia Smith,1128 Jimmy Pines Apt. 165,New Taraburgh,Driver,20-01-1976,5595,-61.737942,-173.902508,No Fraud
+29-08-2024 23:51,7151737207,Business,Electronics,4984.33,Joseph Schultz,7967 Heidi Camp,Port Lacey,Salesperson,13-05-1994,5436,-23.109086,-113.090532,No Fraud
+13-02-2024 18:43,9649877417,Checking,Groceries,1398.42,Brianna Romero,3478 Richardson Loaf Apt. 048,Lake Nicole,Engineer,19-12-1985,7222,-18.323092,-161.171466,No Fraud
+15-11-2023 19:03,3134174504,Business,Groceries,3301.88,Nathaniel Ward,665 Everett Hill,Paulmouth,Nurse,13-03-1961,5400,41.155253,-59.044963,No Fraud
+29-11-2023 01:05,1925382124,Business,Travel,5103.83,Cheryl Vang,65577 Victor Manors Suite 175,Andrewstad,Teacher,13-03-2000,9087,-43.733308,-48.799162,Fraud Detected
+18-08-2024 21:36,3990167161,Checking,Travel,4005.26,Jessica Swanson,814 Kimberly Turnpike,Lake Anne,Clerk,31-08-2000,4415,27.442045,-21.509882,Fraud Detected
+20-02-2024 04:09,0888445988,Savings,Electronics,1314.98,Andrew Alexander,53774 Kelly Burgs Apt. 907,Port Peter,Doctor,21-08-1958,7006,37.752675,-53.092156,No Fraud
+03-12-2023 05:28,8998519018,Business,Utilities,8168.17,Matthew Rose,60001 Jennifer Junctions Apt. 580,South Darrenville,Driver,27-02-1989,6237,-73.092892,-119.0016,Fraud Detected
+25-04-2024 12:48,0342572638,Business,Electronics,7449.37,Katherine Moore,62588 Kendra Squares Apt. 578,Lake Dennis,Engineer,04-04-1981,6226,-89.471897,80.600567,Fraud Detected
+27-11-2023 19:19,6758848918,Business,Electronics,3147.25,Kenneth Baker,973 Mclaughlin Manor,Jacksonchester,Clerk,02-11-1977,4843,63.794276,112.213353,No Fraud
+25-12-2023 08:23,9469901925,Business,Food,3839.61,Todd Taylor,1597 Chen Points Apt. 906,Gomezborough,Teacher,12-02-2005,1908,-84.630201,158.267051,Fraud Detected
+04-11-2024 17:05,9418441299,Checking,Travel,8902.76,Kimberly Giles,5643 Smith Island Apt. 252,Lopeztown,Nurse,06-06-2001,9225,-86.759145,122.430543,Fraud Detected
+26-11-2023 12:06,2769088076,Checking,Groceries,6998.11,Elizabeth Harrison,3177 Mendoza Squares Suite 883,West Alexandra,Teacher,05-01-1966,3559,58.220864,10.988823,Fraud Detected
+11-03-2024 13:10,6173195104,Savings,Utilities,6381.48,Jacob Mcintosh,42428 Angela Pass,East Matthew,Salesperson,16-05-1988,1648,-59.082449,8.720923,Fraud Detected
+12-03-2024 22:05,7510830551,Savings,Food,3135.37,David Williams,98027 Tiffany Alley Apt. 096,Katieview,Engineer,23-09-2000,5709,67.908695,-158.658449,Fraud Detected
+24-05-2024 22:59,0383637400,Savings,Electronics,7686.25,Melinda Lawrence,6152 Denise Springs,Douglasshire,Nurse,26-10-1987,9216,-57.428506,-51.229434,Fraud Detected
+09-10-2024 06:21,9397730793,Savings,Food,4066.33,David Willis,9683 Edward Village,East Rebeccabury,Clerk,14-04-1956,6180,-44.868544,-151.355713,No Fraud
+17-08-2024 18:57,3406708855,Savings,Groceries,2338.07,Rebecca Martin,40955 Boyd Prairie Apt. 572,East Charlesview,Nurse,08-02-1989,5219,-61.012715,163.239836,No Fraud
+23-02-2024 13:10,4830307393,Checking,Clothing,3771.65,Meghan Perkins,048 Stephen Plaza,Benjaminview,Driver,10-06-1977,1040,-88.57884,40.01159,No Fraud
+02-12-2023 07:12,1535454699,Business,Travel,8452.03,Kelly Blevins,84216 Graham Way,Grahamchester,Nurse,11-06-1978,6736,68.156657,-142.757701,Fraud Detected
+12-08-2024 11:50,1551214509,Checking,Utilities,1014.34,Lori Smith,2139 Morse Cape,Port Danielleburgh,Doctor,05-01-1993,9725,-28.237742,87.035175,Fraud Detected
+18-08-2024 12:52,8593041814,Checking,Groceries,9755.22,Kyle Wang,73391 Warren Stream Suite 084,Theresaton,Doctor,25-12-1960,5039,45.365631,-162.579778,Fraud Detected
+21-08-2024 17:55,2800631034,Business,Clothing,7221.29,Mark Moore,74667 Gina Streets Suite 097,Jenniferstad,Clerk,15-05-1966,2335,-89.792245,-54.162529,Fraud Detected
+13-08-2024 08:36,7679643848,Checking,Groceries,2422.04,Samantha Oliver,973 Parker Parks,West Brenda,Engineer,18-05-1954,8217,-14.408516,-105.805909,Fraud Detected
+07-01-2024 16:25,8268925911,Checking,Utilities,1394.14,Douglas Adams,910 Matthew Center,West Angelafort,Engineer,12-03-1954,5686,21.194085,-105.32327,No Fraud
+22-11-2023 04:26,8071218637,Checking,Clothing,2869.16,Richard Lane,7010 Thomas Lakes,Noblehaven,Driver,06-06-1954,4643,-59.953745,54.44661,No Fraud
+19-12-2023 09:20,3579978747,Business,Food,9155.34,Michelle Thomas DVM,59511 Gabriela Gardens,Annettefurt,Engineer,14-11-1976,5891,78.360065,-95.379363,Fraud Detected
+20-08-2024 07:28,4185187130,Checking,Groceries,3466.88,Gary Walsh,04071 Conway Prairie Apt. 623,East Catherine,Salesperson,04-01-1976,3155,-4.445861,-10.616363,No Fraud
+18-12-2023 01:15,7306400891,Savings,Electronics,8851.74,Alex Phillips,51813 Henry Alley Apt. 348,Rickyburgh,Engineer,26-09-1988,3906,58.558847,-13.369658,Fraud Detected
+12-04-2024 01:58,3850805903,Savings,Travel,7512.1,Ricardo Watkins,415 Jennifer Plaza Suite 141,North Amy,Clerk,24-03-1997,1298,26.022436,-151.823908,Fraud Detected
+04-02-2024 04:59,9466800848,Checking,Food,189.98,Shane Lewis,0162 Heather Isle Suite 784,Port Darren,Salesperson,24-07-1997,2680,38.596224,90.085452,Fraud Detected
+02-11-2024 18:01,2441003927,Business,Electronics,8917.8,Shaun Hubbard,902 Maynard Keys,Port Paulaborough,Driver,06-08-2004,9374,-54.932054,-175.74221,Fraud Detected
+20-12-2023 10:56,3993542470,Savings,Groceries,2140.43,Joseph Krause,421 Martin Drive,East Shane,Engineer,18-08-1968,3560,11.850562,61.719813,No Fraud
+03-09-2024 22:24,8943717538,Savings,Groceries,8952.8,Michelle Rios,924 Mitchell Ranch Suite 626,Port Jessicaborough,Clerk,02-09-1989,8580,-23.906674,-19.73303,Fraud Detected
+03-06-2024 06:35,6589078260,Checking,Groceries,7402.82,Tammy Evans MD,11892 Peter Glens Apt. 572,Lake Denise,Driver,11-11-1962,8869,-79.062036,-45.215521,Fraud Detected
+10-02-2024 13:26,2839525539,Business,Groceries,5348.06,Cynthia Holland,5308 Pierce Burg,Harriston,Nurse,25-06-1987,6854,-65.189826,-69.402686,Fraud Detected
+13-09-2024 19:31,9754764012,Savings,Food,4752.87,Elizabeth Richardson,833 Allison Lane,Benderfort,Clerk,12-04-1984,7623,9.971943,-85.529923,Fraud Detected
+21-12-2023 09:33,3372659842,Checking,Electronics,5090.02,James Schneider,401 Armstrong Unions Apt. 218,South Robertshire,Driver,02-07-2002,4069,83.004715,171.53786,Fraud Detected
+20-07-2024 21:56,0576177371,Business,Travel,1030.65,Ricardo Mitchell,0655 Hill Mountain Apt. 739,Port Julie,Teacher,04-11-1989,3947,44.512364,28.82253,No Fraud
+23-05-2024 04:49,8379186277,Checking,Food,5627.77,Jessica Carr,662 Christopher Bridge Apt. 839,Lake Michelle,Engineer,02-03-1979,2578,-24.48292,-52.126374,Fraud Detected
+19-11-2023 17:40,9086491560,Savings,Utilities,7105.57,Kelly Martin,93926 Rachel Trafficway Suite 311,South Maria,Nurse,04-06-1995,5930,-55.432775,-23.70853,Fraud Detected
+03-01-2024 09:14,3915760634,Savings,Travel,376.06,Brian Cruz,802 Ramirez Isle Suite 699,Grahamville,Doctor,18-06-1955,5361,-42.735338,89.230164,No Fraud
+23-12-2023 18:19,7134135539,Checking,Electronics,8888.59,John Ruiz,98520 Collier Mountains Suite 126,Chavezview,Clerk,24-05-1988,7868,34.4869,146.199779,Fraud Detected
+04-05-2024 16:51,5412558562,Savings,Electronics,6788.44,Brandi Jimenez,8202 Williams Plains,Stacyfort,Driver,01-10-1983,2231,56.203556,-177.117787,Fraud Detected
+13-08-2024 01:07,0275633816,Savings,Electronics,6621.18,Carolyn Smith,9847 Jessica Islands Suite 339,Port Kristen,Engineer,05-09-2002,1048,-33.433297,157.031908,Fraud Detected
+16-05-2024 11:43,0238331041,Savings,Clothing,8396.81,Michael Valencia,80534 Joshua Lights,Pughland,Teacher,16-01-2005,9774,-20.094065,-175.418836,Fraud Detected
+01-11-2024 08:56,8511948327,Savings,Travel,1659.09,Andre Collins,65716 Jacob Heights,West Joycestad,Clerk,08-09-2000,3736,-79.36521,26.649214,Fraud Detected
+10-10-2024 21:20,2510879667,Business,Food,9498.68,Tami Rivera,9872 Barton Mountain Suite 098,Michaelburgh,Clerk,25-09-2002,8922,64.273454,154.243497,Fraud Detected
+20-06-2024 19:56,9730832159,Business,Travel,3066.62,Bethany Davidson,8541 Don Knoll Apt. 452,Port Joshuaberg,Salesperson,12-06-1973,2355,-55.366491,149.490974,No Fraud
+19-03-2024 11:10,6479214219,Savings,Utilities,7540.89,Philip Barr,207 Allen Village Suite 938,South Taylor,Teacher,17-10-1994,5994,41.77707,50.672021,Fraud Detected
+11-12-2023 22:01,5941656802,Savings,Food,6906.15,Michael Gomez,427 Danielle Walk,West Lisa,Clerk,11-03-1982,3374,-76.949448,-100.178075,Fraud Detected
+15-05-2024 10:10,4353906535,Business,Food,5782.28,Jennifer Silva,83760 Bryan Freeway Apt. 278,Davilaberg,Engineer,03-09-2003,6442,20.792704,-158.753314,Fraud Detected
+08-07-2024 19:16,1945806581,Savings,Electronics,9583.26,Ms. Jodi Davis,12324 Cardenas Circles Apt. 103,North Oliviafort,Engineer,18-09-1985,4205,-41.191513,74.158642,Fraud Detected
+02-03-2024 00:45,2334027015,Savings,Food,412.94,Kelly Haynes,346 Kayla Heights Suite 430,North Cody,Doctor,23-02-1955,7882,-78.302961,37.978548,No Fraud
+19-11-2023 23:16,6829601376,Savings,Food,4394.84,Cynthia Walsh,09581 Johnson Trail Suite 342,Susanhaven,Engineer,06-02-1987,5529,-57.709631,-52.589743,No Fraud
+27-08-2024 12:32,2052650247,Business,Travel,3856.37,Anthony Randall,03336 Michael Trafficway Apt. 139,East Joseton,Salesperson,12-06-1954,4046,-34.112411,2.151106,No Fraud
+25-11-2023 12:00,6171609540,Savings,Travel,5904.93,Elizabeth Rose,8640 Marshall Crest,Smithtown,Nurse,01-04-1988,1526,53.583915,-86.170311,Fraud Detected
+19-06-2024 19:25,9642969095,Business,Electronics,3021.26,Megan Smith,90734 Lucero Cliff,South Timothyhaven,Doctor,21-06-1991,1194,28.920225,23.962638,Fraud Detected
+22-10-2024 14:20,4737499141,Business,Utilities,6376.59,Brandon Mullins,67671 Roberts Centers,Ashleyport,Doctor,22-06-2000,8635,-1.901807,-129.52454,Fraud Detected
+29-03-2024 05:12,6016300471,Business,Food,2841.23,Craig Brooks,349 Ramos Mission,Alexaberg,Nurse,24-11-1984,3063,83.637882,110.866089,No Fraud
+21-08-2024 14:57,8044861607,Business,Food,4122.62,Julia Gardner,4140 Nathan Bridge,New Jennifermouth,Doctor,10-05-2001,8838,-56.908667,-76.336496,Fraud Detected
+06-02-2024 13:31,7065075207,Savings,Utilities,938.34,Jennifer Garcia,735 Benson Brooks Apt. 507,Lisaville,Nurse,31-03-1990,7866,-32.97978,-6.171964,No Fraud
+22-10-2024 12:20,3752419991,Checking,Utilities,6340.63,Nathaniel Edwards,11580 Richard Knoll Suite 307,Robertside,Salesperson,01-11-1965,2169,0.493747,91.365212,Fraud Detected
+28-07-2024 15:29,3713625513,Checking,Groceries,6173.94,Richard Oneal,59016 Rebecca Well Apt. 992,Amandachester,Doctor,05-06-1958,9587,71.99997,96.32423,Fraud Detected
+13-01-2024 07:11,9125631953,Checking,Utilities,5925.75,Luis Yang,3817 Kaufman Green Suite 897,Andersonland,Driver,16-02-1982,7890,-51.141339,-96.459954,Fraud Detected
+08-09-2024 21:43,2401701637,Checking,Travel,3666.74,Russell Sutton,757 Michael Row Suite 718,Andersonstad,Teacher,09-01-1971,8959,-19.499513,-29.43437,No Fraud
+20-11-2023 10:01,6566738740,Savings,Travel,5420.33,Christopher Scott,681 Traci Locks,Theresastad,Engineer,15-07-1979,6847,49.403722,-151.978971,Fraud Detected
+18-01-2024 11:29,2213619357,Business,Groceries,518.78,Carol Bush,795 Jodi Forest Suite 184,Lake Heather,Teacher,22-01-1959,6581,65.578193,-169.430305,No Fraud
+20-04-2024 12:06,0317975005,Savings,Travel,6046.95,Kristina Smith,2190 Matthew Pike,Port Christina,Engineer,11-09-2002,5985,-72.606329,-178.580886,Fraud Detected
+05-11-2024 00:06,1199562371,Savings,Food,3790.77,Eric Mccoy,56396 Aaron Avenue,Brownfurt,Salesperson,31-05-1964,5545,20.298571,61.145562,Fraud Detected
+22-11-2023 11:12,0849419136,Savings,Utilities,8080.98,David Reyes,68062 Jessica Underpass Apt. 110,Brewerville,Clerk,24-07-1966,7536,-85.383249,-13.009049,Fraud Detected
+02-07-2024 03:17,5793114695,Savings,Clothing,6690.44,Kristopher Castro,9416 Andrew Stravenue Apt. 655,North Julie,Driver,05-11-1996,7760,-83.184732,-134.690276,Fraud Detected
+24-02-2024 22:04,5197756594,Checking,Electronics,6522.5,Jeffery Drake,93619 Wall Walks Apt. 753,Stephanieberg,Clerk,28-07-1992,1671,-4.861957,37.979813,Fraud Detected
+27-07-2024 04:14,3499820415,Checking,Groceries,363.19,Tracy Morrison,03102 Jensen Drive Apt. 725,Bairdmouth,Salesperson,25-07-1968,5022,81.85483,75.877846,No Fraud
+25-02-2024 19:23,5847482935,Savings,Groceries,777.45,Jose Kennedy,2915 Burnett Pike,Garciamouth,Engineer,22-04-1971,9416,88.996007,18.640468,No Fraud
+20-02-2024 06:16,7249538214,Business,Travel,1526.28,Nancy Gilmore,56316 Smith Rest Suite 203,Andrewside,Salesperson,17-09-1989,7819,-25.082885,82.081533,No Fraud
+15-01-2024 10:27,1525777831,Savings,Clothing,5642.89,Dawn Nelson,72098 Brooks Plains,New Alicia,Doctor,04-11-1965,2830,-61.79877,106.695865,Fraud Detected
+03-07-2024 10:26,9457156046,Checking,Clothing,1873.38,Shawn Mccullough,840 Walton Islands,East Ryan,Salesperson,21-03-1972,8195,63.159417,121.285242,Fraud Detected
+18-11-2023 18:36,9993473669,Savings,Food,9792.73,Alexander Wells,508 Smith Throughway,Ethanbury,Nurse,21-11-1959,6901,-17.366052,-149.602826,Fraud Detected
+21-04-2024 02:38,6257569841,Checking,Food,4075.52,Michele Lowe,20924 Moore Ferry Suite 971,New Meghanfurt,Driver,26-10-1978,5170,80.599583,126.134928,No Fraud
+26-03-2024 10:43,6477670305,Checking,Electronics,6717.42,Brian Daniel,257 Logan Views Apt. 064,Sherryview,Driver,26-04-1995,9912,11.926896,-176.739678,Fraud Detected
+22-04-2024 08:40,9819923043,Business,Travel,1924.75,Catherine Velasquez,1848 Ford Isle Suite 453,Jamesfurt,Driver,05-02-1997,4935,17.856536,52.848931,No Fraud
+01-03-2024 09:43,6737450901,Checking,Utilities,1926.32,Lindsay Arnold,77583 Mark Parks Suite 530,South Joshuaton,Nurse,28-12-1972,7181,16.070499,-68.878138,Fraud Detected
+12-07-2024 08:07,0193659879,Checking,Electronics,1556.46,Jason Owens,76611 Mark Court,Bennettville,Teacher,19-09-1988,5905,-28.412076,-133.119253,No Fraud
+08-12-2023 10:18,1239826894,Savings,Utilities,8299.99,Jessica Smith,90668 David Lakes,South Anthony,Nurse,18-08-1998,8380,18.738424,-5.987162,Fraud Detected
+14-01-2024 20:52,3783565812,Checking,Groceries,2599.11,Andrea Braun,03191 Galloway Fords,New Marissatown,Salesperson,01-10-1975,4569,-11.507074,-82.437978,Fraud Detected
+09-06-2024 09:29,4811504668,Savings,Groceries,6434.72,Michelle Steele,8508 Melissa Canyon,New Davidview,Engineer,22-05-1988,8336,-67.486997,155.15055,Fraud Detected
+22-01-2024 13:17,0030109614,Business,Electronics,4024.14,Jennifer Ramirez,079 Crawford Pike,New Kent,Clerk,19-03-1973,5188,-6.028128,143.658724,No Fraud
+27-08-2024 21:58,7534388252,Savings,Food,5996.98,Alexander Woods,99475 Shawn Vista Suite 018,New Andreaton,Clerk,07-12-2000,5501,-14.773861,152.16481,Fraud Detected
+22-01-2024 22:20,4215527903,Business,Travel,9378.51,Nancy Smith,11998 Diana Fall,Lake Savannah,Doctor,06-07-2001,5937,5.740094,-19.270341,Fraud Detected
+18-07-2024 03:44,3679772001,Checking,Travel,5154.5,Sandra Camacho,91315 Anderson Knoll Suite 745,Blankenshipberg,Engineer,02-02-1981,5360,78.983113,77.032076,Fraud Detected
+09-04-2024 12:28,8177268641,Checking,Electronics,7215.16,Jennifer Padilla,00183 George Estate,Melissachester,Teacher,08-05-1996,4474,51.4774,26.003715,Fraud Detected
+01-02-2024 23:55,8983442489,Checking,Clothing,9035.59,Amy Williams,766 Jamie Tunnel,Mistyfurt,Engineer,21-12-1989,2573,62.401463,24.833829,Fraud Detected
+16-12-2023 14:35,1688353374,Checking,Travel,3749.14,Mason James,81218 Hart Key,North Paige,Salesperson,13-03-1971,6035,25.117868,69.745522,No Fraud
+15-09-2024 15:35,5940421804,Savings,Electronics,7210.11,Pam Wise,873 Cooper Drives,Jeffbury,Nurse,14-04-1961,4721,17.685379,39.655317,Fraud Detected
+08-08-2024 18:08,8737338066,Savings,Groceries,1832.9,Wesley Spencer,090 Porter Estate,Castilloshire,Clerk,20-09-1961,4543,30.129674,-91.476681,No Fraud
+04-12-2023 08:55,3147481946,Savings,Clothing,1283.37,Madison Nunez,3921 Shane Track Suite 633,Lake Angela,Salesperson,05-03-2005,1781,-26.159267,-52.256637,No Fraud
+18-11-2023 07:55,6918252336,Checking,Food,8300.11,Michael Reynolds,0960 Whitney Estates Suite 627,Caitlinborough,Nurse,12-07-1956,4044,-42.287267,94.264539,Fraud Detected
+26-04-2024 12:40,1769236714,Business,Clothing,8055.93,Michelle Dickson,91269 Martinez Row,New Jerry,Salesperson,04-08-1989,5071,9.485948,-149.833899,Fraud Detected
+06-03-2024 08:09,4060602289,Business,Electronics,7749.95,Sandra Willis DDS,8106 Rachel Unions Apt. 679,Ellisburgh,Doctor,10-02-1988,4275,28.776203,-9.73453,Fraud Detected
+03-05-2024 17:02,2422035233,Checking,Electronics,9202.36,Jacob Barnes,99645 Steve Freeway,Pamelahaven,Teacher,16-02-1974,6353,74.600046,45.77945,Fraud Detected
+14-10-2024 08:43,0248070097,Savings,Electronics,9438.05,Maria Jackson,831 Brandon Track,Nobleshire,Nurse,07-08-1965,5508,-40.923932,-89.517254,Fraud Detected
+22-06-2024 06:44,3911647275,Savings,Utilities,9057.97,Jeffrey Alexander,3246 Anita Viaduct Suite 671,East Kevinchester,Clerk,04-10-1971,8362,-15.179625,-35.166502,Fraud Detected
+19-11-2023 10:29,9138061021,Savings,Travel,798.65,Darrell Rivera,19585 Ryan Rapid,Port Josehaven,Doctor,02-03-1990,8395,-53.073627,-127.794254,No Fraud
+22-05-2024 22:44,8448889491,Business,Clothing,5611.82,Mario Moore,300 Vanessa Manors,Masonmouth,Doctor,25-12-1962,3777,56.460402,177.693316,Fraud Detected
+22-09-2024 03:31,7025093984,Business,Groceries,6031.48,Kathleen Jones,330 Emily Landing Apt. 648,New Amandaberg,Clerk,14-01-2001,3735,26.361381,108.547469,Fraud Detected
+16-05-2024 11:50,5372750407,Savings,Groceries,4273.53,Tony Johnson,01068 Brittney Rue,Melissafurt,Engineer,19-03-1978,6499,26.992362,-141.213266,Fraud Detected
+31-08-2024 05:12,1909006259,Savings,Utilities,9191.84,Cassidy Pena,328 Clark Dam Apt. 354,Olsonland,Driver,07-05-1976,3204,70.897074,-51.609557,Fraud Detected
+11-04-2024 08:27,2534389422,Checking,Utilities,2951.51,Dr. Jessica Reynolds,918 Smith Route Apt. 593,New Megan,Salesperson,23-06-1993,8436,71.690508,165.330865,No Fraud
+27-10-2024 16:34,7127464712,Savings,Clothing,917.85,Jeremiah Rubio,234 Moss Harbors Suite 359,Garciaside,Doctor,16-08-1965,6131,29.266696,169.87715,No Fraud
+18-05-2024 12:32,7014759515,Checking,Travel,3784.2,John Huang,170 Madison Mountain Apt. 258,South Alec,Clerk,18-04-1986,1997,53.260425,142.36739,No Fraud
+17-08-2024 15:00,4276713920,Savings,Clothing,9827.21,Bruce Briggs,06799 Patel Street Suite 258,Davisbury,Driver,02-02-2005,6212,46.236596,-91.501341,Fraud Detected
+13-10-2024 23:01,1709969912,Business,Groceries,3894.79,Robert Turner,1349 Carey Mission Apt. 054,Ellisstad,Engineer,03-03-2004,4437,38.289281,-140.524505,No Fraud
+15-07-2024 17:34,4814412950,Checking,Utilities,1484.84,Robert Rivera,3109 Craig Squares Apt. 787,New Jasonhaven,Salesperson,01-02-1962,1411,-89.428259,-140.351778,No Fraud
+10-08-2024 17:29,1669483774,Checking,Clothing,756.95,Anthony Curtis,142 Schmidt Circle,West Terrytown,Salesperson,18-08-1963,3437,-81.414897,130.387562,No Fraud
+31-08-2024 15:27,8184998762,Savings,Electronics,9527.07,Colleen Fitzpatrick,123 Meyers Gateway Apt. 950,Kellyport,Clerk,29-08-1988,8494,50.441467,-27.362824,Fraud Detected
+27-11-2023 02:52,1017508073,Business,Electronics,330.05,Kimberly Harris,3738 Jackson Fords Apt. 008,Port Kathleen,Doctor,21-11-1968,3735,68.933665,-177.023744,Fraud Detected
+02-01-2024 23:09,0146343069,Savings,Food,1443.8,Jessica Williams,37473 Miguel Inlet,Ramostown,Teacher,07-10-1994,4668,-37.934871,91.613666,No Fraud
+04-05-2024 02:43,8996527334,Checking,Groceries,1254.06,Jackie Phillips,700 Emily Vista Apt. 999,Carolview,Teacher,03-02-1970,6219,-2.031372,159.06559,No Fraud
+14-06-2024 06:14,9212774094,Savings,Travel,5124.04,Andrew Williams,802 Atkins Street,Richardsonhaven,Driver,25-03-1961,9536,31.809185,114.560198,Fraud Detected
+22-12-2023 11:06,2188212769,Checking,Clothing,311.07,Shawna Harrison,9868 Osborn Cliffs,New Tyler,Driver,02-01-1990,3284,-89.343564,-168.685604,Fraud Detected
+16-04-2024 18:13,2721315191,Checking,Food,3955.79,Charles Meza,20957 Julia Center Suite 078,Adamston,Clerk,19-03-1981,3872,-36.54772,-8.130237,No Fraud
+14-04-2024 19:26,2704424187,Checking,Utilities,4353.68,Rebecca Jones,0041 Reynolds Stravenue,South Robertstad,Driver,07-02-1980,9493,-9.858816,21.012166,No Fraud
+02-07-2024 10:37,7580670110,Business,Utilities,1089.49,Richard Wilson,12611 Hancock Cape Suite 959,Hardinview,Doctor,01-07-1978,3901,-26.914732,-39.046108,No Fraud
+17-10-2024 00:39,2769086473,Checking,Electronics,1818.03,Taylor Reynolds,4323 Hogan Passage,Melissatown,Driver,28-05-2006,3135,79.964727,70.158167,No Fraud
+05-02-2024 10:15,5273209365,Savings,Food,2310.36,Mitchell Griffin,000 Johnson Meadows,North Johnnyland,Salesperson,11-09-1980,8137,-48.231699,-96.980214,No Fraud
+23-05-2024 16:07,0004943993,Checking,Electronics,997.56,Stacy Fernandez,6695 Erickson Estate Suite 483,East Jacob,Doctor,23-07-2004,6683,64.610894,-28.592706,No Fraud
+10-05-2024 22:34,5967638338,Business,Travel,3743.21,Jaime Atkinson,374 Darren Terrace Apt. 015,Mariohaven,Driver,17-10-1999,1988,-70.529519,72.507057,No Fraud
+08-03-2024 08:11,9840060213,Savings,Food,4313.32,Angela Hunter,4474 Anthony Ports,Cookbury,Salesperson,18-03-1963,1770,-5.588221,91.804545,Fraud Detected
+20-02-2024 06:24,7728601263,Checking,Food,3327.06,Shawn Wright,80962 Dunlap Islands,Kimville,Teacher,03-11-1993,6312,-58.908919,16.212208,No Fraud
+28-02-2024 22:04,3198772008,Business,Clothing,1005.46,Wendy Kemp,608 Joshua Manor Apt. 320,East Adamberg,Engineer,17-04-1982,4693,16.743859,137.840277,No Fraud
+02-06-2024 09:47,3884499079,Savings,Clothing,4477.84,Erica Hale,9843 Glenn Inlet Suite 088,Howardton,Driver,25-10-2000,3723,34.524668,100.749274,Fraud Detected
+29-03-2024 14:50,1382966788,Checking,Travel,4838.36,Susan Allen,97222 Bullock Mall,Mooreview,Driver,19-05-2004,1597,44.874134,-57.72746,Fraud Detected
+21-02-2024 18:18,2244821404,Checking,Electronics,5974.43,Brittany Sullivan,25613 Tammy Centers Apt. 668,Port Ianfurt,Salesperson,11-11-1990,1137,3.359898,-42.659185,Fraud Detected
+20-11-2023 12:32,6425697061,Savings,Food,6889.91,Helen Campbell,677 Dale Branch Suite 726,Jimmymouth,Doctor,17-04-2003,5027,-2.046458,-1.44736,Fraud Detected
+25-08-2024 20:16,6248351972,Checking,Food,7659.11,James Smith,75693 Patrick Springs Suite 965,Lake Valerieside,Driver,17-01-1982,7872,-21.274266,177.130196,Fraud Detected
+29-08-2024 00:16,0401180848,Business,Clothing,2989.98,Patrick Schwartz,8006 Christopher Meadows,North Anthony,Salesperson,03-01-1957,9542,34.431665,-36.953022,No Fraud
+20-02-2024 07:55,1626944660,Checking,Electronics,5785.95,Breanna Wilson,838 Hannah Knoll,South Samuelhaven,Clerk,01-01-1996,7560,22.031433,-45.401816,Fraud Detected
+18-01-2024 04:42,5640819407,Savings,Electronics,498.94,John Martinez DVM,6754 Brown Gateway Apt. 266,Randolphmouth,Driver,20-07-2003,4179,23.813055,41.727882,No Fraud
+10-12-2023 10:45,8373263703,Checking,Electronics,3619.66,Shelby Jackson,01248 Johnson Square Apt. 340,Lake Jessicamouth,Teacher,21-09-1966,8924,81.583823,-115.318239,No Fraud
+24-04-2024 02:35,1310573867,Business,Electronics,185.95,Robin Morris,5421 Duncan Forest Apt. 417,Willishaven,Teacher,01-01-1996,3737,-49.985577,-127.231335,No Fraud
+14-04-2024 14:37,8465604584,Business,Food,8607.78,Mrs. Rebecca Thomas,8904 Daniel Cove Suite 476,Garnerfurt,Salesperson,31-05-1957,3623,-64.743886,169.175535,Fraud Detected
+28-05-2024 15:06,5274239525,Savings,Utilities,7415.52,Collin Wilson,3693 John Coves Suite 933,Brandonshire,Nurse,12-05-1979,8039,-83.062721,50.708891,Fraud Detected
+04-06-2024 21:14,5084781013,Checking,Travel,6041.12,Dana Lloyd,2418 Blake Tunnel,West Xavierview,Nurse,30-06-1973,9052,-80.205697,135.324176,Fraud Detected
+31-05-2024 05:08,8088481858,Checking,Food,9881.8,Tina Hampton,06216 Haley Summit Suite 674,Zavalaborough,Driver,15-09-2004,7348,-43.003704,128.923781,Fraud Detected
+18-11-2023 18:04,6247834872,Savings,Groceries,4136.58,Kristin Johnson MD,364 Andrew Circle Apt. 080,Stephenshire,Teacher,11-04-2004,4451,65.057127,-4.465142,No Fraud
+27-06-2024 13:02,9733844774,Savings,Electronics,5136.04,Vincent Fisher,01972 Jackson Mews Apt. 449,Powersport,Engineer,23-05-1976,2743,89.831355,42.422437,Fraud Detected
+09-11-2024 07:46,9993744369,Checking,Groceries,6949.79,Robert Gillespie,309 Maria Trail Suite 687,Diazside,Clerk,01-11-1984,2376,-61.735481,78.443359,Fraud Detected
+09-06-2024 02:05,8727685119,Checking,Utilities,2378.73,William Sharp,000 Ho Locks,Port Matthew,Nurse,06-03-1994,9451,-18.42306,82.549998,Fraud Detected
+15-12-2023 04:08,7591123625,Business,Food,2022.54,Mariah Smith DDS,8062 Zachary Dale Suite 484,Port Rachaelfort,Salesperson,17-12-1954,1501,33.688451,169.587743,No Fraud
+02-06-2024 00:23,5958585503,Business,Utilities,154.58,William Frederick,178 Woodard Grove Suite 540,East Brianhaven,Doctor,14-08-1990,9139,-23.217889,-106.03889,No Fraud
+05-07-2024 18:36,6760345578,Business,Utilities,6412.31,Michelle King,7484 Timothy Drive Apt. 489,Evansview,Engineer,20-11-1958,9565,20.365278,58.13325,Fraud Detected
+18-01-2024 22:56,7444036027,Checking,Electronics,5012.3,Samantha Walters,70364 Guzman Loaf,East Kristopher,Clerk,12-06-1962,4970,-23.657206,-13.629296,Fraud Detected
+25-01-2024 01:14,7419087751,Checking,Electronics,2650.78,Curtis Bradley,57747 Daniels Flat,New Hannahshire,Driver,16-06-2004,1545,15.700908,-72.895814,Fraud Detected
+18-05-2024 18:24,6216352256,Business,Travel,3861.39,Jennifer Li,50301 Steven Rue,Nicholasside,Doctor,06-09-1981,5840,47.657552,-81.251617,Fraud Detected
+11-02-2024 02:41,5705687322,Savings,Clothing,477.54,Deanna Johnson,9623 Justin Crossing Suite 244,New Jean,Doctor,18-08-1989,3244,-78.437225,66.167187,Fraud Detected
+01-09-2024 17:39,8274186871,Checking,Food,1157.53,Erin Wu,26717 William Common Apt. 955,Lake Christian,Clerk,28-05-1967,2810,-3.369735,-8.903709,No Fraud
+23-03-2024 01:59,4992202813,Savings,Travel,2532.3,Joshua Gonzalez,588 Hull Crossroad Suite 873,Nguyenberg,Teacher,13-02-1977,4015,-73.195857,175.343221,No Fraud
+19-05-2024 08:57,6053191685,Business,Clothing,3445.3,Maria Mullins,234 Mcclain Neck Apt. 583,Cainton,Clerk,28-04-1983,8775,44.522404,-18.33886,Fraud Detected
+27-07-2024 10:07,0525038886,Checking,Travel,5040.51,Jordan Payne,381 Angela Shores,Brianhaven,Clerk,18-08-1971,6860,-48.217376,-153.048992,Fraud Detected
+20-10-2024 15:56,6604193599,Checking,Travel,7629.67,Manuel Cook,871 Christina Mountains Apt. 659,Danielbury,Driver,01-01-1993,9520,20.236898,114.524793,Fraud Detected
+20-09-2024 07:27,9955116260,Savings,Clothing,9732.15,Holly Wise,4504 Ross Mews,New Michelechester,Doctor,09-04-2003,8163,-22.973613,-179.690204,Fraud Detected
+24-12-2023 17:17,0497294937,Savings,Electronics,6454.23,Jack Castillo,9504 James Plain,Graybury,Nurse,27-12-1975,6112,32.581732,146.155239,Fraud Detected
+17-07-2024 22:18,3367127494,Savings,Utilities,7403.68,Miranda Gross,33546 Ricardo Island,Port Melissamouth,Driver,11-01-1981,8349,-11.728786,16.927045,Fraud Detected
+04-04-2024 12:20,8467399853,Savings,Groceries,3232.21,Stephanie Hardy,929 Gabriella Junction Suite 018,Lake Jamie,Salesperson,30-08-1954,2138,33.28586,21.122455,Fraud Detected
+13-04-2024 21:47,7624375903,Checking,Electronics,9921.52,Tammie Duran,132 Brianna Stravenue,Coxfurt,Teacher,13-10-1980,4595,-38.07056,34.96137,Fraud Detected
+29-01-2024 01:19,0897659654,Business,Food,8384.72,Sean Lopez,663 Carol Isle,New John,Doctor,03-01-1992,7922,-27.27845,48.796405,Fraud Detected
+15-04-2024 00:52,8359024541,Checking,Utilities,2534.09,Jennifer Long,497 David Wall Suite 226,South Wanda,Driver,05-12-2003,9620,89.785605,126.813239,No Fraud
+22-06-2024 03:43,1129789962,Checking,Travel,3612.83,Jeffrey Key,357 Brandy Junctions,East Danielside,Clerk,19-02-1973,1976,-77.754216,-78.891191,No Fraud
+17-03-2024 19:19,8766094301,Checking,Groceries,5385.46,Nancy Day,4246 Christopher Burg Suite 170,West Cory,Doctor,22-11-1983,8265,46.65009,153.197739,Fraud Detected
+02-05-2024 01:46,7379737770,Checking,Food,5160.54,Arthur Cantu,512 Sullivan Parkways Suite 612,Smithtown,Driver,11-09-1993,5302,-33.828283,175.004773,Fraud Detected
+30-01-2024 01:01,1170673195,Business,Food,6535.22,April Bartlett,525 Gibson Pass,East Robin,Engineer,07-02-1967,3090,-38.713457,-109.641548,Fraud Detected
+03-01-2024 14:33,8015062594,Checking,Utilities,2447.28,Annette Moore,21106 Sherri Cove,East Paulborough,Teacher,25-01-1987,1164,-7.191048,0.365325,No Fraud
+02-10-2024 14:17,9750472287,Savings,Electronics,4511.64,David Orr,439 Cox Islands,Hamptonport,Doctor,03-02-1968,9381,10.663916,44.202769,Fraud Detected
+07-07-2024 15:36,6858761653,Checking,Food,1550.72,Joshua Coleman,44985 Rita Neck,Aliciaborough,Teacher,26-09-1956,4434,9.509862,-113.38751,No Fraud
+13-07-2024 22:48,5324613982,Business,Travel,4521.62,David Edwards,558 Stewart View,East Mark,Driver,22-04-1976,8095,-11.52581,26.902881,No Fraud
+31-12-2023 08:39,0037084264,Savings,Utilities,6396.56,Dustin Franklin,58826 Davis Glens,Fisherburgh,Doctor,10-03-2003,3967,85.699867,-130.918161,Fraud Detected
+02-03-2024 03:57,4661686864,Business,Clothing,4133.45,Timothy Palmer,948 Smith Field Apt. 230,North Susanhaven,Teacher,20-06-2006,2946,-30.782282,91.147631,No Fraud
+18-02-2024 01:08,1408238204,Checking,Clothing,9099.95,Jennifer Simon,47583 Phyllis Fall Apt. 933,West Christopherhaven,Salesperson,30-05-1954,9541,88.023594,52.048248,Fraud Detected
+02-10-2024 19:41,7740938901,Checking,Groceries,5239.46,Miranda Sanford,26207 Catherine Stream,Harrisfurt,Salesperson,09-03-2000,8853,-7.66383,129.880307,Fraud Detected
+15-06-2024 21:45,2449554248,Business,Travel,1354.53,Bradley Yates,38783 Savage Islands Apt. 228,East Christinafurt,Salesperson,19-11-1966,8465,6.376806,-28.164665,No Fraud
+13-05-2024 05:42,6164789338,Business,Food,2919.87,Allison Vasquez,45754 Bryan Crossing,Lesterburgh,Clerk,25-11-1981,7910,65.630864,-27.552926,Fraud Detected
+09-10-2024 13:46,7055426315,Business,Clothing,6420.3,Tiffany Bailey,14997 Morgan Square,Coreyside,Engineer,06-03-1994,1659,85.576021,-35.695634,Fraud Detected
+29-05-2024 07:26,0679873578,Business,Food,232.12,Jeremy Manning,65293 Cameron Fords,East Erinland,Engineer,16-12-1975,8743,33.245341,-98.639436,Fraud Detected
+15-11-2023 10:30,2748818813,Checking,Utilities,9733.73,Karen Lopez,83909 Wayne Fall,North Albertside,Clerk,18-10-1965,9429,46.790844,-32.235771,Fraud Detected
+25-11-2023 02:26,3688125458,Savings,Travel,4761.9,Allison Kelly,87389 Michael Key Suite 263,Fowlerside,Salesperson,03-05-1958,2771,-25.186969,148.544497,Fraud Detected
+29-09-2024 05:27,4398483791,Business,Food,6661.15,Austin Davis,1149 Julie Turnpike Suite 007,Murrayview,Engineer,04-06-1957,5172,-36.407078,155.970121,Fraud Detected
+14-02-2024 17:47,0728177546,Business,Clothing,5692.33,Jody Anderson,0484 Marcus Valley,North Stephentown,Driver,21-08-1957,4928,86.53799,134.89408,Fraud Detected
+24-01-2024 22:44,5350304751,Business,Groceries,3870.26,Emily Alexander,6134 Perez Corner,Johnmouth,Driver,19-08-1980,6854,45.534154,132.591125,No Fraud
+17-01-2024 22:18,7920545621,Business,Travel,6523.91,Brittany Patton,273 Emily Crest,Dianaport,Engineer,25-06-1997,3877,-59.710961,127.381927,Fraud Detected
+20-09-2024 10:47,9561897635,Checking,Clothing,2804.21,Katherine Fletcher,35258 Ronald Estate,West Josephmouth,Engineer,10-06-1976,9736,34.898442,173.895885,Fraud Detected
+17-08-2024 18:49,3977485735,Business,Food,9551.28,Wendy Rowe,7907 Jaime Locks,Simsfort,Teacher,24-04-1991,5036,89.234739,-132.253734,Fraud Detected
+23-02-2024 02:25,2490850265,Business,Food,3358.79,Jorge Long,18400 Jackson Parkways Suite 575,East Peter,Doctor,03-06-1976,9071,-73.679442,-116.319329,Fraud Detected
+17-05-2024 10:28,3705809255,Business,Electronics,1703.01,Stephanie Davis,6012 Hernandez Wall,South Kevinbury,Salesperson,18-03-2004,7863,-67.982355,60.3631,No Fraud
+15-07-2024 19:28,6265323978,Checking,Utilities,1924.28,Kathy Thomas,1507 Lawson Mills,East Michaelberg,Engineer,16-07-1980,2055,-39.08039,-71.900098,No Fraud
+07-12-2023 21:53,6565721482,Savings,Clothing,7804.06,Cheyenne Johnson,69320 Rodriguez Harbor Apt. 120,Jessicafort,Salesperson,17-02-1965,7777,81.558242,91.681198,Fraud Detected
+17-02-2024 10:46,4061864385,Savings,Groceries,3485.5,Kenneth Williams,98467 Daniels Locks Apt. 506,Wisestad,Clerk,25-11-2001,1903,86.709906,111.858165,No Fraud
+23-11-2023 18:39,0575654374,Business,Food,6130.48,Kristine Hart,088 Martinez Forks Suite 599,Thomasland,Doctor,15-10-1971,3467,-50.643155,151.836638,Fraud Detected
+18-09-2024 18:49,7140799434,Checking,Clothing,7576.2,Howard Anderson,02286 Zachary Extension Suite 177,Lake Emilychester,Driver,06-02-1996,4065,-61.796718,31.869499,Fraud Detected
+27-12-2023 12:06,9848318793,Savings,Clothing,3657.49,Jacob Rivera,07412 Samantha Stravenue Apt. 774,Port Nicholasstad,Doctor,28-12-1995,4119,78.043996,93.443817,No Fraud
+04-07-2024 05:28,0272281284,Savings,Utilities,3753.1,Lori Rodriguez,99630 Andrea Dale Suite 339,East Gary,Salesperson,02-10-1976,3755,-60.972236,122.936014,No Fraud
+13-01-2024 19:41,8235532727,Savings,Travel,3100.75,Whitney Diaz,15178 Reeves Grove,Lake Michaelshire,Teacher,26-10-1975,2414,-45.302368,-177.575658,No Fraud
+23-06-2024 04:23,4587616000,Business,Groceries,5199.63,Mary Alvarez,76480 Jeffery Plaza,East Stephanie,Salesperson,08-05-1982,3834,-43.50574,-8.833436,Fraud Detected

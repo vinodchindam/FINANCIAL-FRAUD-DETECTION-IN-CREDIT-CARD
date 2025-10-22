@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <h1>Financial fraud detection using value-at-risk with machine learning in skewed data</h1>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-image: url("{{ url_for('static', filename='img.jpg') }}"); /* Background image */
+            background-size: cover;
+            font-family: 'Roboto', sans-serif;
+            color: #19191a;
+            text-align: center;
+            padding-top: 50px;
+        }
+        .container {
+            width: 80%;
+            margin: 0 auto;
+        }
+        h1 {
+            font-size: 3em;
+            margin-bottom: 30px;
+        }
+        .left, .right {
+            display: inline-block;
+            width: 45%;
+            font-weight: bold;
+            vertical-align: top;
+            padding: 10px; /* Add padding inside each box */
+        }
+        .left {
+            margin-right: 5%; /* Add space between left and right boxes */
+        }
+        .form-control {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+        }
+        .form-submit {
+            padding: 10px 20px;
+            font-size: 16px;
+            background-color: #28a745;
+            color: rgb(26, 25, 25);
+            border: none;
+            cursor: pointer;
+        }
+        .form-submit:hover {
+            background-color: #218838;
+        }
+    </style>
+</head>
+<body>
+
+{% block content %}{% endblock %}
+
+</body>
+</html>

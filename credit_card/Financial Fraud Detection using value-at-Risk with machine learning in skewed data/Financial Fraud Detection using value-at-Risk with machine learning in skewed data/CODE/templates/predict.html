@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+
+{% block content %}
+    <div class="container">
+        <h1>Make a Prediction</h1>
+        <form action="/predict" method="POST">
+            <div class="left">
+                <label for="trans_datetime">Transaction Date & Time:</label>
+                <input type="text" id="trans_datetime" name="trans_datetime" class="form-control" required>
+                <label for="Account_Num">Account Number:</label>
+                <input type="number" id="Account_Num" name="Account_Num" class="form-control" required>
+                <label for="Banking_type">Banking Type:</label>
+                <input type="text" id="Banking_type" name="Banking_type" class="form-control" required>
+                <label for="Category">Category:</label>
+                <input type="text" id="Category" name="Category" class="form-control" required>
+                <label for="Amount">Amount:</label>
+                <input type="number" id="Amount" name="Amount" class="form-control" required>
+                <label for="Name">Name:</label>
+                <input type="text" id="Name" name="Name" class="form-control" required>
+            </div>
+            <div class="right">
+                
+                <label for="Street">Street:</label>
+                <input type="text" id="Street" name="Street" class="form-control" required>
+                <label for="City">City:</label>
+                <input type="text" id="City" name="City" class="form-control" required>
+                <label for="Job">Job:</label>
+                <input type="text" id="Job" name="Job" class="form-control" required>
+                <label for="Dob">Date of Birth:</label>
+                <input type="date" id="Dob" name="Dob" class="form-control" required>
+                <label for="Trans_Num">Transaction Number:</label>
+                <input type="number" id="Trans_Num" name="Trans_Num" class="form-control" required>
+                <label for="Lattitude">Latitude:</label>
+                <input type="number" id="Lattitude" name="Lattitude" class="form-control" required>
+                <label for="Longitude">Longitude:</label>
+                <input type="number" id="Longitude" name="Longitude" class="form-control" required>
+                <input type="submit" class="form-submit" value="Predict">
+            </div>
+        </form>
+
+        {% if prediction_text %}
+            <h2>{{ prediction_text }}</h2>
+        {% endif %}
+
+        <a href="/logout" class="form-submit">Logout</a>
+    </div>
+{% endblock %}
